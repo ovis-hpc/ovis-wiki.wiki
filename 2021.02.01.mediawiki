@@ -6,9 +6,9 @@
 *** prdcr_stat command to report ldmsd producer statistics
 *** set_stat command to report active ldmsd set counts and memory usage
 *** Support for multi-step slurm jobs in the PAPI sampler
-  - the app_id in the metric set is now the step id.
+**** the app_id in the metric set is now the step id.
 *** Partial support for multi-step slurm jobs in the Slurm sampler
-  - the app_id in the metric set is now the step id.
+**** the app_id in the metric set is now the step id.
 *** TimescaleDB storage plugin
 
 ** Bug Fixes:
