@@ -1,0 +1,11 @@
+* Discussed SOS
+** Partitioning and roll off to longer term storage
+** Distributed SOS
+** Documentation is sorely lacking
+** Tom Tucker will put documentation on the public wiki github.com/ovis-hpc/ovis-wiki/wiki
+*** Will be there by Friday 02/19/2021
+*** Ben Schwaller will contribute
+* Tom putting together several tutorials over the next month or so
+* Jim Brandt brought up LDMSCON2021
+** Would like to have an in-person component
+*** Need to ask Andy Warner if HPE might sponsor at Fort Collins, CO
