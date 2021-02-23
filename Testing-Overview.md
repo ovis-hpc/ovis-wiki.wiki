@@ -12,3 +12,6 @@ The software, its construction, packaging, installation, configuration, and oper
 Creating a unified public dashboard is difficult given the diversity of test methods and proprietary platforms. The link above captures the locations of that which we can share.
 
 Some bits of LDMS testing history:
+
+[SNL automated as-built testing](resources/2021/SNL-LDMS-Testing-Dec-2020.pdf) describes work enabling
+build-time and automated testing of LDMSD in its build and production deployment environments, including single node and cluster test modes.
