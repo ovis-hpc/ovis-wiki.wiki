@@ -26,13 +26,21 @@ Lots more to be added here.
 * Producer definitions on aggregators
   * Tested by: 
 * Updater definitions on aggregators
+  * Tested by:
 * Set instance management at producers and at aggregators
+  * Tested by:
 * Application stream data processing
+  * Tested by:
 * Handling instance name conflicts at aggregators
+  * Tested by:
 * Handling and detecting schema name conflicts at store plugins
+  * Tested by:
 * Readability and utility of ldmsd error messages intended for admins/users
-* New LDMSD configuration language & conventions
-* Ingesting stream data to SOS
+  * Reviewed by:
+* New LDMSD configuration language implementation
+  * Tested by:
+* Ingesting stream data to SOS store
+  * Tested by:
 * Reconfiguring operating samplers
 
 |sampler|dev status|terminates cleanly|follows 2nd config|defaults may produce conflicting schema names|tested by|use sampler_base|platform|
@@ -99,4 +107,5 @@ __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- 
 * DSOS query language(s)
 # Maestro daemon manager
 * aggregator balancing
-* 
+* sampler daemon schedule change
+* sampler daemon metrics reconfiguration
