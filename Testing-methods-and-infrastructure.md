@@ -20,5 +20,5 @@ Tests include but are not limited to:
 * ldms-static-test.sh 1-node multi-daemon testing in build & production deployment environments
 * pll-ldms-static-test.sh multi-node, multi-daemon testing in build and production deployment environments
 
-# Composing virtual machine cluster tests
-* TADA
+# System Verification Testing
+* https://github.com/ovis-hpc/ldms-test
