@@ -37,7 +37,7 @@ Lots more to be added here.
 
 |sampler|dev status|terminates cleanly|follows 2nd config|defaults may produce conflicting schema names|tested by|use sampler_base|platform|
 |---|---|---|---|---|---|---|---|
-|Ideal Case |P|y|y|n|*|y|*|
+|Ideal Case |P|y|y|n|*|y|L|
 |app_sampler| | | | | | | |
 |appinfo    | | | | | | | |
 |aries_mmr  | | | | | | | |
