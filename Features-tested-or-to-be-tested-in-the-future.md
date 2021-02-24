@@ -38,52 +38,52 @@ Lots more to be added here.
 |sampler|dev status|terminates cleanly|follows 2nd config|defaults may produce conflicting schema names|tested by|use sampler_base|platform|
 |---|---|---|---|---|---|---|---|
 |Ideal Case |P|y|y|n|*|y|L|
-|app_sampler| | | | | | | |
-|appinfo    | | | | | | | |
-|aries_mmr  | | | | | | | |
-|array_example| | | | | | | |
+|app_sampler| | | |y| | |S|
+|appinfo    | | | |y| | ||
+|aries_mmr  | | | | | | |C|
+|array_example|B| | | | | |L|
 |clock      |B|y|n|n|MC|n|L|
-|cray_power_sampler| | | | | | | |
-|cray_system_sampler| | | | | | | |
-|dstat      |P|y| | | | |L|
-|filesingle |P|y| | | | |L|
+|cray_power_sampler| | | | | | |C|
+|cray_system_sampler| | | | | | |C|
+|dstat      |P|y| |y| | |L|
+|filesingle |P|y| |y| | |L|
 |generic_sampler| | | | | | |L|
 |grp_test   |B | | | | | |L|
-|hello_sampler| | | | | | |L|
+|hello_sampler|D| | | | | |L|
 |ibm_occ    |P| | | | | |I|
-|ibnet      |R| | | | | |M|
+|ibnet      |R| | |n| | |M|
 |_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|
 |job_info   |P| | | | | |L|
 |kgnilnd    |P| | | | | |C|
-|jobid      |P| | | | | |L|
-|edac       |P| | | | | |L|
-|lnet_stats |P| | | | | |L|
-|loadavg    |P| | | | | |L|
-|lustre2_client|P| | | | | |L|
-|llnl-lustre-*|P| | | | | |L|
+|jobid      |P| | |n| | |L|
+|edac       |P| | |y| | |L|
+|lnet_stats |P| | |n| | |L|
+|loadavg    |P| | |n| | |L|
+|lustre2_client|P| | |y| | |L|
+|llnl-lustre-*|P| | |n| | |L|
 |meminfo    |P|y|n|y|MC|y|L|
-|msr_interlagos| | | | | | |C|
-|opa2       |P| | | | | |O|
-|papi_sampler| | | | | | | |
-|perfevent  | | | | | | | |
-|procdiskstats| | | | | | | |
+|msr_interlagos| | | |y| | |C|
+|opa2       |P| | |n| | |O|
+|papi_sampler| | | |y| | |L|
+|perfevent  | | | | | | |L|
+|procdiskstats| | | | | | |L|
 |_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|
-|procinterrupts| | | | | | | |
-|procnetdev | | | | | | |L|
-|procnfs    | | | | | | | |
-|procstat   | | | | | | | |
-|sampler_atasmart| | | | | | | |
-|shm        | | | | | | | |
-|slurm_sampler| | | | | | | |
+|procinterrupts|P| | |y| | |L|
+|procnetdev |P| | |y| | |L|
+|procnfs    |P| | |n| | |L|
+|procstat   |P| | |y| | |L|
+|sampler_atasmart| | | | | | |L|
+|shm        |D| | |y| | |L|
+|slurm_sampler|D| | | | | |L|
 |switchx    | | | | | | | |
 |switchx_eth| | | | | | | |
-|synthetic  | | | | | | | |
-|sysclassib | | | | | | |M|
-|syspapi    |P| | | | | |L|
-|test_sampler| | | | | | |L|
-|tx2mon     |P|y| | | | |T|
-|variable   |B| | | | | |L|
-|vmstat     |P| | | | | |L|
+|synthetic  |B| | |n| | |L|
+|sysclassib |P| | |y| | |M|
+|syspapi    |P| | |y| | |L|
+|test_sampler|B | | | | | |L|
+|tx2mon     |P|y| |n| | |T|
+|variable   |B| | |y| | |L|
+|vmstat     |P| | |y| | |L|
 |_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|
 
 Table abbreviations: 
@@ -91,7 +91,7 @@ __Generic__: y,Y- yes, n,N- no.
 __Tested by__: MC- make check/make installcheck; LT- ldms-test.
 __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
 __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
-__Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, T-ARM ThunderX2.
+__Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
 # SOS/DSOS storage
 * DSOS configuration
 * DSOS scaling
