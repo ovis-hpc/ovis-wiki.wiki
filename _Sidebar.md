@@ -5,13 +5,15 @@
 * [[LDMS Data Facilitates Analysis|LDMS-Data-Facilitates-Analysis]]
 * [[Contributing patches]]
 * [[User Group Meeting Notes]] - _BiWeekly!_
-* [[LDMSCON2020 Notes]]
-* [[LDMSCON2020 single node container]]
 * [[dockerhub short guide]]
 * [Publications](https://github.com/ovis-hpc/ovis-publications/wiki) 
 * [[News|News]] - _now in Discussions_
-* [LDMSCON](https://sites.google.com/view/ldmscon)
 * [[Help|Help]]
+## LDMSCON
+_Tutorials are available at the conference websites_
+* [LDMSCON](https://sites.google.com/view/ldmscon)
+* [[LDMSCON2020 Notes]]
+* [[LDMSCON2020 single node container]]
 ## LDMS v4 Documentation
 ### Basic
 * [[QuickStart|QuickStart-(v4)]]
@@ -35,12 +37,12 @@
  * [[Writing a store| Writing-a-store]]
  * [[OVIS Change Proposals]]
 
-#### LDMSCON Tutorials
-##### <a href="https://sites.google.com/view/LDMSCON2020">LDMSCON2020</a>
+<!-- #### LDMSCON Tutorials -->
+<!-- <a href="https://sites.google.com/view/LDMSCON2020">LDMSCON2020</a> -->
 _Tutorials are available at the conference website_
 <!-- [[LDMSCON2020 v4 Sampler and Store Writing Tutorial (pdf)|resources/LDMSCON2020/LDMSv4_SamplerStoreTutorials_LDMSCON2020.pdf]]. -->
-##### <a href="https://sites.google.com/view/LDMSCON2019">LDMSCON2019</a>
-* [[LDMSCON2019 v4 Sampler and Store Writing Tutorial (pdf)|resources/LDMSCON2019/LDMSv4_SamplerStoreTutorials_LDMSCON2019.pdf]]. 
+<!-- ##### <a href="https://sites.google.com/view/LDMSCON2019">LDMSCON2019</a>
+* [[LDMSCON2019 v4 Sampler and Store Writing Tutorial (pdf)|resources/LDMSCON2019/LDMSv4_SamplerStoreTutorials_LDMSCON2019.pdf]]. -->
 
 #### Testing
  * [[Testing Overview]]
@@ -54,7 +56,8 @@ _Tutorials are available at the conference website_
  
 
 ## LDMS Documentation (v3 branches)
-* [[V3 Plans|V3 Plans]]
+_V3 has been deprecated and will be removed soon_
+<!-- * [[V3 Plans|V3 Plans]] -->
 ### Basic
 * [[QuickStart|QuickStart-(v3)]]
 ### Reference Docs
