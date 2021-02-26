@@ -10,6 +10,7 @@
 * [[dockerhub short guide]]
 * [Publications](https://github.com/ovis-hpc/ovis-publications/wiki) 
 * [[News|News]] - _now in Discussions_
+* [LDMSCON](https://sites.google.com/view/ldmscon)
 * [[Help|Help]]
 ## LDMS v4 Documentation
 ### Basic
