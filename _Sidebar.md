@@ -5,7 +5,6 @@
 * [[LDMS Data Facilitates Analysis|LDMS-Data-Facilitates-Analysis]]
 * [[Contributing patches]]
 * [[User Group Meeting Notes]] - _BiWeekly!_
-* [[dockerhub short guide]]
 * [Publications](https://github.com/ovis-hpc/ovis-publications/wiki) 
 * [[News|News]] - _now in Discussions_
 * [[Help|Help]]
@@ -14,6 +13,7 @@ _Tutorials are available at the conference websites_
 * [LDMSCON](https://sites.google.com/view/ldmscon)
 * [[LDMSCON2020 Notes]]
 * [[LDMSCON2020 single node container]]
+* [[dockerhub short guide]]
 ## LDMS v4 Documentation
 ### Basic
 * [[QuickStart|QuickStart-(v4)]]
