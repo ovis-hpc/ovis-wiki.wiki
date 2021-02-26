@@ -39,7 +39,7 @@ _Tutorials are available at the conference websites_
 
 <!-- #### LDMSCON Tutorials -->
 <!-- <a href="https://sites.google.com/view/LDMSCON2020">LDMSCON2020</a> -->
-_Tutorials are available at the conference website_
+<!-- _Tutorials are available at the conference website_ -->
 <!-- [[LDMSCON2020 v4 Sampler and Store Writing Tutorial (pdf)|resources/LDMSCON2020/LDMSv4_SamplerStoreTutorials_LDMSCON2020.pdf]]. -->
 <!-- ##### <a href="https://sites.google.com/view/LDMSCON2019">LDMSCON2019</a>
 * [[LDMSCON2019 v4 Sampler and Store Writing Tutorial (pdf)|resources/LDMSCON2019/LDMSv4_SamplerStoreTutorials_LDMSCON2019.pdf]]. -->
