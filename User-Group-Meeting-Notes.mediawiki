@@ -30,7 +30,7 @@ __TOC__
 
 === Mailing List and Telecon Info ===
 LDMS User's group will meeting every other Mon at Noon Mountain. 
-Sign up for announcements at [[https://github.com/ovis-hpc/ovis-wiki/wiki/Mailing-Lists | https://github.com/ovis-hpc/ovis-wiki/wiki/Mailing-Lists]]
+Sign up for announcements at [[Mailing-Lists]]
 
 == LDMSCON - Annual LDMS Users Group Meetings ==
 * [[LDMSCON2020 | https://sites.google.com/view/LDMSCON2020]] @ Virtual Aug 4-6, 2020.
