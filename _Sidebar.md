@@ -6,7 +6,7 @@
 * [[Contributing patches]]
 * [[User Group Meeting Notes]] - _BiWeekly!_
 * [Publications](https://github.com/ovis-hpc/ovis-publications/wiki) 
-* [[News|News]] - _now in Discussions_
+* [[News|News]] - _now in [Discussions](https://github.com/ovis-hpc/ovis/discussions)_
 * [[Help|Help]]
 ## LDMSCON
 _Tutorials are available at the conference websites_
