@@ -11,6 +11,9 @@ The software, its construction, packaging, installation, configuration, and oper
 [[Where to find the latest testing results]]
 Creating a unified public dashboard is difficult given the diversity of test methods and proprietary platforms. The link above captures the locations.
 
+[Test status page from SRN confluence page](https://wiki.sandia.gov/display/OVIS/OVIS-4+Jun-30-2020+Plugin+function+testing+results)
+This provides the recent status test of the sampler and storage plugins. 
+
 Some bits of LDMS testing history:
 
 [SNL automated as-built testing](resources/2021/SNL-LDMS-Testing-Dec-2020.pdf) describes work enabling
