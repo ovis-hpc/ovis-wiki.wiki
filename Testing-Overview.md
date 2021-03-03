@@ -9,12 +9,12 @@ The OVIS project provides software intended to work in a variety of evolving Hig
 The software, its construction, packaging, installation, configuration, and operation all have numerous features to be tested. Documenting and testing these evolving features and their many combinations is the topic of the link above.
 
 [[Where to find the latest testing results]]
-Creating a unified public dashboard is difficult given the diversity of test methods and proprietary platforms. The link above captures the locations.
-
-[Test status page from SRN confluence page](https://wiki.sandia.gov/display/OVIS/OVIS-4+Jun-30-2020+Plugin+function+testing+results)
-This provides the recent status test of the sampler and storage plugins. 
+Creating a unified public dashboard is difficult given the diversity of test methods and proprietary platforms. The link above captures the locations. 
 
 Some bits of LDMS testing history:
 
 [SNL automated as-built testing](resources/2021/SNL-LDMS-Testing-Dec-2020.pdf) describes work enabling
 build-time and automated testing of LDMSD in its build and production deployment environments, including single node and cluster test modes.
+
+[Test status page from SRN confluence page](https://wiki.sandia.gov/display/OVIS/OVIS-4+Jun-30-2020+Plugin+function+testing+results)
+This provides the test results of the sampler and storage plugins through the ldms-static-test script.
