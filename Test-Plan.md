@@ -1,5 +1,8 @@
 This is the test plan for all parts of LDMS
 
+<details><summary>Table Of Contents</summary>
+<p>
+
 - [LDMSD](#LDMSD)
   * [Plugins](#plugins)
     + [Platforms](#platforms)
@@ -28,7 +31,6 @@ This is the test plan for all parts of LDMS
        + [Make](#Make)
        + [RPM Packaging](#RPM-packaging)
   * [Arrays](#arrays)
-
 - [Testing Methods and Infrastructure](#testing-methods-and-infrastructure)
   * [Github](#github)
     + [Pull Request Actions](#pull-request-actions)
@@ -42,6 +44,8 @@ This is the test plan for all parts of LDMS
     + [Sub-sub-heading](#)
 
 <!-- toc -->
+</p>
+</details>
 
 # LDMSD
 
