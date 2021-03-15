@@ -18,3 +18,5 @@ build-time and automated testing of LDMSD in its build and production deployment
 
 [Test status page from SRN confluence page](https://wiki.sandia.gov/display/OVIS/OVIS-4+Jun-30-2020+Plugin+function+testing+results)
 This provides the test results of the sampler and storage plugins through the ldms-static-test script.
+
+[Test Plan](Test Plan) page provides the tests for all current features.
