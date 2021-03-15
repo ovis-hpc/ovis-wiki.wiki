@@ -44,7 +44,7 @@ Note - For every table without a specified "Fail", "Pass", or "Xfail" column, pl
 | lustre (if built with --enable-lustre       |                                             |                                             |                                             |                                             |                                             |                                             |
 | nvidia (if built with --enable-cray_nvidia) |                                             |                                             |                                             |                                             |                                             |                                             |
 
-Where ```<namespace>``` is the namespace options listed in the first column
+* Where ```<namespace>``` is the namespace options listed in the first column
 
 ### cray_aries_r_sampler
 | Options ```<namespace>```| hsn_metrics_type=0; off_```<namespace>```=0 | hsn_metrics_type=1; off_```<namespace>```=0 | hsn_metrics_type=2; off_```<namespace>```=0 | hsn_metrics_type=0; off_```<namespace>```=1 | hsn_metrics_type=1; off_```<namespace>```=1 | hsn_metrics_type=2; off_```<namespace>```=1 |
@@ -58,7 +58,8 @@ Where ```<namespace>``` is the namespace options listed in the first column
 | lustre (if built with --enable-lustre       |                                             |                                             |                                             |                                             |                                             |                                             |
 | nvidia (if built with --enable-cray_nvidia) |                                             |                                             |                                             |                                             |                                             |                                             |
 | energy                                      |                                             |                                             |                                             |                                             |                                             |                                             |
-Where ```<namespace>``` is the namespace options listed in the first column
+
+* Where ```<namespace>``` is the namespace options listed in the first column
 ## [dstat](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/dstat/Plugin_dstat.man)
 | Options ```<bool>```         | io=0 | stat=0 | statm=0 | mmalloc=0 | fd=0 | io=1 | stat=1 | statm=1 | mmalloc=1 | fd=1 |
 |------------------------------|------|--------|---------|-----------|------|------|--------|---------|-----------|------|
@@ -88,7 +89,7 @@ Where ```<namespace>``` is the namespace options listed in the first column
 | statm; mmalloc; fd           |      |        |         |           |      |      |        |         |           |      |
 | io; stat; statm; mmalloc; fd |      |        |         |           |      |      |        |         |           |      |
 
-Where the different combinations of options (io, stat, statm, malloc, and fd) are listed in the first column for each row. Since they are all boolean values, the rest of the columns contains the options of 0 (f, F, n, N) and 1 (t, T, y, Y)
+* Where the different combinations of options (io, stat, statm, malloc, and fd) are listed in the first column for each row. Since they are all boolean values, the rest of the columns contains the options of 0 (f, F, n, N) and 1 (t, T, y, Y)
 ## [edac](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/llnl/Plugin_edac.man)
 | Options               | max_mc=2 | max_csrow=4 | Description Error |
 |-----------------------|----------|-------------|-------------------|
@@ -126,7 +127,7 @@ Where the different combinations of options (io, stat, statm, malloc, and fd) ar
 | setgroup_rm                           |                                       |             |               |                           |                   |                   |                        |         |
 | set_group_ins                         |                                       |             |               |                           |                   |                   |                        |         |
 
-Where each option ending in \";\" is set.
+* Where each option ending in \";\" is set.
 
 ## [hello_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/hello_stream/Plugin_hello_sampler.man)
 * There are no options for this sampler other than the base class configuration attributes. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
@@ -160,7 +161,7 @@ Where each option ending in \";\" is set.
 | timing; node-name-map; metric-conf              |                         |                                    |                     |                            |                             |                               |                           |                                    |         |
 | port-number; timing; node-name-map; metric-conf |                         |                                    |                     |                            |                             |                               |                           |                                    |         |
 
-Where each option ending in \";\" is set in the configuration file.
+* Where each option ending in \";\" is set in the configuration file.
 
 ## [kgnilnd](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/kgnilnd/Plugin_kgnilnd.man)
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class.  Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
@@ -217,7 +218,7 @@ Where each option ending in \";\" is set in the configuration file.
 | load1min, load5min, load15min, runnable, scheduling_entities, newest_pid |               |                            |                    |
 | Default (all enabled)                                                    |               |                            |                    |
 
-Where each combination in the "Option" column is a list set to ```<mlist>```. Please see select the link associated with the sampler name for more information.
+* Where each combination in the "Option" column is a list set to ```<mlist>```. Please see select the link associated with the sampler name for more information.
 
 ## [lustre2_client](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_lustre2_client.man)
 | Options                                                                 | Pass | Fail | Xfail | Error Description |
