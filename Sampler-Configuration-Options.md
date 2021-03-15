@@ -43,6 +43,7 @@ Note - For every table without a specified "Fail", "Pass", or "Xfail" column, pl
 | procnetdev                                  |                                             |                                             |                                             |                                             |                                             |                                             |
 | lustre (if built with --enable-lustre       |                                             |                                             |                                             |                                             |                                             |                                             |
 | nvidia (if built with --enable-cray_nvidia) |                                             |                                             |                                             |                                             |                                             |                                             |
+
 Where ```<namespace>``` is the namespace options listed in the first column
 
 ### cray_aries_r_sampler
@@ -88,7 +89,11 @@ Where ```<namespace>``` is the namespace options listed in the first column
 | io; stat; statm; mmalloc; fd |      |        |         |           |      |      |        |         |           |      |
 
 Where the different combinations of options (io, stat, statm, malloc, and fd) are listed in the first column for each row. Since they are all boolean values, the rest of the columns contains the options of 0 (f, F, n, N) and 1 (t, T, y, Y)
- 
+## [edac](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/llnl/Plugin_edac.man)
+| Options               | max_mc=2 | max_csrow=4 | Description Error |
+|-----------------------|----------|-------------|-------------------|
+| max_csrow=<max_csrow> |          |             |                   |
+| max_mc=<max_mc>       |          |             |                   |
 
 ## filesingle
 
@@ -154,6 +159,7 @@ Where each option ending in \";\" is set.
 | millis; timing; metric-conf                     |                         |                                    |                     |                            |                             |                               |                           |                                    |         |
 | timing; node-name-map; metric-conf              |                         |                                    |                     |                            |                             |                               |                           |                                    |         |
 | port-number; timing; node-name-map; metric-conf |                         |                                    |                     |                            |                             |                               |                           |                                    |         |
+
 Where each option ending in \";\" is set in the configuration file.
 
 ## [kgnilnd](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/kgnilnd/Plugin_kgnilnd.man)
@@ -161,12 +167,6 @@ Where each option ending in \";\" is set in the configuration file.
 
 ## [job_info](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/job_info/jobinfo.c)
 * There are no options (or man page) specific to this sampler. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
-
-## [edac](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/llnl/Plugin_edac.man)
-| Options               | max_mc=2 | max_csrow=4 |
-|:---------------------:|:--------:|:-----------:|
-| max_csrow=<max_csrow> |          |             |
-| max_mc=<max_mc>       |          |             |
 
 ## [lnet_stats](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_lnet_stats.man)
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
