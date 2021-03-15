@@ -1,4 +1,3 @@
-# Sampler Option Tables
 This page contains the sampler option configuration combinations. Each sampler has it's own table(s) containing the list of options associated to that sampler as well as the combinations for these options. 
 Each combination is a case that we plan to test within a testing infrastructure.
 
