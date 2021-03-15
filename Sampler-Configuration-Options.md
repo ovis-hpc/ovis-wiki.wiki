@@ -1,4 +1,4 @@
-This page contains the sampler option configuration combinations. Each sampler has it's own table(s) containing the list of options associated to that sampler as well as the combinations for these options. 
+This page contains the sampler configuration option combinations. Each sampler has it's own table(s) containing the list of options associated to that sampler as well as the combinations for these options. 
 Each combination is a case that we plan to test within a testing infrastructure.
 
 Note - For every table without a specified "Fail", "Pass", or "Xfail" column, please input a F/P/XF for each test result, respectively.
