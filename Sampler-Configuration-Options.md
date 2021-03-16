@@ -453,7 +453,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | stream, job_count, task_count |             |                 |                   |                   |
 | Default (no option is set)    |             |                 |                   |                   |
 
-* Where, if it is a pass/fail/xfail the result would be: P:F:XF for each row in columns 2-4.
+* Where, if it is a pass/fail/xfail the result would be: P:F:XF for each row in columns 2-3.
 
 ## [switchx](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/switchx.c)
 * TODO no manpage
