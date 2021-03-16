@@ -9,30 +9,20 @@ This is the test plan for all parts of LDMS
     + [Samplers](#samplers)
     + [Stores](#stores)
     + [Transports](#transports)
-    + [Authentication](#authentication)
-       + [Options](#options)
-       + [Interaction with Daemons](#Interaction-with-Daemons)
-  * [Configuration Files](#configuration-files)
+    + [Authentications](#authentications)
+  * [Configuration-Files](#configuration-files)
     + [Sampler](#sampler)
     + [Aggregator](#aggregator)
-       + [Producer Definitions](#producer-definitions)
-       + [Updater Definitions](#updater-definitions)
-       + [Instance Name](#intance-name)
     + [Storage](#storage)
-       + [Schema Name](#shema-name)
-    + [Language Implementation](#language-implementation)
+    + [Transport](#transport)
+    + [Authentication](#authentication)
   * [Application Stream](#application-stream)
-    + [Data Processing](#data-processing)
-    + [SOS Implementation](#sos-implementation)
   * [Logging](#logging)
-       + [Error Messages](#error-messages)
-       + [Log Rotation Interactions](#log-rotation-interactions)
   * [Build and Install](#build-and-install)
-       + [Make](#Make)
-       + [RPM Packaging](#RPM-packaging)
-  * [Arrays](#arrays)
+- [SOS/DSOS Storage](#sos-dsos-storage)
+- [Maestro Daemon Manager](maestro-daemon-manager)
 - [Testing Methods and Infrastructure](#testing-methods-and-infrastructure)
-  * [Github](#github)
+  * [GitHub](#github)
     + [Pull Request Actions](#pull-request-actions)
     + [Push Request Actions](#push-request-actions)
   * [Jenkins](#jenkins)
@@ -66,57 +56,57 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 | xc/cle7  |                  | voltrino |       |             | aries        |
 | power9   | vortex           |          |       |             |              |
 
-
+[[app_sampler | Sampler Configuration Options#app_sampler]]  
 ### Samplers
 | sampler             | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform   |
 |:-------------------:|:----------:|:------------------:|:------------------:|:---------------------------------------------:|:---------:|:----------------:|:----------:|
 | Ideal Case          | P          | y                  | y                  | n                                             | *         | y                | L          |
-| app_sampler         |            |                    |                    | y                                             |           |                  | S          |
-| appinfo             |            |                    |                    | y                                             |           |                  |            |
-| aries_mmr           |            |                    |                    |                                               |           |                  | C          |
-| array_example       | B          |                    |                    |                                               |           |                  | L          |
-| clock               | B          | y                  | n                  | n                                             | MC        | n                | L          |
-| cray_power_sampler  |            |                    |                    |                                               |           |                  | C          |
-| cray_system_sampler |            |                    |                    |                                               |           |                  | C          |
-| dstat               | P          | y                  |                    | y                                             |           |                  | L          |
-| filesingle          | P          | y                  |                    | y                                             |           |                  | L          |
-| generic_sampler     |            |                    |                    |                                               |           |                  | L          |
-| grp_test            | B          |                    |                    |                                               |           |                  | L          |
-| hello_sampler       | D          |                    |                    |                                               |           |                  | L          |
-| ibm_occ             | P          |                    |                    |                                               |           |                  | I          |
-| ibnet               | R          |                    |                    | n                                             |           |                  | M          |
+| [[app_sampler\| Sampler Configuration Options#app_sampler]]         |            |                    |                    | y                                             |           |                  | S          |
+| [[app_info\| Sampler Configuration Options#app_info]]             |            |                    |                    | y                                             |           |                  |            |
+| [[aries_mmr\| Sampler Configuration Options#aries_mmr]]          |            |                    |                    |                                               |           |                  | C          |
+| [[array_example\| Sampler Configuration Options#array_example]]       | B          |                    |                    |                                               |           |                  | L          |
+| [[clock \| Sampler Configuration Options#clock ]]              | B          | y                  | n                  | n                                             | MC        | n                | L          |
+| [[cray_power_sampler\| Sampler Configuration Options#cray_power_sampler]]  |            |                    |                    |                                               |           |                  | C          |
+| [[cray_system_sampler\| Sampler Configuration Options#cray_system_sampler]] |            |                    |                    |                                               |           |                  | C          |
+| [[dstat\| Sampler Configuration Options#dstat]]            | P          | y                  |                    | y                                             |           |                  | L          |
+| [[filesingle \| Sampler Configuration Options#filesingle ]]         | P          | y                  |                    | y                                             |           |                  | L          |
+| [[generic_sampler\| Sampler Configuration Options#generic_sampler]]     |            |                    |                    |                                               |           |                  | L          |
+| [[grp_test\| Sampler Configuration Options#grp_test]]            | B          |                    |                    |                                               |           |                  | L          |
+| [[hello_sampler\| Sampler Configuration Options#hello_sampler]]       | D          |                    |                    |                                               |           |                  | L          |
+| [[ibm_occ\| Sampler Configuration Options#ibm_occ]]            | P          |                    |                    |                                               |           |                  | I          |
+| [[ibnet\| Sampler Configuration Options#ibnet]]               | R          |                    |                    | n                                             |           |                  | M          |
 | _sampler_           | _status_   | _terminates_       | _2nd_              | _conflicting_                                 | _tested_  | _sampler_base_   | _platform_ |
-| job_info            | P          |                    |                    |                                               |           |                  | L          |
-| kgnilnd             | P          |                    |                    |                                               |           |                  | C          |
-| jobid               | P          |                    |                    | n                                             |           |                  | L          |
-| edac                | P          |                    |                    | y                                             |           |                  | L          |
-| lnet_stats          | P          |                    |                    | n                                             |           |                  | L          |
-| loadavg             | P          |                    |                    | n                                             |           |                  | L          |
-| lustre2_client      | P          |                    |                    | y                                             |           |                  | L          |
-| llnl-lustre-*       | P          |                    |                    | n                                             |           |                  | L          |
-| meminfo             | P          | y                  | n                  | y                                             | MC        | y                | L          |
-| msr_interlagos      |            |                    |                    | y                                             |           |                  | C          |
-| opa2                | P          |                    |                    | n                                             |           |                  | O          |
-| papi_sampler        |            |                    |                    | y                                             |           |                  | L          |
-| perfevent           |            |                    |                    |                                               |           |                  | L          |
-| procdiskstats       |            |                    |                    |                                               |           |                  | L          |
+| [[job_info\| Sampler Configuration Options#job_info]]            | P          |                    |                    |                                               |           |                  | L          |
+| [[kgnilnd\| Sampler Configuration Options#kgnilnd]]             | P          |                    |                    |                                               |           |                  | C          |
+| [[jobid\| Sampler Configuration Options#jobid]]               | P          |                    |                    | n                                             |           |                  | L          |
+| [[edac\| Sampler Configuration Options#edac]]                | P          |                    |                    | y                                             |           |                  | L          |
+| [[lnet_stats\| Sampler Configuration Options#lnet_stats]]          | P          |                    |                    | n                                             |           |                  | L          |
+| [[loadavg\| Sampler Configuration Options#loadavg]]             | P          |                    |                    | n                                             |           |                  | L          |
+| [[lustre2_client\| Sampler Configuration Options#lustre2_client]]      | P          |                    |                    | y                                             |           |                  | L          |
+| [[llnl-lustre-* \| Sampler Configuration Options#llnl-lustre-*]]       | P          |                    |                    | n                                             |           |                  | L          |
+| [[meminfo\| Sampler Configuration Options#meminfo]]             | P          | y                  | n                  | y                                             | MC        | y                | L          |
+| [[msr_interlagos\| Sampler Configuration Options#msr_interlagos]]      |            |                    |                    | y                                             |           |                  | C          |
+| [[opa2\| Sampler Configuration Options#opa2]]                | P          |                    |                    | n                                             |           |                  | O          |
+| [[papi_sampler\| Sampler Configuration Options#papi_sampler]]        |            |                    |                    | y                                             |           |                  | L          |
+| [[perfevent\| Sampler Configuration Options#perfevent]]          |            |                    |                    |                                               |           |                  | L          |
+| [[procdiskstats\| Sampler Configuration Options#procdiskstats]]       |            |                    |                    |                                               |           |                  | L          |
 | _sampler_           | _status_   | _terminates_       | _2nd_              | _conflicting_                                 | _tested_  | _sampler_base_   | _platform_ |
-| procinterrupts      | P          |                    |                    | y                                             |           |                  | L          |
-| procnetdev          | P          |                    |                    | y                                             |           |                  | L          |
-| procnfs             | P          |                    |                    | n                                             |           |                  | L          |
-| procstat            | P          |                    |                    | y                                             |           |                  | L          |
-| sampler_atasmart    |            |                    |                    |                                               |           |                  | L          |
-| shm                 | D          |                    |                    | y                                             |           |                  | L          |
-| slurm_sampler       | D          |                    |                    |                                               |           |                  | L          |
-| switchx             |            |                    |                    |                                               |           |                  |            |
-| switchx_eth         |            |                    |                    |                                               |           |                  |            |
-| synthetic           | B          |                    |                    | n                                             |           |                  | L          |
-| sysclassib          | P          |                    |                    | y                                             |           |                  | M          |
-| syspapi             | P          |                    |                    | y                                             |           |                  | L          |
-| test_sampler        | B          |                    |                    |                                               |           |                  | L          |
-| tx2mon              | P          | y                  |                    | n                                             |           |                  | T          |
-| variable            | B          |                    |                    | y                                             |           |                  | L          |
-| vmstat              | P          |                    |                    | y                                             |           |                  | L          |
+| [[procinterrupts\| Sampler Configuration Options#procinterrupts]]      | P          |                    |                    | y                                             |           |                  | L          |
+| [[procnetdev\| Sampler Configuration Options#procnetdev]]          | P          |                    |                    | y                                             |           |                  | L          |
+| [[procnfs\| Sampler Configuration Options#procnfs]]             | P          |                    |                    | n                                             |           |                  | L          |
+| [[procstat\| Sampler Configuration Options#procstat]]            | P          |                    |                    | y                                             |           |                  | L          |
+| [[sampler_atasmart\| Sampler Configuration Options#sampler_atasmart]]    |            |                    |                    |                                               |           |                  | L          |
+| [[shm\| Sampler Configuration Options#shm]]                 | D          |                    |                    | y                                             |           |                  | L          |
+| [[slurm_sampler\| Sampler Configuration Options#slurm_sampler]]       | D          |                    |                    |                                               |           |                  | L          |
+| [[switchx\| Sampler Configuration Options#switchx]]             |            |                    |                    |                                               |           |                  |            |
+| [[switchx_eth\| Sampler Configuration Options#switchx_eth]]         |            |                    |                    |                                               |           |                  |            |
+| [[synthetic\| Sampler Configuration Options#synthetic]]           | B          |                    |                    | n                                             |           |                  | L          |
+| [[sysclassib\| Sampler Configuration Options#sysclassib]]          | P          |                    |                    | y                                             |           |                  | M          |
+| [[syspapi\| Sampler Configuration Options#syspapi]]             | P          |                    |                    | y                                             |           |                  | L          |
+| [[test_sampler\| Sampler Configuration Options#test_sampler]]        | B          |                    |                    |                                               |           |                  | L          |
+| [[tx2mon\| Sampler Configuration Options#tx2mon]]              | P          | y                  |                    | n                                             |           |                  | T          |
+| [[variable\| Sampler Configuration Options#variable]]            | B          |                    |                    | y                                             |           |                  | L          |
+| [[vmstat\| Sampler Configuration Options#vmstat]]              | P          |                    |                    | y                                             |           |                  | L          |
 | _sampler_           | _status_   | _terminates_       | _2nd_              | _conflicting_                                 | _tested_  | _sampler_base_   | _platform_ |
 
 
@@ -145,3 +135,94 @@ __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- 
 | fabric | n/a     | n/a  | n/a   | n/a     | n/a  | n/a   |             |      |       |            |      |       |             |      |       |
 | rdma   | n/a     | n/a  | n/a   | n/a     | n/a  | n/a   |             |      |       |            |      |       |             |      |       |
 | ugni   |         |      |       | n/a     |      |       |             |      |       | n/a        | n/a  | n/a   | n/a         | n/a  | n/a   |
+
+### Authentications
+
+
+## Configuration Files
+
+* New LDMSD configuration language implementation
+  * Tested by:
+### Sampler
+* Sampler plugins and their option combinations
+  * Tested by: make installcheck, SNL jenkins
+List of option combination table(s) for each sampler configuration file can be found on the [[Sampler Configuration Options]] wiki page. The links provided in the sampler table above also direct you to this page. 
+
+### Aggregator
+* Producer definitions
+  * Tested by: 
+* Updater definitions 
+  * Tested by:
+* Set instance management at producers and at aggregators
+  * Tested by:
+* Handling instance name conflicts 
+  * Tested by:
+### Storage
+* Storage plugin option combinations
+  * Tested by: make installcheck
+* Handling and detecting schema name conflicts at store plugins
+  * Tested by:
+### Transport
+* Transport plugin option combinations
+  * Tested by:
+### Authentication
+* Authentication plugin options
+  * Tested by: ldms-test, make installcheck
+* Interactions with the daemon startup command line
+  * Tested by:
+### Arrays
+* Set arrays
+  * Tested by: ldms-test
+
+### Application Stream 
+Application stream data processing
+  * Tested by:
+* Ingesting stream data to SOS store
+  * Tested by:
+
+## Logging
+* Readability and utility of ldmsd error messages intended for admins/users
+  * Reviewed by:
+* Logging daemon events and interactions with log rotation methods
+  * Tested by:
+
+## Build and Install
+ 
+* Build process
+  * Tested by: github actions, SNL jenkins
+* Install process
+  * Tested by: github actions, SNL jenkins
+* RPM package process for specific platforms and platform families
+  * Tested by: SNL jenkins, SNL OBS
+* Configuration with various build option combinations
+  * Tested by: github actions, SNL jenkins
+* Configuration with various build option combinations
+  * Tested by: github actions, SNL jenkins
+
+# SOS/DSOS storage
+* DSOS configuration
+  * Tested by:
+* DSOS scaling
+  * Tested by:
+* DSOS version compatibility
+  * Tested by:
+* DSOS query language(s)
+  * Tested by:
+# Maestro daemon manager
+* aggregator balancing
+  * Tested by:
+* sampler daemon schedule change
+  * Tested by:
+* sampler daemon metrics reconfiguration
+  * Tested by:
+
+# Testing Methods and Infrastructure
+## GitHub
+### Pull Request Actions
+### Push Request Actions
+## Jenkins
+## Test Script Repositories
+## System Verification Testing
+
+# LDMS Visualization
+## Grafana
