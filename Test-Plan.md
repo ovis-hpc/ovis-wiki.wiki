@@ -56,7 +56,7 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 | xc/cle7  |                  | voltrino |       |             | aries        |
 | power9   | vortex           |          |       |             |              |
 
-[[app_sampler | Configuration Options#app_sampler]]  
+
 ### Samplers
 | sampler             | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform   |
 |:-------------------:|:----------:|:------------------:|:------------------:|:---------------------------------------------:|:---------:|:----------------:|:----------:|
