@@ -1,8 +1,11 @@
-This page contains the option combinations for the sampler configurations. Each sampler has it's own table(s) containing the list of options associated to that sampler as well as the combinations for these options. 
+This page contains the **option combinations for the sampler, store, transport and authentication configuration files**. Each sampler has it's own table(s) containing the list of options associated to that sampler as well as the combinations for these options. 
 Each combination is a case that we plan to test within a testing infrastructure.
 
-Note - For every table without a specified "Fail", "Pass", or "Xfail" column, please input a F/P/XF for each test result, respectively.
+Notes 
+- For every table without a specified **"Fail"**, **"Pass"**, or **"Xfail"** column, please input a **F/P/XF** for each test case result, respectively.
+- All bolded text in the tables should be tested as **expected failures** (e.g. **Xfail**)
 
+# Samplers 
 ## [app_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_app_sampler.man)
 
 | Options                                                         | Pass | Fail | Xfail | Description Error |
@@ -127,7 +130,7 @@ Note - For every table without a specified "Fail", "Pass", or "Xfail" column, pl
 | setgroup_rm                           |                                       |             |               |                           |                   |                   |                        |         |
 | set_group_ins                         |                                       |             |               |                           |                   |                   |                        |         |
 
-* Where each option ending in \";\" is set.
+* Where each option ending in \";\" is set in the configuration file.
 
 ## [hello_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/hello_stream/Plugin_hello_sampler.man)
 * There are no options for this sampler other than the base class configuration attributes. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
@@ -232,10 +235,10 @@ Note - For every table without a specified "Fail", "Pass", or "Xfail" column, pl
 | osc_path =\<oscpath\>; mdc_path=\<mdcpath\>; llite_path =\<llitepath\>  |      |      |       |                   |
 | Default (no path is set in config file)                                 |      |      |       |                   |
 
-## [llnl-lustre-*]
+## llnl-lustre-*
 * TODO
 
-## [meminfo] (https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/meminfo/Plugin_meminfo.man)
+## [meminfo](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/meminfo/Plugin_meminfo.man)
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
 
 # [msr_interlagos](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_msr_interlagos.man)
@@ -629,3 +632,119 @@ Use the following table as a guide to create the correct test cases and identify
 | schema; component_id; job_set; job_id; app_id; job_start; job_end |      |      |       |                   |
 </details>
 
+# Stores 
+
+## [store_csv](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
+| Options                      | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Combinations of 6 | Combinations of 7 | Combinations of 8 | Combinations of 9 | Combinations of 10 | Combinations of 11 | Combinations of 12 |
+|------------------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|--------------------|--------------------|--------------------|
+| altheader=0                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| altheader=!0                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| typeheader=0                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| typeheader=1                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| typeheader=2                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| ietfcsv=0                    |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| ietfscv=1                    |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| buffer=0                     |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| buffer=1                     |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| buffer=N                     |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| buffertype=2                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| buffertype=4                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| rolltype=1                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| rolltype=2                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| rolltype=3                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| rolltype=4                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| rolltype=5                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| rollover=0                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| rollover=2                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| userdata=0                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| userdata=!0                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| create_perm=0                |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| create_perm=0600             |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| create_uid=\<numeric-uid\>   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| create_gid=\<numeric-gid\>   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| rename_template=\<metapath\> |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| Default (no values set)      |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+
+| Options for rename_template         | Pass | Fail | Xfail | Description Error |
+|-------------------------------------|------|------|-------|-------------------|
+| rename_uid; rename_gid              |      |      |       |                   |
+| rename_perm                         |      |      |       |                   |
+| rename_uid; rename_gid; rename_perm |      |      |       |                   |
+|                                     |      |      |       |                   |
+
+## [store_flatfile](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/store_flatfile/Plugin_store_flatfile.man)
+| Options                              | Pass | Fail | Xfail | Error Description |
+|--------------------------------------|------|------|-------|-------------------|
+| schema=meminfo                       |      |      |       |                   |
+| schema=vmstat                        |      |      |       |                   |
+| schema=dstat                         |      |      |       |                   |
+| schema=meminfo; metric=Active        |      |      |       |                   |
+| schema=vmstat; metric=nr_free_pages  |      |      |       |                   |
+| schema=dstat; metric=read_bytes      |      |      |       |                   |
+
+## [store_function_csv](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_function_csv.man)
+| Options           | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Combinations of 6 |
+|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
+| altheader=0       |                   |                   |                   |                   |                   |                   |
+| altheader=!0      |                   |                   |                   |                   |                   |                   |
+| ageusec=<ageusec> |                   |                   |                   |                   |                   |                   |
+| buffer=0          |                   |                   |                   |                   |                   |                   |
+| buffer=1          |                   |                   |                   |                   |                   |                   |
+| buffer=N          |                   |                   |                   |                   |                   |                   |
+| buffertype=3      |                   |                   |                   |                   |                   |                   |
+| buffertype=4      |                   |                   |                   |                   |                   |                   |
+| rolltype=1        |                   |                   |                   |                   |                   |                   |
+| rolltype=2        |                   |                   |                   |                   |                   |                   |
+| rolltype=3        |                   |                   |                   |                   |                   |                   |
+| rolltype=4        |                   |                   |                   |                   |                   |                   |
+| rollover=0        |                   |                   |                   |                   |                   |                   |
+| rollover=2        |                   |                   |                   |                   |                   |                   |
+
+## [store_sos](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
+| Options                             | Pass | Fail | Xfail | Error Description |
+|-------------------------------------|------|------|-------|-------------------|
+| schema=meminfo                      |      |      |       |                   |
+| schema=vmstat                       |      |      |       |                   |
+| schema=dstat                        |      |      |       |                   |
+| schema=meminfo; metric=Active       |      |      |       |                   |
+| schema=vmstat; metric=nr_free_pages |      |      |       |                   |
+| **schema=vmstat; metric=Active**    |      |      |       |                   |
+| schema=dstat; metric=read_bytes     |      |      |       |                   |
+
+# Transports
+## [sock](#)
+## [fabric](#)
+## [rdma](#)
+## [ugini](#)
+
+# Authentications
+* Usage: 
+Include ```-a <authentication-name> [options]``` at the end of the ldmsd command.
+## [munge](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_munge.man)
+| Options                          | Pass | Fail | Xfail | Description Error |
+|----------------------------------|------|------|-------|-------------------|
+| -A socket=\<PATH\>               |      |      |       |                   |
+| Default PATH (-A socket not set) |      |      |       |                   |
+
+## [naive](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_naive.man)
+| Options                        | Pass | Fail | Xfail | Description Error |
+|--------------------------------|------|------|-------|-------------------|
+| -A uid=\<UID\>                 |      |      |       |                   |
+| -A gid=\<GID\>                 |      |      |       |                   |
+| -A uid=\<UID\>; -A gid=\<GID\> |      |      |       |                   |
+| Default (no options are set)   |      |      |       |                   |
+
+## [none](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_none.man)
+| Options                       | Pass | Fail | Xfail | Description Error |
+|-------------------------------|------|------|-------|-------------------|
+| -a none                       |      |      |       |                   |
+| Default (auth_non is not set) |      |      |       |                   |
+
+* NOTE: running "ldmsd -x sock:1024 -a none" is equivalent to simply running "ldmsd -x sock:1024"
+## [ovis](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_ovis.man)
+| Options                                               | secretword=ovisauthone | secretword=ldmstest | secretword=ldms (this should be Xfail) | Description Error |
+|-------------------------------------------------------|------------------------|---------------------|-------------------------------------------|-------------------|
+| -A conf=\<PATH\>                                      |                        |                     |                                           |                   |
+| export LDMS_AUTH_FILE=\<PATH\>                        |                        |                     |                                           |                   |
+| $HOME/.ldmsauth.conf (e.g. /etc/password/..)          |                        |                     |                                           |                   |
+| $SYSCONFIGDIR/ldmsauth.conf (e.g. /etc/ldmsauth.conf) |                        |                     |                                           |                   |
