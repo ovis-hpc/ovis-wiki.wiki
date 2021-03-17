@@ -1,9 +1,10 @@
-This page contains the **option combinations for the sampler, store, transport and authentication configuration files**. Each table(s) contains a list of plugin-specific options and their combinations.
-Each option and combination are the test cases in which we wish to test within of our current testing infrastructure (i.e. Jenkins, Github, ldms-test, etc.)
+This page contains the **option combinations for the sampler, store and authentication configurations**. 
 
-Notes 
-- For every table without a specified **"Fail"**, **"Pass"**, or **"Xfail"** column, please input a **F/P/XF** for each test case result, respectively.
+- Each table(s) contains a list of plugin-specific options and their combinations.
+- Each option and combination are the test cases in which we wish to test within a testing infrastructure (i.e. Jenkins, Github, ldms-test, etc.) 
+- For every table without a specified **"Fail", "Pass", or "Xfail"** column, please input a **F, P, or XF** for each test case result, respectively.
 - All bolded text in the tables should be tested as **expected failures** (e.g. **Xfail**)
+- All highlighed plugins (in blue) are links to the manpage or source code related to that plugin.
 
 # Samplers 
 * **Tested By**: make installcheck, SNL jenkins
@@ -21,8 +22,17 @@ Notes
 | stream=\<STREAM_NAME\>; metrics=\<METRICS\>; cfg_file=\<PATH\>  |      |      |       |                   |
 | Default values for all (not set)                                |      |      |       |                   |
 
-## appinfo
-* TODO no manpage
+## [appinfo](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/appinfo.c)
+| Options for \<metric type\>                                                       | Pass | Fail | Xfail | Error Description |
+|-----------------------------------------------------------------------------------|------|------|-------|-------------------|
+| metrics=\<metric name\>:appname                                                   |      |      |       |                   |
+| metrics=\<metric name\>:jobid                                                     |      |      |       |                   |
+| metrics=\<metric name\>:username                                                  |      |      |       |                   |
+| metrics=\<metric name\>:appname, \<metric name\>:jobid                            |      |      |       |                   |
+| metrics=\<metric name\>:appname, \<metric name\>:username                         |      |      |       |                   |
+| metrics=\<metric name\>:jobid, \<metric name\>:username                           |      |      |       |                   |
+| metrics=\<metric name\>:appname, \<metric name\>:jobid, \<metric name\>:username  |      |      |       |                   |
+
 ## [aries_mmr](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/aries_mmr/Plugin_aries_mmr.man) 
 | Options                | Pass | Fail | Xfail | Description Error |
 |------------------------|------|------|-------|-------------------|
@@ -34,8 +44,20 @@ Notes
 ## [clock](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_clock.man)
 * This samlper uses the sampler_base base class configuration attributes. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
-## cray_power_sampler
-* TODO no manpage
+## [cray_power_sampler](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/cray_power_sampler.c)
+| Options                                                      | hfinterval=200000; hfcount=500 | hfinterval=150000; hfcount=900 | Description Error |
+|--------------------------------------------------------------|--------------------------------|--------------------------------|-------------------|
+| hfinterval=\<hfinterval\>(microsec)                          |                                |                                |                   |
+| hfcount=\<hfcount\>                                          |                                |                                |                   |
+| with_jobid=(0\|1)                                             | n/a                            | n/a                            |                   |
+| hfinterval=\<hfinterval\>; hfcount=\<hfcount\>               |                                |                                |                   |
+| hfinterval=\<hfinterval\>; with_jobid=0                      |                                |                                |                   |
+| hfinterval=\<hfinterval\>; with_jobid=1                      |                                |                                |                   |
+| hfcount=\<hfcount\>; with_jobid=0                            |                                |                                |                   |
+| hfcount=\<hfcount\>; with_jobid=1                            |                                |                                |                   |
+| hfinterval=\<hfinterval\>; hfcount=\<hfcount\>; with_jobid=0 |                                |                                |                   |
+| hfinterval=\<hfinterval\>; hfcount=\<hfcount\>; with_jobid=1 |                                |                                |                   |
+| Default (nothing set)                                        | n/a                            | n/a                            |                   |
 
 ## [cray_system_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_cray_system_sampler_variants.man)
 ### cray_gemini_r_sampler
@@ -245,6 +267,8 @@ Notes
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 # [msr_interlagos](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_msr_interlagos.man)
+* This sampler is retired and used for experimental purposes.
+
 | Options                                                                | L3_CACHE_MISSES | DCT_RD_TOT | RW_DRAM_EXT | RW_DRAM_INT | TOT_CYC | TOT_INS | L1_DCM | RETIRED_FLOPS | VEC_INS | TLB_DM | maxcore  | Default |
 |------------------------------------------------------------------------|-----------------|------------|-------------|-------------|---------|---------|--------|---------------|---------|--------|----------|---------|
 | initialize                                                             |                 |            |             |             |         |         |        |               |         |        |          |         |
@@ -261,7 +285,7 @@ Notes
 | reassign; rewrite                                                      |                 |            |             |             |         |         |        |               |         |        |          |         |
 | ls                                                                     |                 |            |             |             |         |         |        |               |         |        |          |         |
 
-* Where the first row from columns 1-10 are the ```<metricname>``` options and ```<maxcore>``` needs to be >= the actual number of cores. Please see select the link associated with the sampler name for more information.
+* Where the first row from columns 1-10 are the metricname=```<name>``` options and ```<maxcore>``` needs to be >= the actual number of cores. Please see select the link associated with the sampler name for more information.
 
 ## [opa2](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_opa2.man)
 | Options                            | Pass | Fail | Xfail | Description Error |
@@ -286,10 +310,12 @@ Notes
 | stream(default); job_expiry(default) |      |      |       |                   |
 
 ## [perfevent](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_perfevent.man)
+* This sampler is retired and used for experimental purposes.
+
 Below are 6 tables each with their own option combinations depending on the ```id=<int>``` configuration.
 To better understand these option tables, it is highly encouraged to read through the [sampler manpage](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_perfevent.man)
 
-| Options action=add; id=0       | type=0                     | type=1 | type=2 | type=3 | type=4 | type=5 | type=6 | type=7 | type=8 | type=9 | action=init | action=ls | action=del metricname=<string> |
+| Options action=add; id=0       | type=0                     | type=1 | type=2 | type=3 | type=4 | type=5 | type=6 | type=7 | type=8 | type=9 | action=init | action=ls | action=del metricname=\<string\> |
 |--------------------------------|----------------------------|--------|--------|--------|--------|--------|--------|--------|--------|--------|-------------|-----------|--------------------------------|
 | action=init                    |                            |        |        |        |        |        |        |        |        |        |             |           |                                |
 | action=ls                      |                            |        |        |        |        |        |        |        |        |        |             |           |                                |
@@ -300,7 +326,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | pid=-1 and cpu>=0              |                            |        |        |        |        |        |        |        |        |        |             |           |                                |
 | pid=-1 and cpu=-1              |                            |        |        |        |        |        |        |        |        |        |             |           |                                |
 
-| Options action=add; id=1       | type=0                     | type=1 | type=2 | type=3 | type=4 | type=5 | type=6 | type=7 | type=8 | action=init | action=ls | action=del metricname=<string> |
+| Options action=add; id=1       | type=0                     | type=1 | type=2 | type=3 | type=4 | type=5 | type=6 | type=7 | type=8 | action=init | action=ls | action=del metricname=\<string\> |
 |--------------------------------|----------------------------|--------|--------|--------|--------|--------|--------|--------|--------|-------------|-----------|--------------------------------|
 | action=init                    |                            |        |        |        |        |        |        |        |        |             |           |                                |
 | action=ls                      |                            |        |        |        |        |        |        |        |        |             |           |                                |
@@ -311,7 +337,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | pid=-1 and cpu>=0              |                            |        |        |        |        |        |        |        |        |             |           |                                |
 | pid=-1 and cpu=-1              |                            |        |        |        |        |        |        |        |        |             |           |                                |
 
-| Options action=add; id=2       | action=init | action=ls | action=del metricname=<string> |
+| Options action=add; id=2       | action=init | action=ls | action=del metricname=\<string\> |
 |--------------------------------|-------------|-----------|--------------------------------|
 | action=init                    |             |           |                                |
 | action=ls                      |             |           |                                |
@@ -322,7 +348,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | pid=-1 and cpu>=0              |             |           |                                |
 | pid=-1 and cpu=-1              |             |           |                                |
 
-| Options action=add; id=3       | action=init | action=ls | action=del metricname=<string> | pid=0 and cpu=-1 | pid=0 and cpu>= 0 | pid>0 and cpu>=0 | pid=-1 and cpu>=0 | pid=-1 and cpu=-1 | Description Error |
+| Options action=add; id=3       | action=init | action=ls | action=del metricname=\<string\> | pid=0 and cpu=-1 | pid=0 and cpu>= 0 | pid>0 and cpu>=0 | pid=-1 and cpu>=0 | pid=-1 and cpu=-1 | Description Error |
 |--------------------------------|-------------|-----------|--------------------------------|------------------|-------------------|------------------|-------------------|-------------------|-------------------|
 | (0)\|(0<<8)\|(0<<16)           |             |           |                                |                  |                   |                  |                   |                   |                   |
 | (1)\|(0<<1)\|(0<<16)           |             |           |                                |                  |                   |                  |                   |                   |                   |
@@ -363,7 +389,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | action=ls                      |             |           |                                |                  |                   |                  |                   |                   |                   |
 | action=del metricname=\<string\>|             |           |                                |                  |                   |                  |                   |                   |                   |
 
-| Options action=add; id=4 add "raw" id value | action=init | action=ls | action=del metricname=<string> |
+| Options action=add; id=4 add "raw" id value | action=init | action=ls | action=del metricname=\<string\> |
 |---------------------------------------------|-------------|-----------|--------------------------------|
 | action=init                                 |             |           |                                |
 | action=ls                                   |             |           |                                |
@@ -374,7 +400,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | pid=-1 and cpu>=0                           |             |           |                                |
 | pid=-1 and cpu=-1                           |             |           |                                |
 
-| Options action=add; id=5       | action=init | action=ls | action=del metricname=<string> |
+| Options action=add; id=5       | action=init | action=ls | action=del metricname=\<string\> |
 |--------------------------------|-------------|-----------|--------------------------------|
 | action=init                    |             |           |                                |
 | action=ls                      |             |           |                                |
@@ -388,6 +414,8 @@ To better understand these option tables, it is highly encouraged to read throug
 
 
 ## [procdiskstats](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_procdiskstats.man)
+* This sampler is retired and used for experimental purposes.
+
 | Options             | Fail | Pass | Xfail | Description Error |
 |---------------------|------|------|-------|-------------------|
 | devices=\<devices\> |      |      |       |                   |
@@ -410,6 +438,8 @@ To better understand these option tables, it is highly encouraged to read throug
 
 
 ## [sampler_atasmart](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_sampler_atasmart.man)
+* This sampler is retired and used for experimental purposes.
+
 | Options         | Pass | Fail | Xfail | Description Error |
 |-----------------|------|------|-------|-------------------|
 | disks=/dev/sda  |      |      |       |                   |
@@ -417,6 +447,7 @@ To better understand these option tables, it is highly encouraged to read throug
 
 
 ## [shm](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_shm_sampler.man)
+* This sampler is retired and used for experimental purposes.
 
 | Options                                                               | Fail | Pass | Xfail | Description Error |
 |-----------------------------------------------------------------------|------|------|-------|-------------------|
@@ -462,9 +493,23 @@ To better understand these option tables, it is highly encouraged to read throug
 * Where, if it is a pass/fail/xfail the result would be: P:F:XF for each row in columns 2-3.
 
 ## [switchx](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/switchx.c)
-* TODO no manpage
+* This sampler is retired and used for experimental purposes.
+
+| Configurations                | Pass | Fail | Xfail | Description Error |
+|-------------------------------|------|------|-------|-------------------|
+| set=\<setname\>               |      |      |       |                   |
+| set=" "                       |      |      |       |                   |
+| **don't initialize ``set```** |      |      |       |                   |
+
 ## [switchx_eth](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/switchx_eth.c)
-* TODO no manpage
+* This sampler is retired and used for experimental purposes.
+
+| Configurations                | Pass | Fail | Xfail | Description Error |
+|-------------------------------|------|------|-------|-------------------|
+| set=\<setname\>               |      |      |       |                   |
+| set=" "                       |      |      |       |                   |
+| **don't initialize ``set```** |      |      |       |                   |
+
 ## [sysclassib](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_sysclassib.man)
 | Options                               | Pass | Fail | Xfail | Error Description |
 |---------------------------------------|------|------|-------|-------------------|
