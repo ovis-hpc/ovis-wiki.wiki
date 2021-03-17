@@ -1,7 +1,6 @@
-This is the test plan for all parts of LDMS
+This is the test plan for all parts of **LDMS**
 
 <details><summary>Table Of Contents</summary>
-<p>
 
 - [LDMSD](#LDMSD)
   * [Plugins](#plugins)
@@ -10,7 +9,7 @@ This is the test plan for all parts of LDMS
     + [Stores](#stores)
     + [Transports](#transports)
     + [Authentications](#authentications)
-  * [Configuration-Files](#configuration-files)
+  * [Configuration Options](#configuration Options)
     + [Sampler](#sampler)
     + [Aggregator](#aggregator)
     + [Storage](#storage)
@@ -34,7 +33,6 @@ This is the test plan for all parts of LDMS
     + [Sub-sub-heading](#)
 
 <!-- toc -->
-</p>
 </details>
 
 # LDMSD
@@ -58,6 +56,8 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 
 
 ### Samplers
+<details><summary>Table of Samplers</summary>
+
 | sampler             | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform   |
 |:-------------------:|:----------:|:------------------:|:------------------:|:---------------------------------------------:|:---------:|:----------------:|:----------:|
 | Ideal Case          | P          | y                  | y                  | n                                             | *         | y                | L          |
@@ -109,25 +109,30 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 | [[vmstat\| Configuration Options#vmstat]]              | P          |                    |                    | y                                             |           |                  | L          |
 | _sampler_           | _status_   | _terminates_       | _2nd_              | _conflicting_                                 | _tested_  | _sampler_base_   | _platform_ |
 
-
-Table abbreviations: 
-__Generic__: y,Y- yes, n,N- no.
-__Tested by__: MC- make check/make installcheck; LT- ldms-test.
-__Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
-__Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
-__Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+**Table abbreviations:** 
+- __Generic__: y,Y- yes, n,N- no.
+- __Tested by__: MC- make check/make installcheck; LT- ldms-test.
+- __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
+- __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
+- __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+</details>
 
 ### Stores
+<details><summary>Table of Stores</summary>
+
 | Plugin             | cle7/xc |      |       |           | cle6/xc                          |      |      |           | toss3/tlcc2 |      |       |                                                       | toss3/cts1 |      |       |           | toss3/cts1+ |      |       |           |
 |:------------------:|:-------:|:----:|:-----:|:---------:|:--------------------------------:|:----:|:----:|:---------:|:-----------:|:----:|:-----:|:-----------------------------------------------------:|:----------:|:----:|:-----:|:---------:|:-----------:|:----:|:-----:|:---------:|
 |                    | loads   | runs | leaks | exit leak | loads                            | runs | leak | exit leak | loads       | runs | leaks | exit leak                                             | loads      | runs | leaks | exit leak | loads       | runs | leaks | exit leak |
-| store_csv          | y       | y    | n     | n/a       | y                                | y    | n    | n/a       | y           | y    | n     |                                                       | y          | y    |       |           | y           | y    |       |           |
-| store_flatfile     | y       | y    | n     | n/a       | y                                | y    | n    | n/a       | y           | y    | y     | Fail: file ...store/node/meminfo-flatfile not created |            | y    |       |           | y           | y    |       |           |
-| store_function_csv | y       | y    | n     | n/a       | ovis-lib-configvars.sh not found |      |      |           | y           | y    |       |                                                       | y          | y    |       |           | y           | y    |       |           |
-| store_sos          |         |      |       |           |                                  |      |      |           |             |      |       |                                                       |            |      |       |           |             |      |       |           |
+| [[store_csv\| Configuration Options#store_csv]]          | y       | y    | n     | n/a       | y                                | y    | n    | n/a       | y           | y    | n     |                                                       | y          | y    |       |           | y           | y    |       |           |
+| [[store_flatfile\| Configuration Options#store_flatfile]]     | y       | y    | n     | n/a       | y                                | y    | n    | n/a       | y           | y    | y     | Fail: file ...store/node/meminfo-flatfile not created |            | y    |       |           | y           | y    |       |           |
+| [[store_function_csv\| Configuration Options#store_function_csv]] | y       | y    | n     | n/a       | ovis-lib-configvars.sh not found |      |      |           | y           | y    |       |                                                       | y          | y    |       |           | y           | y    |       |           |
+| [[store_sos\| Configuration Options#store_sos]]          |         |      |       |           |                                  |      |      |           |             |      |       |                                                       |            |      |       |           |             |      |       |           |
 | x                  |         |      |       |           |                                  |      |      |           |             |      |       |                                                       |            |      |       |           |             |      |       |           |
+</details>
 
 ### Transports
+<details><summary>Table of Transports</summary>
+
 | Plugin | cle7/xc |      |       | cle6/xc |      |       | toss3/tlcc2 |      |       | toss3/cts1 |      |       | toss3/cts1+ |      |       |
 |:------:|:-------:|:----:|:-----:|:-------:|:----:|:-----:|:-----------:|:----:|:-----:|:----------:|:----:|:-----:|:-----------:|:----:|:-----:|
 |        | loads   | runs | leaks | loads   | runs | leaks | loads       | runs | leaks | loads      | runs | leaks | loads       | runs | leaks |
@@ -135,19 +140,34 @@ __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- 
 | fabric | n/a     | n/a  | n/a   | n/a     | n/a  | n/a   |             |      |       |            |      |       |             |      |       |
 | rdma   | n/a     | n/a  | n/a   | n/a     | n/a  | n/a   |             |      |       |            |      |       |             |      |       |
 | ugni   |         |      |       | n/a     |      |       |             |      |       | n/a        | n/a  | n/a   | n/a         | n/a  | n/a   |
+</details>
 
 ### Authentications
+<details><summary>Table of Authentications</summary>
 
+| sampler                                 | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform |
+|-----------------------------------------|------------|--------------------|--------------------|-----------------------------------------------|-----------|------------------|----------|
+| Ideal Case                              | P          | y                  | y                  | n                                             | *         | y                | L        |
+| [[munge\| Configuration Options#munge]]  |            |                    |                    |                                               |           |                  |          |
+| [[naive\| Configuration Options#naive]] |            |                    |                    |                                               |           |                  |          |
+| [[none\| Configuration Options#none]]   |            |                    |                    |                                               |           |                  |          |
+| [[ovis\| Configuration Options#ovis]]   |            |                    |                    |                                               |           |                  |          |
 
-## Configuration Files
+**Table abbreviations:** 
+- __Generic__: y,Y- yes, n,N- no.
+- __Tested by__: MC- make check/make installcheck; LT- ldms-test.
+- __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
+- __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
+- __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+</details>
 
+## Configuration Options
+A list of table(s) containing the plugin-specific options and their combinations can be found on the [[Configuration Options]] wiki page. The links provided in the sampler table above also direct you to this page. 
 * New LDMSD configuration language implementation
   * Tested by:
 ### Sampler
 * Sampler plugins and their option combinations
   * Tested by: make installcheck, SNL jenkins
-
-List of option combination table(s) for each sampler configuration file can be found on the [[Configuration Options]] wiki page. The links provided in the sampler table above also direct you to this page. 
 
 ### Aggregator
 * Producer definitions
@@ -159,15 +179,18 @@ List of option combination table(s) for each sampler configuration file can be f
 * Handling instance name conflicts 
   * Tested by:
 ### Storage
-* Storage plugin option combinations
+* Storage plugin option combinations - Please see [[Configuration Options]].
   * Tested by: make installcheck
 * Handling and detecting schema name conflicts at store plugins
   * Tested by:
 ### Transport
-* Transport plugin option combinations
-  * Tested by:
+* Transport plugin config options
+  * Tested by: N/A
+  * The configuration-only transports have been removed from **ldmsd v4** to
+leverage the pluggable authentication capability in LDMS transport.
+
 ### Authentication
-* Authentication plugin options
+* Authentication plugin options - Please see [[Configuration Options]].
   * Tested by: ldms-test, make installcheck
 * Interactions with the daemon startup command line
   * Tested by:
