@@ -1,11 +1,13 @@
-This page contains the **option combinations for the sampler, store, transport and authentication configuration files**. Each sampler has it's own table(s) containing the list of options associated to that sampler as well as the combinations for these options. 
-Each combination is a case that we plan to test within a testing infrastructure.
+This page contains the **option combinations for the sampler, store, transport and authentication configuration files**. Each table(s) contains a list of plugin-specific options and their combinations.
+Each option and combination are the test cases in which we wish to test within of our current testing infrastructure (i.e. Jenkins, Github, ldms-test, etc.)
 
 Notes 
 - For every table without a specified **"Fail"**, **"Pass"**, or **"Xfail"** column, please input a **F/P/XF** for each test case result, respectively.
 - All bolded text in the tables should be tested as **expected failures** (e.g. **Xfail**)
 
 # Samplers 
+* **Tested By**: make installcheck, SNL jenkins
+
 ## [app_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_app_sampler.man)
 
 | Options                                                         | Pass | Fail | Xfail | Description Error |
@@ -18,8 +20,9 @@ Notes
 | metrics=\<METRICS\>; cfg_file=\<PATH\>                          |      |      |       |                   |
 | stream=\<STREAM_NAME\>; metrics=\<METRICS\>; cfg_file=\<PATH\>  |      |      |       |                   |
 | Default values for all (not set)                                |      |      |       |                   |
-## appinfo 
 
+## appinfo 
+* TODO no manpage
 ## [aries_mmr](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/aries_mmr/Plugin_aries_mmr.man) 
 | Options                | Pass | Fail | Xfail | Description Error |
 |------------------------|------|------|-------|-------------------|
@@ -27,9 +30,9 @@ Notes
 | Default (not set)      |      |      |       |                   |  
 
 ## array_example
-
+* TODO no manpage
 ## [clock](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_clock.man)
-* This samlper uses the sampler_base base class configuration attributes. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
+* This samlper uses the sampler_base base class configuration attributes. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 ## cray_power_sampler
 * TODO no manpage
@@ -133,7 +136,7 @@ Notes
 * Where each option ending in \";\" is set in the configuration file.
 
 ## [hello_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/hello_stream/Plugin_hello_sampler.man)
-* There are no options for this sampler other than the base class configuration attributes. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
+* There are no options for this sampler other than the base class configuration attributes. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 ## [ibm_occ](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/ibm_occ/ibm_occ.c)
 * TODO no manpage
@@ -167,13 +170,13 @@ Notes
 * Where each option ending in \";\" is set in the configuration file.
 
 ## [kgnilnd](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/kgnilnd/Plugin_kgnilnd.man)
-* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class.  Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
+* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class.  Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 ## [job_info](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/job_info/jobinfo.c)
-* There are no options (or man page) specific to this sampler. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
+* There are no options (or man page) specific to this sampler. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 ## [lnet_stats](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_lnet_stats.man)
-* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
+* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 ## [loadavg](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/loadavg/Plugin_loadavg.man)
 | Options metrics=```<mlist>```                                            | force_integer | Default (no force_integer) | Description Error  |
@@ -239,7 +242,7 @@ Notes
 * TODO
 
 ## [meminfo](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/meminfo/Plugin_meminfo.man)
-* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
+* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 # [msr_interlagos](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_msr_interlagos.man)
 | Options                                                                | L3_CACHE_MISSES | DCT_RD_TOT | RW_DRAM_EXT | RW_DRAM_INT | TOT_CYC | TOT_INS | L1_DCM | RETIRED_FLOPS | VEC_INS | TLB_DM | maxcore  | Default |
@@ -392,9 +395,9 @@ To better understand these option tables, it is highly encouraged to read throug
 
 
 ## [procinterrupts](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/procinterrupts/Plugin_procinterrupts.man)
-* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
+* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 ## [procnfs](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_procnfs.man)
-* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
+* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 ## [procstat](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/procstat/Plugin_procstat.man)
 | Options                 | Fail | Pass | Xfail | Description Error |
@@ -507,14 +510,14 @@ To better understand these option tables, it is highly encouraged to read throug
 | instance=vm1_1/variable; schema=string1 |      |      |       |                   |
 
 ## [vmstat](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/vmstat/Plugin_vmstat.man)
-* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for ldms_sampler_base and ldms_sampler_base.man for information about the base class configuration attributes.
+* There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 
 ## [ldms_sampler_base](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_sampler_base.man)
 <details>
   <summary>ldms_sampler_base</summary>
 
-Use the following two tables (Sampler and ldms_sampler_base Options) to generate the correct test case option combinations for each sampler and check if they Fail/Pass/Xfail.
+Use the following two tables (**Sampler** and **ldms_sampler_base** Options) to generate the correct test case option combinations for each sampler and check if they Fail/Pass/Xfail.
 | Sampler             | Pass             | Fail | Xfail | Description Error |
 |---------------------|------------------|------|-------|-------------------|
 | app_sampler         |                  |      |       |                   |
@@ -633,6 +636,7 @@ Use the following table as a guide to create the correct test cases and identify
 </details>
 
 # Stores 
+* **Tested By**: make installcheck
 
 ## [store_csv](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
 | Options                      | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Combinations of 6 | Combinations of 7 | Combinations of 8 | Combinations of 9 | Combinations of 10 | Combinations of 11 | Combinations of 12 |
@@ -711,15 +715,10 @@ Use the following table as a guide to create the correct test cases and identify
 | **schema=vmstat; metric=Active**    |      |      |       |                   |
 | schema=dstat; metric=read_bytes     |      |      |       |                   |
 
-# Transports
-## [sock](#)
-## [fabric](#)
-## [rdma](#)
-## [ugini](#)
-
 # Authentications
+* **Tested By**: ldms-test, make installcheck
 * Usage: 
-Include ```-a <authentication-name> [options]``` at the end of the ldmsd command.
+Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 ## [munge](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_munge.man)
 | Options                          | Pass | Fail | Xfail | Description Error |
 |----------------------------------|------|------|-------|-------------------|
@@ -735,12 +734,13 @@ Include ```-a <authentication-name> [options]``` at the end of the ldmsd command
 | Default (no options are set)   |      |      |       |                   |
 
 ## [none](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_none.man)
+
 | Options                       | Pass | Fail | Xfail | Description Error |
 |-------------------------------|------|------|-------|-------------------|
 | -a none                       |      |      |       |                   |
 | Default (auth_non is not set) |      |      |       |                   |
-
 * NOTE: running "ldmsd -x sock:1024 -a none" is equivalent to simply running "ldmsd -x sock:1024"
+
 ## [ovis](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_ovis.man)
 | Options                                               | secretword=ovisauthone | secretword=ldmstest | secretword=ldms (this should be Xfail) | Description Error |
 |-------------------------------------------------------|------------------------|---------------------|-------------------------------------------|-------------------|
