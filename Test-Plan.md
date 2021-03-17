@@ -9,7 +9,7 @@ This is the test plan for all parts of **LDMS**
     + [Stores](#stores)
     + [Transports](#transports)
     + [Authentications](#authentications)
-  * [Configuration Options](#configuration Options)
+  * [Configuration Options](#configuration-Options)
     + [Sampler](#sampler)
     + [Aggregator](#aggregator)
     + [Storage](#storage)
