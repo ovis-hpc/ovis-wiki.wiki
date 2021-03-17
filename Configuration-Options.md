@@ -21,7 +21,7 @@ Notes
 | stream=\<STREAM_NAME\>; metrics=\<METRICS\>; cfg_file=\<PATH\>  |      |      |       |                   |
 | Default values for all (not set)                                |      |      |       |                   |
 
-## appinfo 
+## appinfo
 * TODO no manpage
 ## [aries_mmr](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/aries_mmr/Plugin_aries_mmr.man) 
 | Options                | Pass | Fail | Xfail | Description Error |
@@ -102,14 +102,14 @@ Notes
 | max_csrow=<max_csrow> |          |             |                   |
 | max_mc=<max_mc>       |          |             |                   |
 
-## filesingle
+## [filesingle](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/filesingle/Plugin_filesingle.man)
 
 | Options \[timing\]                 | timing=0 | timing=2 | timing=5 | timing=10 | Description Error |
 |------------------------------------|----------|----------|----------|-----------|-------------------|
 | conf=<metric_definitions> [timing] |          |          |          |           |                   |
 | Default ([timing] not set)         |          |          |          |           |                   |
 
-## generic_sampler
+## [generic_sampler](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/generic_sampler.c)
 | Options                                 | Pass | Fail | Xfail | Description Error |
 |-----------------------------------------|------|------|-------|-------------------|
 | path=\<path\>                           |      |      |       |                   |
