@@ -216,50 +216,50 @@ Application stream data processing
 ## Build and Install
 <details><summary>Enable/Disable Options</summary>
 
- | Enable/Disable Options                                                                         | Default Enabled/Disabled (E/D) | --enable or --with  | --disable            | Error Description (if applicable) |
-|---------------------------------------------------------------------------------------------------|--------------------------------|---------------------|----------------------|-----------------------------------|
-| **TOP LEVEL OPTIONS**                                                                           | x                              | x                   | x                    | x                                 |
-| --enable\|disable-rpath                                                                           | D                              | N/A - do not enable |                      |                                   |
-| --enable\|disable-ldms                                                                            | E                              |                     | N/A - do not disable |                                   |
-| --enable\|disable-sos                                                                             | D                              |                     |                      |                                   |
-| --enable\|disable-ocm                                                                             | D                              | N/A - do not enable |                      |                                   |
-| --enable\|disable-baler                                                                           | D                              | N/A - do not enable |                      |                                   |
-| --enable\|disable-me                                                                              | D                              | N/A - do not enable |                      |                                   |
-| --enable\|disable-komondor                                                                        | D                              | N/A - do not enable |                      |                                   |
-| ** OVIS_LIB LEVEL OPTIONS **                                                                      |                                |                     |                      |                                   |
-| --enable\|disable-auth                                                                            | E                              |                     |                      |                                   |
-| --enable\|disable-sock                                                                            | E                              |                     |                      |                                   |
-| --enable\|disable-rdma                                                                            | D                              |                     |                      |                                   |
-| --enable\|disable-ugni                                                                            | D                              |                     |                      |                                   |
-| **LDMS LEVEL OPTIONS**                                                                            | x                              | x                   | x                    | x                                 |
-| --enable\|disable-ovis_auth                                                                       | E                              |                     |                      |                                   |
-| --enable\|disable-python                                                                          | E - if python and cython exist |                     |                      |                                   |
-| --enable\|disable-readline                                                                        | D                              |                     |                      |                                   |
-| --with-libevent \[=path\]                                                                         | N/A                            |                     |                      |                                   |
-| --with-libevent                                                                                   | N/A                            |                     |                      |                                   |
-| **Generic Sampler Options**                                                                       | x                              | x                   | x                    | x                                 |
-| --enable\|disable-meminfo                                                                         | E                              |                     |                      |                                   |
-| --enable\|disable-procinterrupts                                                                  | E                              |                     |                      |                                   |
-| --enable\|disable-procnfs                                                                         | E                              |                     |                      |                                   |
-| --enable\|disable-procnetdev                                                                      | E                              |                     |                      |                                   |
-| --enable\|disable-vmstat                                                                          | E                              |                     |                      |                                   |
-| --enable\|disable-lustre                                                                          | E                              |                     |                      |                                   |
-| **Cray-specific Sampler Options**                                                                 |                                |                     |                      |                                   |
-| --enable\|disable-kgnilnd                                                                         | D                              |                     |                      |                                   |
-| --enable\|disable-cray_system_sampler                                                             | D                              |                     |                      |                                   |
-| --enable\|disable-cray_system_sampler (--enable-gemini-gpcdr)                                     | D                              |                     |                      |                                   |
-| --enable\|disable-cray_system_sampler(--enable\|disable-aries-gpcdr)                              | D                              |                     |                      |                                   |
-| --enable\|disable-cray_system_sampler (--enable-gemini-gpcdr;--enable\|disable-aries-gpcdr)       |                                |                     |                      |                                   |
-| --enable\|disable-cray-nvidia OR --with-cray-nvidia-inc [=path] (only with cray_gemini_r_sampler) | D                              |                     |                      |                                   |
-| --with-rca \[=path\]                                                                              | N/A                            |                     |                      |                                   |
-| --with-rca                                                                                        | N/A                            |                     |                      |                                   |
-| --with-krca \[=path\]                                                                             | N/A                            |                     |                      |                                   |
-| --with-cray-hss-devel \[=path\]                                                                   | N/A                            |                     |                      |                                   |
-| --with-cray-hss-devel                                                                             | N/A                            |                     |                      |                                   |
-| --enable\|disable-aries-mmr (--with-aries-libgpcd LIBDIR, INCDIR)                                 | D                              |                     |                      |                                   |
-| **STORE OPTIONS**                                                                                 | x                              | x                   | x                    | x                                 |
-| --enable\|disable-csv                                                                             | E                              |                     |                      |                                   |
-| --enable\|disable-sos                                                                             | D                              |                     |                      |                                   |
+| Build and Install Options                                                                         | Default Enabled/Disabled (E/D) | --enable or --with  | --disable            | Error Description  |
+|---------------------------------------------------------------------------------------------------|--------------------------------|---------------------|----------------------|--------------------|
+| **TOP LEVEL OPTIONS**                                                                           | x                              | x                   | x                    | x                  |
+| --enable\|disable-rpath                                                                           | D                              | N/A - do not enable |                      |                    |
+| --enable\|disable-ldms                                                                            | E                              |                     | N/A - do not disable |                    |
+| --enable\|disable-sos                                                                             | D                              |                     |                      |                    |
+| --enable\|disable-ocm                                                                             | D                              | N/A - do not enable |                      |                    |
+| --enable\|disable-baler                                                                           | D                              | N/A - do not enable |                      |                    |
+| --enable\|disable-me                                                                              | D                              | N/A - do not enable |                      |                    |
+| --enable\|disable-komondor                                                                        | D                              | N/A - do not enable |                      |                    |
+| ** OVIS_LIB LEVEL OPTIONS **                                                                      |                                |                     |                      |                    |
+| --enable\|disable-auth                                                                            | E                              |                     |                      |                    |
+| --enable\|disable-sock                                                                            | E                              |                     |                      |                    |
+| --enable\|disable-rdma                                                                            | D                              |                     |                      |                    |
+| --enable\|disable-ugni                                                                            | D                              |                     |                      |                    |
+| **LDMS LEVEL OPTIONS**                                                                            | x                              | x                   | x                    | x                  |
+| --enable\|disable-ovis_auth                                                                       | E                              |                     |                      |                    |
+| --enable\|disable-python                                                                          | E - if python and cython exist |                     |                      |                    |
+| --enable\|disable-readline                                                                        | D                              |                     |                      |                    |
+| --with-libevent \[=path\]                                                                         | N/A                            |                     |                      |                    |
+| --with-libevent                                                                                   | N/A                            |                     |                      |                    |
+| **Generic Sampler Options**                                                                       | x                              | x                   | x                    | x                  |
+| --enable\|disable-meminfo                                                                         | E                              |                     |                      |                    |
+| --enable\|disable-procinterrupts                                                                  | E                              |                     |                      |                    |
+| --enable\|disable-procnfs                                                                         | E                              |                     |                      |                    |
+| --enable\|disable-procnetdev                                                                      | E                              |                     |                      |                    |
+| --enable\|disable-vmstat                                                                          | E                              |                     |                      |                    |
+| --enable\|disable-lustre                                                                          | E                              |                     |                      |                    |
+| **Cray-specific Sampler Options**                                                                 |                                |                     |                      |                    |
+| --enable\|disable-kgnilnd                                                                         | D                              |                     |                      |                    |
+| --enable\|disable-cray_system_sampler                                                             | D                              |                     |                      |                    |
+| --enable\|disable-cray_system_sampler (--enable-gemini-gpcdr)                                     | D                              |                     |                      |                    |
+| --enable\|disable-cray_system_sampler(--enable\|disable-aries-gpcdr)                              | D                              |                     |                      |                    |
+| --enable\|disable-cray_system_sampler (--enable-gemini-gpcdr;--enable\|disable-aries-gpcdr)       |                                |                     |                      |                    |
+| --enable\|disable-cray-nvidia OR --with-cray-nvidia-inc [=path] (only with cray_gemini_r_sampler) | D                              |                     |                      |                    |
+| --with-rca \[=path\]                                                                              | N/A                            |                     |                      |                    |
+| --with-rca                                                                                        | N/A                            |                     |                      |                    |
+| --with-krca \[=path\]                                                                             | N/A                            |                     |                      |                    |
+| --with-cray-hss-devel \[=path\]                                                                   | N/A                            |                     |                      |                    |
+| --with-cray-hss-devel                                                                             | N/A                            |                     |                      |                    |
+| --enable\|disable-aries-mmr (--with-aries-libgpcd LIBDIR, INCDIR)                                 | D                              |                     |                      |                    |
+| **STORE OPTIONS**                                                                                 | x                              | x                   | x                    | x                  |
+| --enable\|disable-csv                                                                             | E                              |                     |                      |                    |
+| --enable\|disable-sos                                                                             | D                              |                     |                      |                    |
 
 </details>
 
