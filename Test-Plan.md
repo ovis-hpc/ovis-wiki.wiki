@@ -15,10 +15,12 @@ This is the test plan for all parts of **LDMS**
     + [Storage](#storage)
     + [Transport](#transport)
     + [Authentication](#authentication)
+  * [Additional LDMSD Functionality](#addtional-ldmsd-functionality)
     + [Controller](#controller)
     + [Failover](#failover)
     + [SetGroup](#setgroup)
- * [Application Stream](#application-stream)
+    + [Arrays](#arrays)
+  * [Application Stream](#application-stream)
   * [Logging](#logging)
   * [Build and Install](#build-and-install)
 - [SOS/DSOS Storage](#sos-dsos-storage)
@@ -197,12 +199,32 @@ leverage the pluggable authentication capability in LDMS transport.
   * **Tested by:** ldms-test, make installcheck
 * Interactions with the daemon startup command line
   * **Tested by:**
-### Arrays
+
+## Additional LDMSD Functionality
 * Set arrays
   * **Tested by:** ldms-test
+<details><summary>Table of Other LDMSD Configurations</summary>
 
-### Application Stream 
-Application stream data processing
+| Additional LDMSD Configs                          | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform |
+|---------------------------------------------------|------------|--------------------|--------------------|-----------------------------------------------|-----------|------------------|----------|
+| Ideal Case                                        | P          | y                  | y                  | n                                             | *         | y                | L        |
+| [[failover\| Configuration Options#failover]]     | P          |                    |                    |                                               |           |                  | L        |
+| [[setgroup\| Configuration Options#setgroup]]     | P          |                    |                    |                                               |           |                  | L        |
+| [[ctl\| Configuration Options#ctl]]               | P          |                    |                    |                                               |           |                  | L        |
+| [[controller\| Configuration Options#controller]] | P          |                    |                    |                                               |           |                  | L        |
+| [[lsdate\| Configuration Options#lsdate]]         | P          |                    |                    |                                               |           |                  | L        |
+
+
+**Table abbreviations:** 
+- __Generic__: y,Y- yes, n,N- no.
+- __Tested by__: MC- make check/make installcheck; LT- ldms-test.
+- __Dev status__: B- Benchmark, R- deprecated, P- production, D- in development.
+- __Use sampler base__: Y- strictly, M- mixin functions only, O- overrides some base behaviors.
+- __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
+</details>
+
+## Application Stream 
+* Application stream data processing
   * **Tested by:**
 * Ingesting stream data to SOS store
   * **Tested by:**
@@ -216,7 +238,30 @@ Application stream data processing
 ## Build and Install
 <details><summary>Plugin Build & Install Options</summary>
 
-| Enable/Disable Options                                                                        | Default Enabled/Disabled (E/D) | --enable or --with  | --disable            | Error Description  |
+### Configuration Options
+
+* Below is the table containing the configuration options across various platforms for OVIS Build & Install (via Jenkins). More information about the specific enabled/disabled plugin options for each category can be found in the existing [Gitlab test script repository (for Jenkins)](https://gitlab-ex.sandia.gov/baallan/ovis-jenkins/-/tree/master/public/sandia)
+
+| Configure Options              | .\/autotool | .\/$base\/configure | make -j distcheck | make -j && make -j install | make -j && make -j install && make check && make installcheck | (enable all plugins) make -j && make -j install && make -j check && make -j installcheck | ./firerpms |
+|--------------------------------|-------------|---------------------|-------------------|----------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------|------------|
+| **OS Agnostic Configurations** | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
+| minimum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
+| noauth                         |             |                     |                   |                            |                                                               |                                                                                          |            |
+| **TOSS Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
+| ib                             |             |                     |                   |                            |                                                               |                                                                                          |            |
+| opa                            |             |                     |                   |                            |                                                               |                                                                                          |            |
+| genders                        |             |                     |                   |                            |                                                               |                                                                                          |            |
+| atasmart                       |             |                     |                   |                            |                                                               |                                                                                          |            |
+| rapl                           |             |                     |                   |                            |                                                               |                                                                                          |            |
+| toss-snl                       |             |                     |                   |                            |                                                               |                                                                                          |            |
+| toss-max                       |             |                     |                   |                            |                                                               |                                                                                          |            |
+| maximum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
+| **Cray Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
+| xc-genders                     |             |                     |                   |                            |                                                               |                                                                                          |            |
+| xc-normal                      |             |                     |                   |                            |                                                               |                                                                                          |            |
+| xc-max                         |             |                     |                   |                            |                                                               |                                                                                          |            |
+
+| Plugin Enable/Disable                                                                        | Default Enabled/Disabled (E/D) | --enable or --with  | --disable            | Error Description  |
 |---------------------------------------------------------------------------------------------------|--------------------------------|---------------------|----------------------|--------------------|
 | **TOP LEVEL OPTIONS**                                                                           | x                              | x                   | x                    | x                  |
 | --enable\|disable-rpath                                                                           | D                              | N/A - do not enable |                      |                    |
@@ -260,27 +305,6 @@ Application stream data processing
 | **STORE OPTIONS**                                                                                 | x                              | x                   | x                    | x                  |
 | --enable\|disable-csv                                                                             | E                              |                     |                      |                    |
 | --enable\|disable-sos                                                                             | D                              |                     |                      |                    |
-
-| Configure Options              | .\/autotool | .\/$base\/configure | make -j distcheck | make -j && make -j install | make -j && make -j install && make check && make installcheck | (enable all plugins) make -j && make -j install && make -j check && make -j installcheck | ./firerpms |
-|--------------------------------|-------------|---------------------|-------------------|----------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------|------------|
-| **OS Agnostic Configurations** | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
-| minimum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
-| noauth                         |             |                     |                   |                            |                                                               |                                                                                          |            |
-| **TOSS Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
-| ib                             |             |                     |                   |                            |                                                               |                                                                                          |            |
-| opa                            |             |                     |                   |                            |                                                               |                                                                                          |            |
-| genders                        |             |                     |                   |                            |                                                               |                                                                                          |            |
-| atasmart                       |             |                     |                   |                            |                                                               |                                                                                          |            |
-| rapl                           |             |                     |                   |                            |                                                               |                                                                                          |            |
-| toss-snl                       |             |                     |                   |                            |                                                               |                                                                                          |            |
-| toss-max                       |             |                     |                   |                            |                                                               |                                                                                          |            |
-| maximum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
-| **Cray Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
-| xc-genders                     |             |                     |                   |                            |                                                               |                                                                                          |            |
-| xc-normal                      |             |                     |                   |                            |                                                               |                                                                                          |            |
-| xc-max                         |             |                     |                   |                            |                                                               |                                                                                          |            |
-
-_1. Configuration Options for the build and install of LDMS across various platforms. More information about the specific enabled/disabled plugin options for each category can be found in the existing [Gitlab test script repository for Jenkins](https://gitlab-ex.sandia.gov/baallan/ovis-jenkins/-/tree/master/public/sandia)_
 
 </details>
 
