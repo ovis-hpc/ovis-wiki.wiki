@@ -40,7 +40,8 @@ This page contains the **option combinations for the sampler, store and authenti
 | Default (not set)      |      |      |       |                   |  
 
 ## array_example
-* TODO no manpage
+* TODO 
+
 ## [clock](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_clock.man)
 * This samlper uses the sampler_base base class configuration attributes. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
@@ -49,7 +50,7 @@ This page contains the **option combinations for the sampler, store and authenti
 |--------------------------------------------------------------|--------------------------------|--------------------------------|-------------------|
 | hfinterval=\<hfinterval\>(microsec)                          |                                |                                |                   |
 | hfcount=\<hfcount\>                                          |                                |                                |                   |
-| with_jobid=(0\|1)                                             | n/a                            | n/a                            |                   |
+| with_jobid=(0\|1)                                            | n/a                            | n/a                            |                   |
 | hfinterval=\<hfinterval\>; hfcount=\<hfcount\>               |                                |                                |                   |
 | hfinterval=\<hfinterval\>; with_jobid=0                      |                                |                                |                   |
 | hfinterval=\<hfinterval\>; with_jobid=1                      |                                |                                |                   |
@@ -58,6 +59,7 @@ This page contains the **option combinations for the sampler, store and authenti
 | hfinterval=\<hfinterval\>; hfcount=\<hfcount\>; with_jobid=0 |                                |                                |                   |
 | hfinterval=\<hfinterval\>; hfcount=\<hfcount\>; with_jobid=1 |                                |                                |                   |
 | Default (nothing set)                                        | n/a                            | n/a                            |                   |
+* _Where each option ending in \";" is set in the configuration file._
 
 ## [cray_system_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_cray_system_sampler_variants.man)
 ### cray_gemini_r_sampler
@@ -71,8 +73,7 @@ This page contains the **option combinations for the sampler, store and authenti
 | procnetdev                                  |                                             |                                             |                                             |                                             |                                             |                                             |
 | lustre (if built with --enable-lustre       |                                             |                                             |                                             |                                             |                                             |                                             |
 | nvidia (if built with --enable-cray_nvidia) |                                             |                                             |                                             |                                             |                                             |                                             |
-
-* Where ```<namespace>``` is the namespace options listed in the first column
+* _Where each option ending in \";" is set in the configuration file and ```<namespace>``` is the namespace options listed in the first column_
 
 ### cray_aries_r_sampler
 | Options ```<namespace>```| hsn_metrics_type=0; off_```<namespace>```=0 | hsn_metrics_type=1; off_```<namespace>```=0 | hsn_metrics_type=2; off_```<namespace>```=0 | hsn_metrics_type=0; off_```<namespace>```=1 | hsn_metrics_type=1; off_```<namespace>```=1 | hsn_metrics_type=2; off_```<namespace>```=1 |
@@ -86,8 +87,8 @@ This page contains the **option combinations for the sampler, store and authenti
 | lustre (if built with --enable-lustre       |                                             |                                             |                                             |                                             |                                             |                                             |
 | nvidia (if built with --enable-cray_nvidia) |                                             |                                             |                                             |                                             |                                             |                                             |
 | energy                                      |                                             |                                             |                                             |                                             |                                             |                                             |
+* _Where each option ending in \";" is set in the configuration file and ```<namespace>``` is the namespace options listed in the first column_
 
-* Where ```<namespace>``` is the namespace options listed in the first column
 ## [dstat](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/dstat/Plugin_dstat.man)
 | Options ```<bool>```         | io=0 | stat=0 | statm=0 | mmalloc=0 | fd=0 | io=1 | stat=1 | statm=1 | mmalloc=1 | fd=1 |
 |------------------------------|------|--------|---------|-----------|------|------|--------|---------|-----------|------|
@@ -117,7 +118,9 @@ This page contains the **option combinations for the sampler, store and authenti
 | statm; mmalloc; fd           |      |        |         |           |      |      |        |         |           |      |
 | io; stat; statm; mmalloc; fd |      |        |         |           |      |      |        |         |           |      |
 
-* Where the different combinations of options (io, stat, statm, malloc, and fd) are listed in the first column for each row. Since they are all boolean values, the rest of the columns contains the options of 0 (f, F, n, N) and 1 (t, T, y, Y)
+* _Where the different combinations of options (io, stat, statm, malloc, and fd) are listed in the first column for each row. Since they are all boolean values, the rest of the columns contains the options of 0 (f, F, n, N) and 1 (t, T, y, Y)._
+* _Each option ending in \";" is set in the configuration file._
+
 ## [edac](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/llnl/Plugin_edac.man)
 | Options               | max_mc=2 | max_csrow=4 | Description Error |
 |-----------------------|----------|-------------|-------------------|
@@ -140,6 +143,7 @@ This page contains the **option combinations for the sampler, store and authenti
 | path; mx=M1:T1                          |      |      |       |                   |
 | path; mx=M2:T2                          |      |      |       |                   |
 | Default (no options set in config file) |      |      |       |                   |
+* _Where each option ending in \";" is set in the configuration file._
 
 ## [grp_test (i.e. setgroup)](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
 | setgroup_add                          | setgroup_mod=```<interval, offset>``` | setgroup_rm | set_group_ins | producer=```<PRODUCER>``` | interval=10000000 | interval=15000000 | interval=20000000 usec | Default |
@@ -155,13 +159,13 @@ This page contains the **option combinations for the sampler, store and authenti
 | setgroup_rm                           |                                       |             |               |                           |                   |                   |                        |         |
 | set_group_ins                         |                                       |             |               |                           |                   |                   |                        |         |
 
-* Where each option ending in \";\" is set in the configuration file.
+* _Where each option ending in \";" is set in the configuration file._
 
 ## [hello_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/hello_stream/Plugin_hello_sampler.man)
 * There are no options for this sampler other than the base class configuration attributes. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
 ## [ibm_occ](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/ibm_occ/ibm_occ.c)
-* TODO no manpage
+* TODO 
 
 ## [ibnet](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/ibnet/Plugin_ibnet.man)
 | Options                                         | port-number=```<num>``` | millis=```<millisecond timeout>``` | timing=```<bool>``` | node-name-map=```<nmap>``` | metric-conf=port_query_time | metric-conf=port_query_offset | metric-conf=ib_query_time | metric-conf=port_data_process_time | Default |
@@ -189,7 +193,7 @@ This page contains the **option combinations for the sampler, store and authenti
 | timing; node-name-map; metric-conf              |                         |                                    |                     |                            |                             |                               |                           |                                    |         |
 | port-number; timing; node-name-map; metric-conf |                         |                                    |                     |                            |                             |                               |                           |                                    |         |
 
-* Where each option ending in \";\" is set in the configuration file.
+* _Where each option ending in \";\" is set in the configuration file._
 
 ## [kgnilnd](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/kgnilnd/Plugin_kgnilnd.man)
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class.  Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
@@ -246,7 +250,7 @@ This page contains the **option combinations for the sampler, store and authenti
 | load1min, load5min, load15min, runnable, scheduling_entities, newest_pid |               |                            |                    |
 | Default (all enabled)                                                    |               |                            |                    |
 
-* Where each combination in the "Option" column is a list set to ```<mlist>```. Please see select the link associated with the sampler name for more information.
+* _Where each combination in the "Option" column is a list set to ```<mlist>```. Please see select the link associated with the sampler name for more information._
 
 ## [lustre2_client](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_lustre2_client.man)
 | Options                                                                 | Pass | Fail | Xfail | Error Description |
@@ -259,6 +263,7 @@ This page contains the **option combinations for the sampler, store and authenti
 | mdc_path =\<mdcpath\>; llite_path =\<llitepath\>                        |      |      |       |                   |
 | osc_path =\<oscpath\>; mdc_path=\<mdcpath\>; llite_path =\<llitepath\>  |      |      |       |                   |
 | Default (no path is set in config file)                                 |      |      |       |                   |
+* _Where each option ending in \";" is set in the configuration file._
 
 ## llnl-lustre-*
 * TODO
@@ -266,8 +271,8 @@ This page contains the **option combinations for the sampler, store and authenti
 ## [meminfo](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/meminfo/Plugin_meminfo.man)
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
 
-# [msr_interlagos](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_msr_interlagos.man)
-* This sampler is retired and used for experimental purposes.
+## [msr_interlagos](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_msr_interlagos.man)
+* **This sampler is retired and used for experimental purposes.**
 
 | Options                                                                | L3_CACHE_MISSES | DCT_RD_TOT | RW_DRAM_EXT | RW_DRAM_INT | TOT_CYC | TOT_INS | L1_DCM | RETIRED_FLOPS | VEC_INS | TLB_DM | maxcore  | Default |
 |------------------------------------------------------------------------|-----------------|------------|-------------|-------------|---------|---------|--------|---------------|---------|--------|----------|---------|
@@ -285,7 +290,8 @@ This page contains the **option combinations for the sampler, store and authenti
 | reassign; rewrite                                                      |                 |            |             |             |         |         |        |               |         |        |          |         |
 | ls                                                                     |                 |            |             |             |         |         |        |               |         |        |          |         |
 
-* Where the first row from columns 1-10 are the metricname=```<name>``` options and ```<maxcore>``` needs to be >= the actual number of cores. Please see select the link associated with the sampler name for more information.
+* _Where the first row from columns 1-10 are the metricname=```<name>``` options and ```<maxcore>``` needs to be >= the actual number of cores. Please see select the link associated with the sampler name for more information._
+_* Each option ending in \";" is set in the configuration file._
 
 ## [opa2](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_opa2.man)
 | Options                            | Pass | Fail | Xfail | Description Error |
@@ -295,7 +301,7 @@ This page contains the **option combinations for the sampler, store and authenti
 | ports=<portlist> (3x port numbers) |      |      |       |                   |
 | Default (not set in config file)   |      |      |       |                   |
 
-* Where ```<portlist>``` is a comma separated list of ca_name.portnum. Default is '*'.
+* _Where ```<portlist>``` is a comma separated list of ca_name.portnum. Default is '*'._
 
 ## [papi_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_papi_sampler.man)
 | Options                              | Pass | Fail | Xfail | Description Error |
@@ -308,9 +314,10 @@ This page contains the **option combinations for the sampler, store and authenti
 | stream=STREAM; job_expiry=90sec      |      |      |       |                   |
 | stream=STREAM; job_expiry=120sec     |      |      |       |                   |
 | stream(default); job_expiry(default) |      |      |       |                   |
+* _Where each option ending in \";" is set in the configuration file._
 
 ## [perfevent](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_perfevent.man)
-* This sampler is retired and used for experimental purposes.
+* **This sampler is retired and used for experimental purposes.**
 
 Below are 6 tables each with their own option combinations depending on the ```id=<int>``` configuration.
 To better understand these option tables, it is highly encouraged to read through the [sampler manpage](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_perfevent.man)
@@ -414,7 +421,7 @@ To better understand these option tables, it is highly encouraged to read throug
 
 
 ## [procdiskstats](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_procdiskstats.man)
-* This sampler is retired and used for experimental purposes.
+* **This sampler is retired and used for experimental purposes.**
 
 | Options             | Fail | Pass | Xfail | Description Error |
 |---------------------|------|------|-------|-------------------|
@@ -438,7 +445,7 @@ To better understand these option tables, it is highly encouraged to read throug
 
 
 ## [sampler_atasmart](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_sampler_atasmart.man)
-* This sampler is retired and used for experimental purposes.
+* **This sampler is retired and used for experimental purposes.**
 
 | Options         | Pass | Fail | Xfail | Description Error |
 |-----------------|------|------|-------|-------------------|
@@ -447,7 +454,7 @@ To better understand these option tables, it is highly encouraged to read throug
 
 
 ## [shm](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_shm_sampler.man)
-* This sampler is retired and used for experimental purposes.
+* **This sampler is retired and used for experimental purposes.**
 
 | Options                                                               | Fail | Pass | Xfail | Description Error |
 |-----------------------------------------------------------------------|------|------|-------|-------------------|
@@ -476,6 +483,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | shm_index; shm_boxmax; shm_array_max; shm_set_timeout                 |      |      |       |                   |
 | shm_bowmax; shm_array_max; shm_metric_max; shm_set_timeout            |      |      |       |                   |
 | shm_index; shm_boxmax; shm_array_max; shm_metric_max; shm_set_timeout |      |      |       |                   |
+* _Where each option ending with \";" is set in the configuration file._
 
 ## [slurm_sampler](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_slurm_sampler.man)
 
@@ -484,31 +492,31 @@ To better understand these option tables, it is highly encouraged to read throug
 | stream= STREAM                |             |                 |                   |                   |
 | job_count= MAX_JOBS           |             |                 |                   |                   |
 | task_count= MAX_TASKS         |             |                 |                   |                   |
-| stream, job_count             |             |                 |                   |                   |
-| stream, task_count            |             |                 |                   |                   |
-| job_count, task_count         |             |                 |                   |                   |
-| stream, job_count, task_count |             |                 |                   |                   |
+| stream; job_count             |             |                 |                   |                   |
+| stream; task_count            |             |                 |                   |                   |
+| job_count; task_count         |             |                 |                   |                   |
+| stream; job_count; task_count |             |                 |                   |                   |
 | Default (no option is set)    |             |                 |                   |                   |
 
-* Where, if it is a pass/fail/xfail the result would be: P:F:XF for each row in columns 2-3.
+* _Where each option ending with \";" is set in the configuration file._
 
 ## [switchx](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/switchx.c)
-* This sampler is retired and used for experimental purposes.
+* **This sampler is retired and used for experimental purposes.**
 
 | Configurations                | Pass | Fail | Xfail | Description Error |
 |-------------------------------|------|------|-------|-------------------|
 | set=\<setname\>               |      |      |       |                   |
-| set=" "                       |      |      |       |                   |
-| **don't initialize ``set```** |      |      |       |                   |
+| set=\" "                      |      |      |       |                   |
+| **don't initialize ```set```**|      |      |       |                   |
 
 ## [switchx_eth](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/switchx_eth.c)
-* This sampler is retired and used for experimental purposes.
+* **This sampler is retired and used for experimental purposes.**
 
 | Configurations                | Pass | Fail | Xfail | Description Error |
 |-------------------------------|------|------|-------|-------------------|
 | set=\<setname\>               |      |      |       |                   |
-| set=" "                       |      |      |       |                   |
-| **don't initialize ``set```** |      |      |       |                   |
+| set=\" "                      |      |      |       |                   |
+| **don't initialize ```set```**|      |      |       |                   |
 
 ## [sysclassib](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_sysclassib.man)
 | Options                               | Pass | Fail | Xfail | Error Description |
@@ -521,7 +529,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | metrics_type=1; ports= CARD1.PORT1    |      |      |       |                   |
 | metrics_type=1; ports= CARD2.PORT2    |      |      |       |                   |
 | metrics_type(default); ports(default) |      |      |       |                   |
-
+* _Where each option ending with \";" is set in the configuration file._
 
 ## [syspapi](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_syspapi_sampler.man)
 | Options                                           | cfg_file=PATH | events=PAPI_TOT_INS | events=PAPI_TOT_CYC | Description Error |
@@ -534,6 +542,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | cumulative=0; auto_pause=1; cfg_file=PATH; events | n/a           |                     |                     |                   |
 | cumulative=1; auto_pause=0; cfg_file=PATH; events | n/a           |                     |                     |                   |
 | cumulative=1; auto_pause=1; cfg_file=PATH; events | n/a           |                     |                     |                   |
+* _Where each option ending with \";" is set in the configuration file._
 
 ## [tx2mon](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/tx2mon/Plugin_tx2mon.man)
 | Options                   | array=1 | auto-schema=1 | extra=1 | array=0 | auto=schema=0 | extra=0 | Description Error |
@@ -546,6 +555,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | auto-schema; extra        | n/a     |               |         | n/a     |               |         |                   |
 | array; auto-schema; extra |         |               |         |         |               |         |                   |
 | default                   |         |               |         |         |               |         |                   |
+* _Where each option ending with \";" is set in the configuration file._
 
 ## [variable](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/variable/Plugin_variable.man)
 | Options                                 | Pass | Fail | Xfail | Description Error |
@@ -553,6 +563,7 @@ To better understand these option tables, it is highly encouraged to read throug
 | instance=vm1_1/variable                 |      |      |       |                   |
 | schema=string1                          |      |      |       |                   |
 | instance=vm1_1/variable; schema=string1 |      |      |       |                   |
+* _Where each option ending with \";" is set in the configuration file._
 
 ## [vmstat](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/vmstat/Plugin_vmstat.man)
 * There are no options specific to this sampler plugin. This plugin uses the sampler_base base class. Please see the table for [ldms_sampler_base](#ldms_sampler_base) and ldms_sampler_base.man for information about the base class configuration attributes.
@@ -678,41 +689,57 @@ Use the following table as a guide to create the correct test cases and identify
 | schema; component_id; job_set; job_id; app_id; job_end            |      |      |       |                   |
 | component_id; job_set; job_id; app_id; job_start; job_end         |      |      |       |                   |
 | schema; component_id; job_set; job_id; app_id; job_start; job_end |      |      |       |                   |
+
+* _Where each option ending with \";" is set in the configuration file._
 </details>
 
 # Stores 
 * **Tested By**: make installcheck
 
 ## [store_csv](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
-| Options                      | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Combinations of 6 | Combinations of 7 | Combinations of 8 | Combinations of 9 | Combinations of 10 | Combinations of 11 | Combinations of 12 |
-|------------------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|--------------------|--------------------|--------------------|
-| altheader=0                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| altheader=!0                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| typeheader=0                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| typeheader=1                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| typeheader=2                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| ietfcsv=0                    |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| ietfscv=1                    |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| buffer=0                     |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| buffer=1                     |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| buffer=N                     |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| buffertype=2                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| buffertype=4                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| rolltype=1                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| rolltype=2                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| rolltype=3                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| rolltype=4                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| rolltype=5                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| rollover=0                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| rollover=2                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| userdata=0                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| userdata=!0                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| create_perm=0                |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| create_perm=0600             |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| create_uid=\<numeric-uid\>   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| create_gid=\<numeric-gid\>   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| rename_template=\<metapath\> |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
-| Default (no values set)      |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |                    |
+| Options                     | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Combinations of 6 | Combinations of 7 | Combinations of 8 | Combinations of 9 | Combinations of 10 | Combinations of 11 |
+|-----------------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|--------------------|--------------------|
+| altheader=0                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| altheader=!0                |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| typeheader=0                |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| typeheader=1                |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| typeheader=2                |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| ietfcsv=0                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| ietfscv=1                   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| buffer=0                    |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| buffer=1                    |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| buffer=N                    |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| buffertype=2                |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| buffertype=4                |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| rolltype=1                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| rolltype=2                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| rolltype=3                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| rolltype=4                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| rolltype=5                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| rollover=0                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| rollover=2                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| userdata=0                  |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| userdata=!0                 |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| create_perm=0               |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| create_perm=0600            |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| create_uid=\<numeric-uid>   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| create_gid=\<numeric-gid>   |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| rename_template=\<metapath> |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+| Default (no values set)     |                   |                   |                   |                   |                   |                   |                   |                   |                   |                    |                    |
+
+* _Where each option (and their corresponding value) are combined with all other options for the various lengths in Columns 1-11._ 
+  * _**Example: Combinations of 6 with altheader=0:**_
+      1. altheader=0, typeheader=0, ietfcsv=0, buffer=0, buffertype=2, rolltype=1 
+      2. altheader=0, typeheader=0, ietfcsv=0, buffer=0, buffertype=2, rolltype=2
+      3. altheader=0, typeheader=0, ietfcsv=0, buffer=0, buffertype=2, rolltype=3
+      4. altheader=0, typeheader=0, ietfcsv=0, buffer=0, buffertype=2, rolltype=4
+      5. altheader=0, typeheader=0, ietfcsv=0, buffer=0, buffertype=2, rolltype=5
+      6. altheader=0, typeheader=0, ietfcsv=0, buffer=0, buffertype=4, rolltype=1 
+      7. altheader=0, typeheader=0, ietfcsv=0, buffer=0, buffertype=4, rolltype=2
+      8. altheader=0, typeheader=0, ietfcsv=0, buffer=0, buffertype=4, rolltype=3
+      9. altheader=0, typeheader=0, ietfcsv=0, buffer=0, buffertype=4, rolltype=4
+      10. etc......
+
 
 | Options for rename_template         | Pass | Fail | Xfail | Description Error |
 |-------------------------------------|------|------|-------|-------------------|
@@ -720,6 +747,7 @@ Use the following table as a guide to create the correct test cases and identify
 | rename_perm                         |      |      |       |                   |
 | rename_uid; rename_gid; rename_perm |      |      |       |                   |
 |                                     |      |      |       |                   |
+* _Where each option ending with \";" is set in the configuration file._
 
 ## [store_flatfile](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/store/store_flatfile/Plugin_store_flatfile.man)
 | Options                              | Pass | Fail | Xfail | Error Description |
@@ -729,7 +757,9 @@ Use the following table as a guide to create the correct test cases and identify
 | schema=dstat                         |      |      |       |                   |
 | schema=meminfo; metric=Active        |      |      |       |                   |
 | schema=vmstat; metric=nr_free_pages  |      |      |       |                   |
+| **schema=vmstat; metric=Active**     |      |      |       |                   |
 | schema=dstat; metric=read_bytes      |      |      |       |                   |
+* _Where each option ending with \";" is set in the configuration file._
 
 ## [store_function_csv](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_function_csv.man)
 | Options           | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Combinations of 6 |
@@ -746,8 +776,21 @@ Use the following table as a guide to create the correct test cases and identify
 | rolltype=2        |                   |                   |                   |                   |                   |                   |
 | rolltype=3        |                   |                   |                   |                   |                   |                   |
 | rolltype=4        |                   |                   |                   |                   |                   |                   |
-| rollover=0        |                   |                   |                   |                   |                   |                   |
-| rollover=2        |                   |                   |                   |                   |                   |                   |
+
+* _Where each option (and their corresponding value) are combined with all other options for the various lengths in Columns 1-5._ 
+  * _**Example: Combinations of 4 with altheader=0:**_
+       1. altheader=0, ageusec=\<ageusec>, buffer=0, buffertype=3
+       2. altheader=0, ageusec=\<ageusec>, buffer=0, buffertype=4
+       3. altheader=0, ageusec=\<ageusec>, buffer=0, rolltype=1
+       4. altheader=0, ageusec=\<ageusec>, buffer=0, rolltype=2
+       5. altheader=0, ageusec=\<ageusec>, buffer=0, rolltype=3
+       6. altheader=0, ageusec=\<ageusec>, buffer=0, rolltype=4
+       7. altheader=0, ageusec=\<ageusec>, buffer=1, buffertype=3
+       8. altheader=0, ageusec=\<ageusec>, buffer=1, buffertype=4
+       9. altheader=0, ageusec=\<ageusec>, buffer=1, rolltype=1
+      10. etc....
+  * _\<ageusec> can be the same or can be set to short, medium and long times. Keep in mind that if it is set to various times, these times must also be tested and combined with all other options for each combination length._
+
 
 ## [store_sos](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_csv.man)
 | Options                             | Pass | Fail | Xfail | Error Description |
@@ -759,6 +802,7 @@ Use the following table as a guide to create the correct test cases and identify
 | schema=vmstat; metric=nr_free_pages |      |      |       |                   |
 | **schema=vmstat; metric=Active**    |      |      |       |                   |
 | schema=dstat; metric=read_bytes     |      |      |       |                   |
+* _Where each option ending with \";" is set in the configuration file._
 
 # Authentications
 * **Tested By**: ldms-test, make installcheck
@@ -777,6 +821,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | -A gid=\<GID\>                 |      |      |       |                   |
 | -A uid=\<UID\>; -A gid=\<GID\> |      |      |       |                   |
 | Default (no options are set)   |      |      |       |                   |
+* _Where each option ending with \";" is set in the configuration file._
 
 ## [none](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_none.man)
 
@@ -784,7 +829,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 |-------------------------------|------|------|-------|-------------------|
 | -a none                       |      |      |       |                   |
 | Default (auth_non is not set) |      |      |       |                   |
-* NOTE: running "ldmsd -x sock:1024 -a none" is equivalent to simply running "ldmsd -x sock:1024"
+* _NOTE: running "ldmsd -x sock:1024 -a none" is equivalent to simply running "ldmsd -x sock:1024"_
 
 ## [ovis](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldms_auth_ovis.man)
 | Options                                               | secretword=ovisauthone | secretword=ldmstest | secretword=ldms (this should be Xfail) | Description Error |
