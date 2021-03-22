@@ -762,20 +762,20 @@ Use the following table as a guide to create the correct test cases and identify
 * _Where each option ending with \";" is set in the configuration file._
 
 ## [store_function_csv](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/Plugin_store_function_csv.man)
-| Options           | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 | Combinations of 6 |
-|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
-| altheader=0       |                   |                   |                   |                   |                   |                   |
-| altheader=!0      |                   |                   |                   |                   |                   |                   |
-| ageusec=<ageusec> |                   |                   |                   |                   |                   |                   |
-| buffer=0          |                   |                   |                   |                   |                   |                   |
-| buffer=1          |                   |                   |                   |                   |                   |                   |
-| buffer=N          |                   |                   |                   |                   |                   |                   |
-| buffertype=3      |                   |                   |                   |                   |                   |                   |
-| buffertype=4      |                   |                   |                   |                   |                   |                   |
-| rolltype=1        |                   |                   |                   |                   |                   |                   |
-| rolltype=2        |                   |                   |                   |                   |                   |                   |
-| rolltype=3        |                   |                   |                   |                   |                   |                   |
-| rolltype=4        |                   |                   |                   |                   |                   |                   |
+| Options            | Combinations of 1 | Combinations of 2 | Combinations of 3 | Combinations of 4 | Combinations of 5 |
+|--------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
+| altheader=0        |                   |                   |                   |                   |                   |
+| altheader=!0       |                   |                   |                   |                   |                   |
+| ageusec=\<ageusec> |                   |                   |                   |                   |                   |
+| buffer=0           |                   |                   |                   |                   |                   |
+| buffer=1           |                   |                   |                   |                   |                   |
+| buffer=N           |                   |                   |                   |                   |                   |
+| buffertype=3       |                   |                   |                   |                   |                   |
+| buffertype=4       |                   |                   |                   |                   |                   |
+| rolltype=1         |                   |                   |                   |                   |                   |
+| rolltype=2         |                   |                   |                   |                   |                   |
+| rolltype=3         |                   |                   |                   |                   |                   |
+| rolltype=4         |                   |                   |                   |                   |                   |
 
 * _Where each option (and their corresponding value) are combined with all other options for the various lengths in Columns 1-5._ 
   * _**Example: Combinations of 4 with altheader=0:**_
