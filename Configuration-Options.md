@@ -838,3 +838,34 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 | export LDMS_AUTH_FILE=\<PATH\>                        |                        |                     |                                           |                   |
 | $HOME/.ldmsauth.conf (e.g. /etc/password/..)          |                        |                     |                                           |                   |
 | $SYSCONFIGDIR/ldmsauth.conf (e.g. /etc/ldmsauth.conf) |                        |                     |                                           |                   |
+
+# Additional LDMSD Configurations
+
+##[failover](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_failover.man)
+| Options                                          | USEC=1500000; FLOAT=3; auto_switch=0 | USEC=2000000; FLOAT=1; auto_switch=0 | USEC=2500000; FLOAT=2.5; auto_switch=0 | USEC=1500000; FLOAT=3; auto_switch=0 | USEC=2000000; FLOAT=1; auto_switch=0 | USEC=2500000; FLOAT=2.5; auto_switch=0 |
+|--------------------------------------------------|--------------------------------------|--------------------------------------|----------------------------------------|--------------------------------------|--------------------------------------|----------------------------------------|
+| peer_name=\<NAME>                                |                                      |                                      |                                        |                                      |                                      |                                        |
+| interval=\<USEC>                                 |                                      |                                      |                                        |                                      |                                      |                                        |
+| timout_factor=\<FLOAT>                           |                                      |                                      |                                        |                                      |                                      |                                        |
+| auto_switch=\<0/1>                               |                                      |                                      |                                        |                                      |                                      |                                        |
+| peer_name; interval                              |                                      |                                      |                                        |                                      |                                      |                                        |
+| peer_name; timeout_factor                        |                                      |                                      |                                        |                                      |                                      |                                        |
+| peer_name; auto_switch                           |                                      |                                      |                                        |                                      |                                      |                                        |
+| interval; timeout_factor                         |                                      |                                      |                                        |                                      |                                      |                                        |
+| interval; auto_switch                            |                                      |                                      |                                        |                                      |                                      |                                        |
+| timout_factor; auto_switch                       |                                      |                                      |                                        |                                      |                                      |                                        |
+| peer_name; interval; timeout_factor              |                                      |                                      |                                        |                                      |                                      |                                        |
+| peer_name; interval; auto_switch                 |                                      |                                      |                                        |                                      |                                      |                                        |
+| interval; timeout_factor; auto_switch            |                                      |                                      |                                        |                                      |                                      |                                        |
+| peer_name; interval; timeout_factor; auto_switch |                                      |                                      |                                        |                                      |                                      |                                        |
+| Default (nothing is set)                         |                                      |                                      |                                        |                                      |                                      |                                        |
+* _Where each option ending with \";" is set in the configuration file._
+
+##[setgroup](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
+* TODO
+##[ctl](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_setgroup.man)
+* TODO
+##[controller](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_controller.man)
+* TODO
+##[lsdate](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/lsdate.man)
+* TODO
