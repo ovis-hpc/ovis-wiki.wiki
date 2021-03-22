@@ -167,56 +167,56 @@ Plan to test all plugins associated with LDMS such as samplers, storages, transp
 ## Configuration Options
 A list of table(s) containing the plugin-specific options and their combinations can be found on the [[Configuration Options]] wiki page. The links provided in the sampler table above also direct you to this page. 
 * New LDMSD configuration language implementation
-  * Tested by:
+  * **Tested by:**
 ### Sampler
 * Sampler plugins and their option combinations
-  * Tested by: make installcheck, SNL jenkins
+  * **Tested by:** make installcheck, SNL jenkins
 
 ### Aggregator
 * Producer definitions
-  * Tested by: 
+  * **Tested by:** 
 * Updater definitions 
-  * Tested by:
+  * **Tested by:**
 * Set instance management at producers and at aggregators
-  * Tested by:
+  * **Tested by:**
 * Handling instance name conflicts 
-  * Tested by:
+  * **Tested by:**
 ### Storage
 * Storage plugin option combinations - Please see [[Configuration Options]].
-  * Tested by: make installcheck
+  * **Tested by:** make installcheck
 * Handling and detecting schema name conflicts at store plugins
-  * Tested by:
+  * **Tested by:**
 ### Transport
 * Transport plugin config options
-  * Tested by: N/A
+  * **Tested by:** N/A
   * The configuration-only transports have been removed from **ldmsd v4** to
 leverage the pluggable authentication capability in LDMS transport.
 
 ### Authentication
 * Authentication plugin options - Please see [[Configuration Options]].
-  * Tested by: ldms-test, make installcheck
+  * **Tested by:** ldms-test, make installcheck
 * Interactions with the daemon startup command line
-  * Tested by:
+  * **Tested by:**
 ### Arrays
 * Set arrays
-  * Tested by: ldms-test
+  * **Tested by:** ldms-test
 
 ### Application Stream 
 Application stream data processing
-  * Tested by:
+  * **Tested by:**
 * Ingesting stream data to SOS store
-  * Tested by:
+  * **Tested by:**
 
 ## Logging
 * Readability and utility of ldmsd error messages intended for admins/users
   * Reviewed by:
 * Logging daemon events and interactions with log rotation methods
-  * Tested by:
+  * **Tested by:**
 
 ## Build and Install
-<details><summary>Enable/Disable Options</summary>
+<details><summary>Plugin Build & Install Options</summary>
 
-| Build and Install Options                                                                         | Default Enabled/Disabled (E/D) | --enable or --with  | --disable            | Error Description  |
+| Enable/Disable Options                                                                        | Default Enabled/Disabled (E/D) | --enable or --with  | --disable            | Error Description  |
 |---------------------------------------------------------------------------------------------------|--------------------------------|---------------------|----------------------|--------------------|
 | **TOP LEVEL OPTIONS**                                                                           | x                              | x                   | x                    | x                  |
 | --enable\|disable-rpath                                                                           | D                              | N/A - do not enable |                      |                    |
@@ -226,7 +226,7 @@ Application stream data processing
 | --enable\|disable-baler                                                                           | D                              | N/A - do not enable |                      |                    |
 | --enable\|disable-me                                                                              | D                              | N/A - do not enable |                      |                    |
 | --enable\|disable-komondor                                                                        | D                              | N/A - do not enable |                      |                    |
-| ** OVIS_LIB LEVEL OPTIONS **                                                                      |                                |                     |                      |                    |
+| ** OVIS_LIB LEVEL OPTIONS **                                                                      |   x                             |   x                  |x                      |  x                  |
 | --enable\|disable-auth                                                                            | E                              |                     |                      |                    |
 | --enable\|disable-sock                                                                            | E                              |                     |                      |                    |
 | --enable\|disable-rdma                                                                            | D                              |                     |                      |                    |
@@ -261,35 +261,56 @@ Application stream data processing
 | --enable\|disable-csv                                                                             | E                              |                     |                      |                    |
 | --enable\|disable-sos                                                                             | D                              |                     |                      |                    |
 
+| Configure Options              | .\/autotool | .\/$base\/configure | make -j distcheck | make -j && make -j install | make -j && make -j install && make check && make installcheck | (enable all plugins) make -j && make -j install && make -j check && make -j installcheck | ./firerpms |
+|--------------------------------|-------------|---------------------|-------------------|----------------------------|---------------------------------------------------------------|------------------------------------------------------------------------------------------|------------|
+| **OS Agnostic Configurations** | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
+| minimum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
+| noauth                         |             |                     |                   |                            |                                                               |                                                                                          |            |
+| **TOSS Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
+| ib                             |             |                     |                   |                            |                                                               |                                                                                          |            |
+| opa                            |             |                     |                   |                            |                                                               |                                                                                          |            |
+| genders                        |             |                     |                   |                            |                                                               |                                                                                          |            |
+| atasmart                       |             |                     |                   |                            |                                                               |                                                                                          |            |
+| rapl                           |             |                     |                   |                            |                                                               |                                                                                          |            |
+| toss-snl                       |             |                     |                   |                            |                                                               |                                                                                          |            |
+| toss-max                       |             |                     |                   |                            |                                                               |                                                                                          |            |
+| maximum                        |             |                     |                   |                            |                                                               |                                                                                          |            |
+| **Cray Configurations**        | x           | x                   | x                 |                            | x                                                             | x                                                                                        | x          |
+| xc-genders                     |             |                     |                   |                            |                                                               |                                                                                          |            |
+| xc-normal                      |             |                     |                   |                            |                                                               |                                                                                          |            |
+| xc-max                         |             |                     |                   |                            |                                                               |                                                                                          |            |
+
+_1. Configuration Options for the build and install of LDMS across various platforms. More information about the specific enabled/disabled plugin options for each category can be found in the existing [Gitlab test script repository for Jenkins](https://gitlab-ex.sandia.gov/baallan/ovis-jenkins/-/tree/master/public/sandia)_
+
 </details>
 
 * Build process
-  * Tested by: github actions, SNL jenkins
+  * **Tested by:** github actions, SNL jenkins
 * Install process
-  * Tested by: github actions, SNL jenkins
+  * **Tested by:** github actions, SNL jenkins
 * RPM package process for specific platforms and platform families
-  * Tested by: SNL jenkins, SNL OBS
+  * **Tested by:** SNL jenkins, SNL OBS
 * Configuration with various build option combinations
-  * Tested by: github actions, SNL jenkins
+  * **Tested by:** github actions, SNL jenkins
 * Configuration with various build option combinations
-  * Tested by: github actions, SNL jenkins
+  * **Tested by:** github actions, SNL jenkins
 
 # SOS/DSOS storage
 * DSOS configuration
-  * Tested by:
+  * **Tested by:**
 * DSOS scaling
-  * Tested by:
+  * **Tested by:**
 * DSOS version compatibility
-  * Tested by:
+  * **Tested by:**
 * DSOS query language(s)
-  * Tested by:
+  * **Tested by:**
 # Maestro daemon manager
 * aggregator balancing
-  * Tested by:
+  * **Tested by:**
 * sampler daemon schedule change
-  * Tested by:
+  * **Tested by:**
 * sampler daemon metrics reconfiguration
-  * Tested by:
+  * **Tested by:**
 
 # Testing Methods and Infrastructure
 ## GitHub
