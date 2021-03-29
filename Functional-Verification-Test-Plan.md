@@ -1,4 +1,4 @@
-This is the test plan for all parts of **LDMS**
+This is the test plan verifies the functionality of the software as a system. These tests run daemons that execute all LDMS plugins and their specific option combinations.  
 
 <details><summary>Table Of Contents</summary>
 
