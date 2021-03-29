@@ -1019,7 +1019,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
 
 # Additional LDMSD Configurations
 
-##[failover](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_failover.man)
+## [failover](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_failover.man)
 | Options                                          | USEC=1500000; FLOAT=3; auto_switch=0 | USEC=2000000; FLOAT=1; auto_switch=0 | USEC=2500000; FLOAT=2.5; auto_switch=0 | USEC=1500000; FLOAT=3; auto_switch=0 | USEC=2000000; FLOAT=1; auto_switch=0 | USEC=2500000; FLOAT=2.5; auto_switch=0 | Assertion(s) |
 |--------------------------------------------------|--------------------------------------|--------------------------------------|----------------------------------------|--------------------------------------|--------------------------------------|----------------------------------------|--------------|
 | peer_name=\<NAME>                                |                                      |                                      |                                        |                                      |                                      |                                        |              |
@@ -1084,6 +1084,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+</details>
 
 ### config
 | config Options                                |Assertion  | Pass/Fail/Incomplete | Description |
@@ -1333,7 +1334,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
-</details>
+
 
 ## [ldmsd_controller](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/ldmsd_controller.man)
 <details><summary>Controller Options</summary>
@@ -1373,6 +1374,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
+</details>
 
 ### config
 | config Options                                |Assertion  | Pass/Fail/Incomplete | Description |
@@ -1622,7 +1624,7 @@ Include ```-a <AUTH_PLUGIN> [options]``` at the end of the ldmsd command.
     * **Passed:**
     * **Failed:**
     * **Incomplete:** 
-</details>
+
 
 ## [lsdate](#https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/man/lsdate.man)
 | Options   | Assertion | Results | Description |
