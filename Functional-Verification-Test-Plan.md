@@ -514,6 +514,7 @@ leverage the pluggable authentication capability in LDMS transport.
 **Table abbreviations:** 
 - __Assertion(s)__ : The assertion number(s) for the given option.
 - __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), fYYYailed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
+
 </details>
 
 
