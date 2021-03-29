@@ -46,7 +46,7 @@ _Tutorials are available at the conference websites_
 
 #### Testing
  * [[Testing Overview]]
- * [[Test Plan]]
+ * [[Functional Verification Test Plan]]
 #### Misc
  * [[Migration checklist v3 -> v4| MigrationChecklist-v3-to-v4]]
  * [[FAQ|FAQ (v4)]]
