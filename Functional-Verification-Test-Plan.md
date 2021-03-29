@@ -26,11 +26,9 @@ This is the test plan verifies the functionality of the software as a system. Th
   * [GitHub](#github)
   * [Jenkins](#jenkins)
   * [Test Script Repositories](#test-script-repositories)
-  * [System Verification Testing](#system-verification-testing)
-
 - [LDMS Visualization](#LDMS-Visualization)
   * [Grafana](#grafana)
-    + [Sub-sub-heading](#)
+    
 
 <!-- toc -->
 </details>
@@ -387,14 +385,14 @@ leverage the pluggable authentication capability in LDMS transport.
 
 <details><summary>Table of Other LDMSD Configurations</summary>
 
-| Additional LDMSD Configs                          | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform |
-|---------------------------------------------------|------------|--------------------|--------------------|-----------------------------------------------|-----------|------------------|----------|
-| Ideal Case                                        | P          | y                  | y                  | n                                             | *         | y                | L        |
-| [[failover\| Configuration Options#failover]]     | P          |                    |                    |                                               |           |                  | L        |
-| [[setgroup\| Configuration Options#setgroup]]     | P          |                    |                    |                                               |           |                  | L        |
-| [[ctl\| Configuration Options#ldmsctl]]               | P          |                    |                    |                                               |           |                  | L        |
-| [[controller\| Configuration Options#ldmsd_controller]] | P          |                    |                    |                                               |           |                  | L        |
-| [[lsdate\| Configuration Options#lsdate]]         | P          |                    |                    |                                               |           |                  | L        |
+| Additional LDMSD Configs                                | dev status | terminates cleanly | follows 2nd config | defaults may produce conflicting schema names | tested by | use sampler_base | platform | Assertion(s) | Test Case |
+|---------------------------------------------------------|------------|--------------------|--------------------|-----------------------------------------------|-----------|------------------|----------|--------------|-----------|
+| Ideal Case                                              | P          | y                  | y                  | n                                             | *         | y                | L        |              |           |
+| [[failover\| Configuration Options#failover]]           | P          |                    |                    |                                               |           |                  | L        |              |           |
+| [[setgroup\| Configuration Options#setgroup]]           | P          |                    |                    |                                               |           |                  | L        |              |           |
+| [[ctl\| Configuration Options#ldmsctl]]                 | P          |                    |                    |                                               |           |                  | L        |              |           |
+| [[controller\| Configuration Options#ldmsd_controller]] | P          |                    |                    |                                               |           |                  | L        |              |           |
+| [[lsdate\| Configuration Options#lsdate]]               | P          |                    |                    |                                               |           |                  | L        |              |           |
 
 **Table abbreviations:** 
 - __Generic__: y,Y- yes, n,N- no.
@@ -404,7 +402,8 @@ leverage the pluggable authentication capability in LDMS transport.
 - __Platform__: L- any linux, I- IBM/Power, C- Cray, M- Mellanox, O- Omnipath, S- SLURM, T-ARM ThunderX2.
 - __Assertion(s)__ : Total number of Passed/Failed/Incomplete (P/F/I) assertions for that plugin.
 - __Test Case__ : Test case name for the given plugin (row).
-<\details>
+
+</details>
 
 <details><summary>ldmsd_controller Commands</summary>
 
