@@ -1,4 +1,8 @@
 This is the test plan verifies the functionality of the software as a system. These tests run daemons that execute all LDMS plugins and their specific option combinations.  
+- All highlighed plugins (in blue) links will redirect you to the plugin section in the [[Configuration Options]] wiki page. This page contains plugin options and their combinations in table format to be tested. 
+
+- If a plugin does not have any options, then only the plugin functionality is to be tested. 
+- If the plugin is a sampler without options, then the plugin functionality **and** the base_sampler base class options and it's combinations are to be tested (a table for the base_sampler base class options can be found in the Configuration Options page [[here|Configuration Options#ldms-sampler-base]]).
 
 # Table of Contents
 <details><summary>Table of Contents Table</summary>
@@ -29,10 +33,22 @@ This is the test plan verifies the functionality of the software as a system. Th
 
 
 ## Platforms
+**This table is used for reference.** 
+
+| platform | SRN systems      | OHPC     | test  | ncore       | interconnect |
+|:--------:|:----------------:|:--------:|:-----:|:-----------:|:------------:|
+| tx2      | stria            | mayer    |       | 112 ht (2x) | mlx5         |
+| tlc22    | skybridge, chama |          | btaco | 16          | mlx4         |
+| cts1     | eclipse, ghost   | solo     | cts1x | 72 ht (2x)  | omnipath     |
+| cts1+    | attaway          |          |       | 72 ht (2x)  | omnipath     |
+| cts1-    | uno              |          |       | 16 ht (2x)  | 1G ethernet  |
+| xc/cle6  | mutrino          |          |       |             | aries        |
+| xc/cle7  |                  | voltrino |       |             | aries        |
+| power9   | vortex           |          |       |             |              |
 
 ## Plugins
 
-Plan to test all plugins associated with LDMS such as samplers, storages, transports, etc. and the platforms to test on. Each plugin category will have it's own table layout.
+Test plan for all plugins associated with LDMS such as samplers, storages, transports, etc. across various platforms. 
 
 ### Samplers
 * Sampler plugins and their option combinations
@@ -438,7 +454,9 @@ A list of table(s) containing the plugin-specific options and their combinations
 
 **Table abbreviations:** 
 - __Assertion(s)__ : The assertion number(s) for the given option.
-- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete. If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
+- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
+- __Blue Text__ : Commands highlighted in blue contain options and clicking on them will redirect you to a table containing their options and combinations to be tested.
+
 </details>
 
 <details><summary>ldmsctl Commands Table</summary>
@@ -493,7 +511,8 @@ A list of table(s) containing the plugin-specific options and their combinations
 
 **Table abbreviations:** 
 - __Assertion(s)__ : The assertion number(s) for the given option.
-- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), fYYYailed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
+- __Pass/Fail/Incomplete__ : P/F/I - The assertion(s) passed (P), failed (F), or was incomplete (I). If more than one assertion was used for a single option/command, please put the number of passed, failed and incomplete in the same format (i.e. 1/2/0 - 1 Passed/2 Failed/0 Incomplete).
+- __Blue Text__ : Commands highlighted in blue contain options and clicking on them will redirect you to a table containing their options and combinations to be tested.
 
 </details>
 
@@ -529,7 +548,7 @@ A list of table(s) containing the plugin-specific options and their combinations
 | --enable\|disable-baler                                                                           | D                              | N/A - do not enable |                      |              |           |
 | --enable\|disable-meminfo                                                                         | D                              | N/A - do not enable |                      |              |           |
 | --enable\|disable-komondor                                                                        | D                              | N/A - do not enable |                      |              |           |
-| ** OVIS_LIB LEVEL OPTIONS **                                                                      |                                |                     |                      |              |           |
+| **OVIS_LIB LEVEL OPTIONS**                                                                      |                                |                     |                      |              |           |
 | --enable\|disable-auth                                                                            | E                              |                     |                      |              |           |
 | --enable\|disable-sock                                                                            | E                              |                     |                      |              |           |
 | --enable\|disable-rdma                                                                            | D                              |                     |                      |              |           |
