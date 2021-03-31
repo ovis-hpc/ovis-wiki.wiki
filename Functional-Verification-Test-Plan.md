@@ -29,18 +29,6 @@ This is the test plan verifies the functionality of the software as a system. Th
 
 
 ## Platforms
-**This table is used for reference.** 
-
-| platform | SRN systems      | OHPC     | test  | ncore       | interconnect |
-|:--------:|:----------------:|:--------:|:-----:|:-----------:|:------------:|
-| tx2      | stria            | mayer    |       | 112 ht (2x) | mlx5         |
-| tlc22    | skybridge, chama |          | btaco | 16          | mlx4         |
-| cts1     | eclipse, ghost   | solo     | cts1x | 72 ht (2x)  | omnipath     |
-| cts1+    | attaway          |          |       | 72 ht (2x)  | omnipath     |
-| cts1-    | uno              |          |       | 16 ht (2x)  | 1G ethernet  |
-| xc/cle6  | mutrino          |          |       |             | aries        |
-| xc/cle7  |                  | voltrino |       |             | aries        |
-| power9   | vortex           |          |       |             |              |
 
 ## Plugins
 
