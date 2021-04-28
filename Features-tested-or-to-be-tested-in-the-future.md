@@ -49,6 +49,7 @@ Lots more to be added here.
 |app_sampler| | | |y| | |S|
 |appinfo    | | | |y| | ||
 |aries_mmr  | | | | | | |C|
+|aries_lbw  | | | | | | ||
 |array_example|B| | | | | |L|
 |clock      |B|y|n|n|MC|n|L|
 |cray_power_sampler| | | | | | |C|
