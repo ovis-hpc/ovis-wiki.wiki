@@ -66,10 +66,11 @@ Lots more to be added here.
 |kgnilnd    |P| | | | | |C|
 |jobid      |P| | |n| | |L|
 |edac       |P| | |y| | |L|
+|ibmad      |P| | | | | |M|
 |lnet_stats |P| | |n| | |L|
 |loadavg    |P| | |n| | |L|
 |lustre2_client|P| | |y| | |L|
-|llnl-lustre-*|P| | |n| | |L|
+|lustre-*|P| | |n| | |L|
 |meminfo    |P|y|n|y|MC|y|L|
 |msr_interlagos| | | |y| | |C|
 |opa2       |P| | |n| | |O|
@@ -78,7 +79,7 @@ Lots more to be added here.
 |procdiskstats| | | | | | |L|
 |_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects_|_comp-id_|_jobid_|
 |procinterrupts|P| | |y| | |L|
-|procnetdev |P| | |y| | |L|
+|procnetdev |R| | |y| | |L|
 |procnfs    |P| | |n| | |L|
 |procstat   |P| | |y| | |L|
 |sampler_atasmart| | | | | | |L|
