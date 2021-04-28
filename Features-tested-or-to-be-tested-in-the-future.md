@@ -60,7 +60,7 @@ Lots more to be added here.
 |hello_sampler|D| | | | | |L|
 |ibm_occ    |P| | | | | |I|
 |ibnet      |R| | |n| | |M|
-|_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects unknown opts_|_comp-id used_|_jobid used_|
+|_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects_|_comp-id_|_jobid_|
 |job_info   |P| | | | | |L|
 |kgnilnd    |P| | | | | |C|
 |jobid      |P| | |n| | |L|
@@ -75,7 +75,7 @@ Lots more to be added here.
 |papi_sampler| | | |y| | |L|
 |perfevent  | | | | | | |L|
 |procdiskstats| | | | | | |L|
-|_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects unknown opts_|_comp-id used_|_jobid used_|
+|_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects_|_comp-id_|_jobid_|
 |procinterrupts|P| | |y| | |L|
 |procnetdev |P| | |y| | |L|
 |procnfs    |P| | |n| | |L|
@@ -92,7 +92,7 @@ Lots more to be added here.
 |tx2mon     |P|y| |n| | |T|
 |variable   |B| | |y| | |L|
 |vmstat     |P| | |y| | |L|
-|_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects unknown opts_|_comp-id used_|_jobid used_|
+|_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects_|_comp-id_|_jobid_|
 
 Table abbreviations: 
 __Generic__: y,Y- yes, n,N- no.
