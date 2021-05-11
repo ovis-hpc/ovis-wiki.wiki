@@ -65,7 +65,7 @@ Lots more to be added here.
 |job_info   |P| | | | | |L|
 |kgnilnd    |P| | | | | |C|
 |jobid      |P| | |n| | |L|
-|edac       |P| | |y| | |L|
+|edac       |P|y|n|y|LT|Y|L| |y|y|
 |ibmad      |P| | | | | |M|
 |lnet_stats |P| | |n| | |L|
 |loadavg    |P| | |n| | |L|
