@@ -93,7 +93,7 @@ Lots more to be added here.
 |test_sampler|B | | | | | |L|
 |tx2mon     |P|y| |n| | |T|
 |variable   |B| | |y| | |L|
-|vmstat     |P|y|n|y|LT| |L|
+|vmstat     |P|y|n|y|LT|Y|L| |y|y|
 |_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects_|_comp-id_|_jobid_|
 
 Table abbreviations: 
