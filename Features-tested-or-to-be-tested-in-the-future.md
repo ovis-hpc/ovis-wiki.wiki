@@ -65,13 +65,13 @@ Lots more to be added here.
 |job_info   |P| | | | | |L|
 |kgnilnd    |P| | | | | |C|
 |jobid      |P| | |n| | |L|
-|edac       |P|y|n|y|LT|Y|L| |y|y|
+|edac       |P|y| |y|LT|Y|L| |y|y|
 |ibmad      |P| | | | | |M|
 |lnet_stats |P| | |n| | |L|
 |loadavg    |P| | |n| | |L|
 |lustre2_client|P| | |y| | |L|
 |lustre-*|P| | |n| | |L|
-|meminfo    |P|y|n|y|MC|y|L|
+|meminfo    |P|y| |y|MC|y|L|
 |msr_interlagos| | | |y| | |C|
 |opa2       |P| | |n| | |O|
 |papi_sampler| | | |y| | |L|
@@ -79,9 +79,9 @@ Lots more to be added here.
 |procdiskstats|P|y| | |LT|Y|L| |n|n|
 |_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects_|_comp-id_|_jobid_|
 |procinterrupts|P| | |y| | |L|
-|procnetdev |R|y|n|y|LT|O|L| |y|y|
-|procnfs    |P|y|n|n|LT|O|L| |y|y|
-|procstat   |P|y|n|y|LT|O|L| |y|y|
+|procnetdev |R|y| |y|LT|O|L| |y|y|
+|procnfs    |P|y| |n|LT|O|L| |y|y|
+|procstat   |P|y| |y|LT|O|L| |y|y|
 |sampler_atasmart| | | | | | |L|
 |shm        |D| | |y| | |L|
 |slurm_sampler|D| | | | | |L|
@@ -93,7 +93,7 @@ Lots more to be added here.
 |test_sampler|B | | | | | |L|
 |tx2mon     |P|y| |n| | |T|
 |variable   |B| | |y| | |L|
-|vmstat     |P|y|n|y|LT|Y|L| |y|y|
+|vmstat     |P|y| |y|LT|Y|L| |y|y|
 |_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects_|_comp-id_|_jobid_|
 
 Table abbreviations: 
