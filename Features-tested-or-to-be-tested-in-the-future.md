@@ -80,8 +80,8 @@ Lots more to be added here.
 |_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects_|_comp-id_|_jobid_|
 |procinterrupts|P| | |y| | |L|
 |procnetdev |R|y|n|y|LT|O|L| |y|y|
-|procnfs    |P| | |n| | |L|
-|procstat   |P| | |y| | |L|
+|procnfs    |P|y|n|n|LT|O|L| |y|y|
+|procstat   |P|y|n|y|LT|O|L| |y|y|
 |sampler_atasmart| | | | | | |L|
 |shm        |D| | |y| | |L|
 |slurm_sampler|D| | | | | |L|
