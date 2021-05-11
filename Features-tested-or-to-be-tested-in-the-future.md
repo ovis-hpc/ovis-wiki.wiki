@@ -76,7 +76,7 @@ Lots more to be added here.
 |opa2       |P| | |n| | |O|
 |papi_sampler| | | |y| | |L|
 |perfevent  | | | | | | |L|
-|procdiskstats| | | | | | |L|
+|procdiskstats|P|y| | |LT|Y|L| |n|n|
 |_sampler_|_status_|_terminates_|_2nd_|_conflicting_|_tested_|_sampler_base_|_platform_|_rejects_|_comp-id_|_jobid_|
 |procinterrupts|P| | |y| | |L|
 |procnetdev |R|y|n|y|LT|O|L| |y|y|
