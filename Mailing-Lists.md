@@ -3,6 +3,7 @@
 The LDMS Mailing Lists are hosted by LLNL at listserv.llnl.gov. The current available lists are:
 
 * **ldms-announce** - A low traffic announcements-only mailing list.
+* **ldms-devel** - A list for discussing LDMS software development.
 
 ## Subscribing to a list
 
