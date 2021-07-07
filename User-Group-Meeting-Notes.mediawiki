@@ -36,7 +36,7 @@ __TOC__
 * [[Meeting-Notes---2018-and-2019-Archive]]
 
 === Mailing List and Telecon Info ===
-LDMS User's group will meeting every other Mon at Noon Mountain. 
+LDMS User's group will meet every other Monday at Noon (Mountain time). 
 Sign up for announcements at [[Mailing-Lists]]
 
 == LDMSCON - Annual LDMS Users Group Meetings ==
