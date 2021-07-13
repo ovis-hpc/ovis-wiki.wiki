@@ -40,6 +40,7 @@ LDMS User's group will meet every other Monday at Noon (Mountain time).
 Sign up for announcements at [[Mailing-Lists]]
 
 == LDMSCON - Annual LDMS Users Group Meetings ==
+* [[LDMSCON2021 | https://sites/google/com/view/LDMSCON2021]] @ Hybrid tentatively planned for Late Sept.
 * [[LDMSCON2020 | https://sites.google.com/view/LDMSCON2020]] @ Virtual Aug 4-6, 2020.
 * [[LDMSCON2019 | https://sites.google.com/view/LDMSCON2019]] @ University of Central Florida in Orlando October 22 - 24, 2019 
 ** LDMSCON tutorials are linked to in the sidebar or the LDMSCON websites.
