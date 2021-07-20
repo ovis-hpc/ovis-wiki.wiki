@@ -20,6 +20,15 @@ _Tutorials are available at the conference websites_
 * [[QuickStart|QuickStart-(v4)]]
 * [Hello World Tutorial Video](https://bschwal.github.io)
 * [[New in v4|New-in-v4]]
+### Features & Functionalities
+#### Daemons
+* [[Daemon Configurations]]
+* [[Daemon Examples]]
+#### Samplers
+#### Aggregators
+#### LDMSD Streams
+#### Stores
+### Working Examples
 ### Reference Docs
 #### Building
 <!-- ##### General -->
@@ -51,6 +60,7 @@ _Tutorials are available at the conference websites_
  * [[System Verification Test Plan]]
  * [[Performance Test Plan]]
  * [[Resiliency Test Plan]]
+
 #### Misc
  * [[Migration checklist v3 -> v4| MigrationChecklist-v3-to-v4]]
  * [[FAQ|FAQ (v4)]]
