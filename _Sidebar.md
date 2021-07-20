@@ -21,13 +21,11 @@ _Tutorials are available at the conference websites_
 * [Hello World Tutorial Video](https://bschwal.github.io)
 * [[New in v4|New-in-v4]]
 ### Features & Functionalities
-#### Daemons
-* [[Daemon Configurations]]
-* [[Daemon Examples]]
-#### Samplers
-#### Aggregators
-#### LDMSD Streams
-#### Stores
+* [[Daemon Configuration]]
+* [[Samplers|LDMSD Samplers]]
+* [[Aggregators| LDMSD Aggregators]]
+* [[LDMSD Streams| LDMSD Streams]]
+* [[Stores | LDMSD Stores]]
 ### Working Examples
 ### Reference Docs
 #### Building
