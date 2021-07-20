@@ -20,13 +20,16 @@ _Tutorials are available at the conference websites_
 * [[QuickStart|QuickStart-(v4)]]
 * [Hello World Tutorial Video](https://bschwal.github.io)
 * [[New in v4|New-in-v4]]
-### Features & Functionalities
+### Configurations
 * [[Daemon Configurations]]
-* [[Samplers|LDMSD Samplers]]
-* [[Aggregators| LDMSD Aggregators]]
-* [[LDMSD Streams| LDMSD Streams]]
-* [[Stores | LDMSD Stores]]
+* [[Configuration Considerations and Best Practices|Configuration-Considerations-and-Best-Practices (v4)]]
+### Features & Functionalities
+* [[Samplers|LDMSD Samplers (v4)]]
+* [[Aggregators| LDMSD Aggregators (v4)]]
+* [[LDMSD Streams| LDMSD Streams (v4)]]
+* [[Stores | LDMSD Stores (v4)]]
 ### Working Examples
+* [[Example Configuration Scripts|Example-Configuration-Scripts (v4)]]
 ### Reference Docs
 #### Building
 <!-- ##### General -->
@@ -35,9 +38,6 @@ _Tutorials are available at the conference websites_
  * [[gpcdr kernel module| gpcdr-kernel-module]]
 ##### RPMs
  * _Coming soon!_
-#### Configuring
- * [[Example Configuration Scripts|Example-Configuration-Scripts (v4)]]
- * [[Configuration Considerations and Best Practices|Configuration-Considerations-and-Best-Practices (v4)]]
 <!-- #### Running -->
 #### Adding to the code base
  * [[Contributing|Contributing]]
