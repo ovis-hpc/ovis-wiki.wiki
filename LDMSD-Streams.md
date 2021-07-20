@@ -9,3 +9,6 @@
 - [Tags](#tags)
 - [Memory Allocation](#memory-allocation)
 - [Usage](#usage)
+
+<!-- toc -->
+</details>
