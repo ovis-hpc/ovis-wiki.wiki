@@ -1,4 +1,5 @@
 __NOTOC__
+NEWS: <a href=https://sites.google.com/view/ldmscon2021>LDMSCON2021</a> Oct 26-28!
 
 Please see [[LDMSCON2020 single node container]] for a guide on obtaining an <a href=https://sites.google.com/view/ldmscon2020>LDMSCON2020</a> single-node container.
 
