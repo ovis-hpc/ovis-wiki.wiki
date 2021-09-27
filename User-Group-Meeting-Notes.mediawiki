@@ -2,9 +2,9 @@ __TOC__
 == Meeting Notes ==
 === 2021 ===
 * [[2021.09.13]] -- LDMSCON2021 and Updates
-* [[2021.08.30]] -- Cancelled
+* 2021.08.30 -- Cancelled
 * [[2021.08.16]] -- Discussion
-* [[2021.08.02]] -- Cancelled
+* 2021.08.02 -- Cancelled
 * [[2021.07.19]] -- Maestro Configuration
 * 2021.07.05 -- Cancelled
 * [[2021.06.21]] -- Intro to Maestro
