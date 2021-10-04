@@ -15,7 +15,7 @@ _Tutorials are available at the conference websites_
 * [[LDMSCON2020 Notes]]
 * [[LDMSCON2020 single node container]]
 * [[dockerhub short guide]]
-## DSOS/SOS Documentation
+## D/SOS Documentation
 * [[Data Management]]
 ## LDMS v4 Documentation
 ### Basic
