@@ -72,15 +72,23 @@ Let's assume that this is all implemented with a set of cron rules as follows:
 
 - Every day at midnight a new partition is created. The path needs to be unique to avoid clobbering other data. Perhaps the weekday name with the UNIX timestamp (i.e. date +%s) appended.
 - This partition is attached to the local container and the state set to PRIMARY
--- **ldmsd** will now store all subsequent data to this partition.
+  - **ldmsd** will now store all subsequent data to this partition.
 - The oldest partition is detached from the local container.
 - The partition is copied to remote storage, it's path is arbitrary, but must be unique in the remote storage to avoid clobbering existing content.
--- It is a good idea to use paths in remote storage that are instructive for defining the partition content, e.g. <host>-<month>-<year>, etc... or some finer granularity if desired.
---- The <host> in this case is necessary for DSOS because although the local partition paths may be the same on each server, they cannot be in remote storage.
+  - It is a good idea to use paths in remote storage that are instructive for defining the partition content, e.g. **host**-**month**-**year**, etc... or some finer granularity if desired.
+    - The **host** in this case is necessary for DSOS because although the local partition paths may be the same on each server, they cannot be in remote storage.
 - The partition path in the local storage is removed, recovering this storage capacity.
 
 This implements the storage management function at the **ldmsd** aggregator, but what about analysis of historical data?
 
 ## Analysis Containers
 
-Researchers will want to perform analysis over time scales far greater than what are supported at the local containers.
+Researchers will want to perform analysis over time scales far greater than what are supported at the local containers. The partition feature of D/SOS is elemental for this capability.
+
+Using only SOS and not D/SOS, the strategy is as follows:
+
+- Create an analysis container using the sos-db command
+- Attach the partitions containing the data of interest using the sos-part command
+
+If you wish to distribute the access, the strategy is the same except that _N_ containers will be created, one for each D/SOS server. Each of these containers will host a subset of the partitions.
+
