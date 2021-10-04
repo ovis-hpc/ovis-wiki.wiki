@@ -62,19 +62,20 @@ To make the *current* partition the target of new data, set its state to **prima
     current            PRIMARY     1002  1002 rw-rw-rw-         402B  New data added will go here          /tmp/partitions/current
     ------------------ ---------- ----- ----- ------------ ---------- ------------------------------------ --------------------
 
-## LDMS/D Use Case
+## LDMSD Use Case
 
-On even a modest cluster size of a thousand nodes, LDMS/D will collect terabytes of data in a few days. The container on the storage assets local to the LDMS/D are useful for run-time and near-term analysis, but they cannot grow unbounded without exceeding the capacity of these storage assets. There needs to be a strategy for migrating some of the data out of the local container to remote containers for subsequent large scale data analysis. 
+On even a modest cluster size of a thousand nodes, **ldmsd** will collect terabytes of data in a few days. The container on the storage assets local to the **ldmsd** are useful for run-time and near-term analysis, but they cannot grow unbounded without exceeding the capacity of these storage assets. There needs to be a strategy for migrating some of the data out of the local container to remote storage for subsequent large scale data analysis. 
 
-Consider an approach where we wish to maintain a week of live data in the local container. After the first week, the oldest data needs to get moved out of the local container to make room for the newly arriving data. The partition feature of D/SOS is elemental to implementing strategy.
+Consider an approach where we wish to maintain a week of live data in the local container. After the first week, the oldest data needs to be moved out of the local container to make room for the newly arriving data. The partition feature of D/SOS is elemental to implementing strategy.
 
-Let's assume that this is all implemented with a set of cron rules as follows:
+Let's assume that this is all implemented with a set of **cron** rules as follows:
 
-- Every day at midnight a new partition is created. The path needs to be unique to avoid clobbering other data. Perhaps the weekday name with the UNIX timestamp (i.e. date +%s) appended.
+- Every day at midnight a new partition is created.
+  - The path needs to be unique to avoid clobbering other data. Perhaps the weekday name with the UNIX timestamp (i.e. date +%s) appended.
 - This partition is attached to the local container and the state set to PRIMARY
   - **ldmsd** will now store all subsequent data to this partition.
 - The oldest partition is detached from the local container.
-- The partition is copied to remote storage, it's path is arbitrary, but must be unique in the remote storage to avoid clobbering existing content.
+- This partition is copied to remote storage, it's path is arbitrary, but must be unique in the remote storage to avoid clobbering existing content.
   - It is a good idea to use paths in remote storage that are instructive for defining the partition content, e.g. **host**-**month**-**year**, etc... or some finer granularity if desired.
     - The **host** in this case is necessary for DSOS because although the local partition paths may be the same on each server, they cannot be in remote storage.
 - The partition path in the local storage is removed, recovering this storage capacity.
@@ -83,12 +84,12 @@ This implements the storage management function at the **ldmsd** aggregator, but
 
 ## Analysis Containers
 
-Researchers will want to perform analysis over time scales far greater than what are supported at the local containers. The partition feature of D/SOS is elemental for this capability.
+Researchers will want to perform analysis over time scales far greater than what are supported at the local containers. Again, the partition feature of D/SOS is elemental for this capability.
 
 Using only SOS and not D/SOS, the strategy is as follows:
 
-- Create an analysis container using the sos-db command
-- Attach the partitions containing the data of interest using the sos-part command
+- Create an analysis container using the <tt>sos-db</tt> command
+- Attach the partitions containing the data of interest using the <tt>sos-part</tt> command
 
 If you wish to distribute the access, the strategy is the same except that _N_ containers will be created, one for each D/SOS server. Each of these containers will host a subset of the partitions.
 
