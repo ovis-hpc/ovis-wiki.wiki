@@ -28,6 +28,7 @@ Note the default partition has an owner, group and permission. This controls acc
 
 A *partition* is a location in a filesystem into which data is stored. A partition is created with the <tt>sos-part</tt> command.
 
+    $ sos-part --create --path /tmp/partitions/current --desc "New data added will go here" --user 1002 --group 1002 --perm 0o666
     $ sos-part --query --path /tmp/partitions/current
     Name               State      uid   gid   Permissions  Size       Description                          Path
     ------------------ ---------- ----- ----- ------------ ---------- ------------------------------------ --------------------
