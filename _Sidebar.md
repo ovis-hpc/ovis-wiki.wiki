@@ -56,10 +56,7 @@ _Tutorials are available at the conference websites_
 
 #### Testing
  * [[Testing Overview]]
- * [[Functional Verification Test Plan]]
- * [[System Verification Test Plan]]
- * [[Performance Test Plan]]
- * [[Resiliency Test Plan]]
+ * Test Plans & Documentation: <a href="https://github.com/ovis-hpc/ldms-test/wiki">ldms-test</a>
 
 #### Misc
  * [[Migration checklist v3 -> v4| MigrationChecklist-v3-to-v4]]
