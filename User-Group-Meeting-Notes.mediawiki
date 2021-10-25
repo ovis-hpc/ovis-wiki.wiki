@@ -1,6 +1,8 @@
 __TOC__
 == Meeting Notes ==
 === 2021 ===
+* 2021.10.25 -- Cancelled (week of LDMSCON2021, Oct.26-28)
+* [[2021.10.11]] -- LDMSCON Discussion and Updates
 * [[2021.09.27]] -- LDMSCON2021 and Updates (cont.)
 * [[2021.09.13]] -- LDMSCON2021 and Updates
 * 2021.08.30 -- Cancelled
