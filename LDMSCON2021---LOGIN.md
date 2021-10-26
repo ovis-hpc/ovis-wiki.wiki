@@ -23,12 +23,12 @@ $
 
 # WINDOWS Users
 ## For Installed/Pre-existing Linux Applications 
-1. Start a Linux application (e.g. MobaXterm) session.
+1. Start a Linux application (ex: MobaXterm) session.
 2. Create an .ssh directory
     *  ```$mkdir ~/.ssh```
 3. Copy downloaded keys from Windows Downloads to Linux (e.g. MobaXterm) session (in ~/.ssh/)
-    *  ```$cp C:/Users/spwalto/Downloads/user<#>_id_rsa   ~/.ssh/``` 
-    *  ```$cp C:/Users/spwalto/Downloads/user<#>_id_rsa.pub  ~/.ssh/```
+    *  ```$cp C:/Users/<username>/Downloads/user<#>_id_rsa   ~/.ssh/``` 
+    *  ```$cp C:/Users/<username>/Downloads/user<#>_id_rsa.pub  ~/.ssh/```
 4. Created the following “config” file in ```~/.ssh/```
 ```
 Host ldmscon2021
