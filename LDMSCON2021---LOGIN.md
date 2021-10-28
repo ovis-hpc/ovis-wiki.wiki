@@ -71,3 +71,8 @@ user64@headnode ~
 $
 ```
  
+# Additional Container Information
+## Copying off the Tutorial Scripts
+1) In your assigned container, ssh will cause you to land on your node. 
+2) Typing 'exit' will land you on the head node in your directory. 
+3) You can tar up your home directory (with the exercise scripts) and scp to the outside world from the head node. 
