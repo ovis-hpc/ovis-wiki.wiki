@@ -1,6 +1,7 @@
 __TOC__
 == Meeting Notes ==
 === 2021 ===
+* [[2021.12.06]] -- Maestro syntax discussion
 * [[2021.11.22]] -- FY22 Current Plans
 * [[2021.11.08]] -- Maestro and LDMSCON Discussion
 * 2021.10.25 -- Cancelled (week of LDMSCON2021, Oct.26-28)
