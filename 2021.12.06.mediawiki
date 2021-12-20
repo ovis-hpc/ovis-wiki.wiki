@@ -6,3 +6,4 @@
 * We '''WILL''' be having a meeting on 12-20-2021
 * We will '''NOT''' be having a meeting on 1-03-2022
 * Q & A
+* Next meeting: Discussing storage system
