@@ -11,3 +11,5 @@
 ** Streams performance improvements
 ** D/SOS container name re-mapping
 ** Initial drop of Storage policy improvements
+* Need for zero length arrays (just need to remove an assert that was added for debug)
+
