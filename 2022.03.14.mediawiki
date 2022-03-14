@@ -1,0 +1,3 @@
+* Updates:
+** CLE7 UP03 installed on SNLs Voltrino
+*** Testing shows that Cray's patch for at least one of their ugni resource leaks (i.e., > 1024 connects to a ugni endpoint would fail because the resources were never released) corrected the problem!!!
