@@ -5,9 +5,9 @@
 ** Working on fix for memory bloat that can occur in conjunction with passing streams data (seems to be related to particular applications)
 *** Overrun means data is arriving faster than it can be processed
 ** Working on improving streams message processing/forwarding performance
-** 4.3.9 targeted for May 1
-*** LDMS_V_RECORD/LIST support
-*** Streams performance improvements
-*** D/SOS container name re-mapping
-*** Initial drop of Storage policy improvements
+* 4.3.9 targeted for May 1
+** LDMS_V_RECORD/LIST support
+** Streams performance improvements
+** D/SOS container name re-mapping
+** Initial drop of Storage policy improvements
 
