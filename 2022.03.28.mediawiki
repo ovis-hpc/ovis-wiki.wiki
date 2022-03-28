@@ -1,3 +1,6 @@
+* Discussion
+** Need to update documentation and make sure that when someone googles for LDMS and related they get something appropriate returned
+** "News" should not refer to something that happened a year ago!!!
 * Presentation
 ** LDMS_V_LIST and LDMS_V_RECORD
 *** Description
