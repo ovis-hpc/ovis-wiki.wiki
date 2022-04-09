@@ -1,4 +1,4 @@
-LANG=en_US.UTF-8
+```LANG=en_US.UTF-8
 USER=USER
 + cat /etc/redhat-release
 Red Hat Enterprise Linux release 8.5 (Ootpa)
@@ -459,3 +459,4 @@ H/W path           Device        Class          Description
 /6/1               /dev/nvme7n1  disk           NVMe disk
 /7                 input0        input          Power Button
 /8                 input1        input          PC Speaker
+```
