@@ -22,27 +22,27 @@ v4 page is under construction.
 == Getting the Source ==
 * This example shows cloning into ~/Source/ovis-4 and putting the build in ~/Build/OVIS-4
  
- > mkdir ~/Source
- > mkdir ~/Build
- > cd ~/Source
- > git clone https://github.com/ovis-hpc/ovis.git ovis-4
+ mkdir $HOME/Source
+ mkdir $HOME/Build
+ cd $HOME/Source
+ git clone https://github.com/ovis-hpc/ovis.git ovis-4
  
 == Building the Source ==
 * Go to your source directory:
- > cd ~Source/ovis-4
- > git checkout -b OVIS-4 origin/OVIS-4
+ cd $HOME/Source/ovis-4
+ git checkout OVIS-4
 * Run autogen.sh
- > ./autogen.sh
+ ./autogen.sh
 * Configure and Build (Builds default linux samplers. Build installation directory is prefix):
- > mkdir build
- > cd build
- > ../configure --prefix=/Build/OVIS-4.x
- > make
- > make install
+ mkdir build
+ cd build
+ ../configure --prefix=$HOME/Build/OVIS-4.x
+ make
+ make install
 
 == Basic Configuration and Running ==
 * Set up environment:
- TOP=<absolute_path>/Build/OVIS-4.x
+ TOP=$HOME/Build/OVIS-4.x
  export LD_LIBRARY_PATH=$TOP/lib/:$TOP/lib:$LD_LIBRARY_PATH
  export LDMSD_PLUGIN_LIBPATH=$TOP/lib/ovis-ldms/
  export ZAP_LIBPATH=$TOP/lib/ovis-lib/
@@ -75,7 +75,8 @@ v4 page is under construction.
 :: Note the use of munge. Users will not be able to query a daemon launched with munge if not querying with munge. Users will only be able to see sets as allowed by the permissions in response to ldms_ls.
 
 Example (note permissions and update hint):
- > ldms_ls -h localhost -x sock -p 10444​ -l -v -a munge
+ ldms_ls -h localhost -x sock -p 10444​ -l -v -a munge
+Output
  host1/vmstat: consistent, last update: Mon Oct 22 16:58:15 2018 -0600 [1385us] 
   APPLICATION SET INFORMATION ------
              updt_hint_us : 5000000:0
@@ -149,13 +150,15 @@ Example (note permissions and update hint):
  ldmsd -x sock:10445 -c agg11.conf -l /tmp/demo_ldmsd_log -v ERROR -a munge
 
 * Run ldms_ls on the aggregator node to see set listing:
- > ldms_ls -h localhost -x sock -p 10445 -a munge 
+ ldms_ls -h localhost -x sock -p 10445 -a munge
+Output
  host1/meminfo
  host1/vmstat
  host2/meminfo
  host2/vmstat
 :: You can also run ldms_ls to query the ldms daemon on the remote node:
- > ldms_ls -h host1 -x sock -p 10444 -a munge 
+ ldms_ls -h host1 -x sock -p 10444 -a munge 
+Output
  host1/meminfo
  host1/vmstat
 :: ldms_ls -l shows the detailed output, including timestamps. This can be used to verify that the aggregator is aggregating the two hosts' sets at different intervals.
@@ -179,7 +182,8 @@ Example (note permissions and update hint):
  ldmsd -x sock:10445 -c agg11_push.conf -l /tmp/demo_ldmsd_log -v DEBUG -a munge
 
 * Run ldms_ls on the aggregator node to see set listing:
- > ldms_ls -h localhost -x sock -p 10445 -a munge 
+ ldms_ls -h localhost -x sock -p 10445 -a munge 
+Output
  host1/meminfo
  host1/vmstat
  host2/meminfo
@@ -210,19 +214,20 @@ Example (note permissions and update hint):
  ldmsd -x sock:10446 -c agg12.conf -l /tmp/demo_ldmsd_log -v ERROR -n agg12 -a munge
 
 * Run ldms_ls on each aggregator node to see set listing:
- > ldms_ls -h localhost -x sock -p 10445 -a munge 
+ ldms_ls -h localhost -x sock -p 10445 -a munge 
  host1/meminfo
  host1/vmstat
- > ldms_ls -h localhost -x sock -p 10446 -a munge
+ ldms_ls -h localhost -x sock -p 10446 -a munge
  host2/meminfo
  host2/vmstat
 
 * Kill one daemon
- > pkill <pid of daemon listening on 10445>
+ kill -SIGTERM <pid of daemon listening on 10445>
 
 * Make sure it died
 * Run ldms_ls on the remaining aggregator to see set listing:
- > ldms_ls -h localhost -x sock -p 10446 -a munge 
+ ldms_ls -h localhost -x sock -p 10446 -a munge 
+Output:
  host1/meminfo
  host1/vmstat
  host2/meminfo
@@ -267,17 +272,20 @@ The <tt>s0</tt> LDMS daemon is listening on port 10000 and the <tt>s1</tt> LDMS 
 === Perform <tt>ldms_ls</tt> on a group ===
 Performing <tt>ldms_ls -v</tt> or <tt>ldms_ls -l</tt> on a LDMS daemon hosting a group will perform the query on the set representing the group itself as well as iteratively querying the group's members. Example:
  
- > ldms_ls -h localhost -x sock -p 10000
+ ldms_ls -h localhost -x sock -p 10000
+Output
  s0/sda
  s0/lo
  s0/grp
  
- > ldms_ls -h localhost -x sock -p 10000 -v s0/grp | grep consistent
+ ldms_ls -h localhost -x sock -p 10000 -v s0/grp | grep consistent
+Output
  s0/grp: consistent, last update: Mon May 20 15:44:30 2019 -0500 [511879us]
  s0/lo: consistent, last update: Mon May 20 16:13:16 2019 -0500 [1126us]
  s0/sda: consistent, last update: Mon May 20 16:13:17 2019 -0500 [1176us]
 
-> ldms_ls -h localhost -x sock -p 10000 -v s0/lo | grep consistent # only query lo set from set group s0
+  ldms_ls -h localhost -x sock -p 10000 -v s0/lo | grep consistent # only query lo set from set group s0
+Output
  s0/lo: consistent, last update: Mon May 20 16:13:23 2019 -0500 [2044us]
  
 NOTE: The update time of the group set is the time that the last set was inserted into the group.
@@ -313,7 +321,8 @@ NOTE: interval in this case is the re-connect interval which in this case is set
 
 Performing <tt>ldms_ls</tt> on the LDMS aggregator daemon exposes all the sets (including groups)
 
- > ldms_ls -h localhost -x sock -p 9000
+ ldms_ls -h localhost -x sock -p 9000
+Output
  s1/sdb
  s1/grp
  s1/eno1
@@ -323,7 +332,8 @@ Performing <tt>ldms_ls</tt> on the LDMS aggregator daemon exposes all the sets (
 
 Performing <tt>ldms_ls -v</tt> on a LDMS daemon hosting a group again but only querying the group and its members:
 
- > ldms_ls -h localhost -x sock -p 9000 -v s1/grp | grep consistent
+ ldms_ls -h localhost -x sock -p 9000 -v s1/grp | grep consistent
+Output
  s1/grp: consistent, last update: Mon May 20 15:42:34 2019 -0500 [891643us]
  s1/sdb: consistent, last update: Mon May 20 16:38:38 2019 -0500 [1805us]
  s1/eno1: consistent, last update: Mon May 20 16:38:38 2019 -0500 [1791us]
