@@ -16,7 +16,7 @@ This tutorial assumes a particular parallel processing environment, specifically
 ** python-yams
 ** doxygen
 ** gettext
-** python-2.7-dev
+** python-3.6-dev
 ** libglib2.0-dev
 
 == Getting the Source ==
@@ -30,7 +30,9 @@ This tutorial assumes a particular parallel processing environment, specifically
 == Building the Source ==
 * Go to your source directory:
  cd $HOME/Source/ovis-4
- git checkout OVIS-4
+ git tag  
+ (and pick a tag such as the highest numbered v4.* version, which is a release).
+ git checkout the_tag_you_picked
 * Run autogen.sh
  ./autogen.sh
 * Configure and Build (Builds default linux samplers. Build installation directory is prefix):
@@ -47,7 +49,7 @@ This tutorial assumes a particular parallel processing environment, specifically
  export LDMSD_PLUGIN_LIBPATH=$TOP/lib/ovis-ldms
  export ZAP_LIBPATH=$TOP/lib/ovis-ldms
  export PATH=$TOP/sbin:$TOP/bin:$PATH
- export PYTHONPATH=$TOP/lib/python2.7/site-packages
+ export PYTHONPATH=$TOP/lib/python3.6/site-packages
 
 === Sampler ===
 * Make a configuration file (called sampler.conf) to load the meminfo and vmstat samplers with the following contents:
