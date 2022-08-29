@@ -3,5 +3,8 @@
 ** Scale testing: have identified a couple of ugni transport related bugs and currently working on fixes
 * Discuss putting together Kafka store design meeting
 ** Who wants to be involved?
-** Settle on date range and send out doodle.
+** Jim B will send out doodle.
+* LDMSCON
+** LDMSCON2022 will be single day virtual ~mid October with date TBD
+** LDMSCON2023 will be in spring and will be 3 day in-person
 * Q & A and general discussion
