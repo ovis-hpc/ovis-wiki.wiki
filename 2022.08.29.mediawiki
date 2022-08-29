@@ -1,0 +1,7 @@
+== Agenda ==
+* Update on LDMS v4.3.9 testing
+** Scale testing: have identified a couple of ugni transport related bugs and currently working on fixes
+* Discuss putting together Kafka store design meeting
+** Who wants to be involved?
+** Settle on date range and send out doodle.
+* Q & A and general discussion
