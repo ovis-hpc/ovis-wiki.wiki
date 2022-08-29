@@ -13,4 +13,4 @@
 *** Tom pointed to Tada at https://github.com/ovis-hpc/ldms-test
 *** Perhaps add testing to LDMSCON tutorial agenda
 * We will present on testing mechanisms currently being used
-** Discussion on use cases
+** Leave time for discussion on use cases
