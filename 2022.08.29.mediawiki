@@ -8,3 +8,9 @@
 ** LDMSCON2022 will be single day virtual ~mid October with date TBD
 ** LDMSCON2023 will be in spring and will be 3 day in-person
 * Q & A and general discussion
+** Eric interested in scripted method for verifying spin up of some number of samplers and an aggregation tree to verify operation
+*** Ben Allan pointed to pll-ldms-static-test.sh
+*** Tom pointed to Tada at https://github.com/ovis-hpc/ldms-test
+*** Perhaps add testing to LDMSCON tutorial agenda
+* We will present on testing mechanisms currently being used
+** Discussion on use cases
