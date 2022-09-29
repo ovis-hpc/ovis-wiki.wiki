@@ -7,6 +7,8 @@ Prior discussion of logging changes took place as part of https://github.com/ovi
 Ben Allan presented some slides at the 10/26/2020 LDMS User's Group teleconference, which have been
 extended into this page to gather additional community input (see also: https://github.com/ovis-hpc/ovis/wiki/resources/UGTelecons/LDMS-log.pdf).
 ### Issues noted with the current API:
+* Desire to divert specific messages to an independent log file
+* Desire to format some messages not as log messages but as configuration sequence replay
 * Logs can get very large (GB/minute), dependent on level.
 * Lack of filtering, except by global threshold, leading to incorrectly high or low priority settings in code.
 * Lack of scope-based filtering.
