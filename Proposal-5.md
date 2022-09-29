@@ -26,6 +26,8 @@ extended into this page to gather additional community input (see also: https://
 * The API shall be compatible with third party plugins defining their own named facilities that are not known at compilation time of the ldmsd program.
 * The API implementation shall be scalable to a large number of facilities, so as to allow defining per-instance facilities and not just per-class or per-file facilities.
 * Log messages shall (at least optionally) be able to be formatted in O(1) time with both the string formatted priority and facility string prepended to the message.
+* Log messages shall go to the default log destination (as controlled from the command line or option specification).
+* Log messages for a specific facility or facility match expression shall go to an alternate user-defined file.
 
 ### Recommendations:
 The following are dependent on the developer of a specific facility, not the logging library API. Failure to follow these guidelines will result in filters being difficult to configure using partial names and wildcards. 
