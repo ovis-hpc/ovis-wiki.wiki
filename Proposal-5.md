@@ -54,8 +54,8 @@ bool ldms_log_filter(TYPE facility, enum ldms_log_level priority);
 // retire a facility.
 void ldms_log_facility_put(TYPE facility);
 ```
-### (2) Other solution
-Add your better idea here.
+### (2) Other solutions
+* No need to reinvent the wheel: See and improve (the configuration bits): https://github.com/HardySimpson/zlog (http://hardysimpson.github.io/zlog/UsersGuide-EN.html)
 
 ## The merits and demerits of the alternatives above, preferably based on examples and (where needed) prototype implementations.
 (1) has the following merits and demerits observed.
