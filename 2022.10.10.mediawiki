@@ -1,0 +1,2 @@
+* LDMS v4.3.9 tagged and released
+* Nichamon from OGC presenting new log library API and usage model
