@@ -1,5 +1,4 @@
 * LDMSCON2022 will be held on Thursday December 8, 2022
 ** Will send out a planned schedule by next Monday (November 14, 2022)
-* Question: When extending the capabilities of a plugin, better to extend plugin than to fork a new sampler with mostly similar features
 * Will be presenting (and demonstrating some) new features at the DOE booth at SC22
 * Q&A
