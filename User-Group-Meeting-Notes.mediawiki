@@ -5,7 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2022 ===
-* [[2022.10.10]] -- New log library presentation by Nichamon (OGC)
+* [[2022.11.07]] -- LDMSCON2022 date, Q&A, general discussion[[2022.10.10]] -- New log library presentation by Nichamon (OGC)
 * [[2022.09.26]] -- Presentation
 * [[2022.09.12]] -- General discussion
 * [[2022.08.29]] -- General discussion
