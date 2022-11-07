@@ -2,3 +2,6 @@
 ** Will send out a tentative schedule by next Monday (November 14, 2022)
 * Will be presenting (and demonstrating some) new features at the DOE booth at SC22
 * Q&A
+** Chris put in a PR for Slingshot NIC sampler -- in top of tree
+** Kafka store
+*** Jim to send out Doodle Poll for Kafka design meeting
