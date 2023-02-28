@@ -4,6 +4,8 @@ LDMS User's group will meet every other Monday at Noon (Mountain time).
 Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
+=== 2023 ===
+* [[2023.02.27]] -- OVIS 4.3.11 timeline, LDMSCON2023, Q&A
 === 2022 ===
 * [[2022.11.07]] -- LDMSCON2022 date, Q&A, general discussion
 * [[2022.10.24]] -- General discussion
