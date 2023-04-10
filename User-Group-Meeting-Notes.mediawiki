@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2023 ===
+* [[2023.04.10]] -- OVIS 4.3.11 released, OVIS 4.4.1 plan, Development Funding Opportunities, Q&A
 * [[2023.03.27]] -- OVIS 4.3.11 testing status, LDMSCON updates
 * [[2023.03.13]] -- OVIS 4.3.11 status, Rails in the next release, LDMSCON updates
 * [[2023.02.27]] -- OVIS 4.3.11 timeline, LDMSCON2023, Q&A
