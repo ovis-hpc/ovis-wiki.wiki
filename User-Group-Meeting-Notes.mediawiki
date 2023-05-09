@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2023 ===
+* [[2023.05.08]] -- LDMSCON2023 information, OVIS 4.4.1 timeline, a short presentation on an idea to collect metrics from any Lustre proc file by Alex
 * [[2023.04.24]] -- LDMSCON2023 deadlines, OVIS 4.4.1 Updates, Q&A
 * [[2023.04.10]] -- OVIS 4.3.11 released, OVIS 4.4.1 plan, Development Funding Opportunities, Q&A
 * [[2023.03.27]] -- OVIS 4.3.11 testing status, LDMSCON updates
