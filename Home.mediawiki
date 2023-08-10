@@ -1,5 +1,10 @@
 __NOTOC__
 == The OVIS High Performance Computing Monitoring, Analysis, and Visualization Project ==
+
+For information on using and installing LDMS: https://ovis-hpcreadthedocs.readthedocs.io/en/latest/
+
+To join the LDMS Users Group Mailing List: https://github.com/ovis-hpc/ovis-wiki/wiki/Mailing-Lists
+
 === What is OVIS? ===
 <b>OVIS</b> is a collection of sub-projects that, in the aggregate <--, provide HPC targeted capabilities for lightweight monitoring and high performance analysis of monitored information and events. --> <-- is a modular system --> provide capabilities for HPC data collection, transport, storage, analysis, visualization, and response. The OVIS project seeks to enable more effective use of High Performance Computational Clusters via greater understanding of applications' use of resources, including the effects of competition for shared resources; discovery of abnormal system conditions; and intelligent response to conditions of interest.
 
