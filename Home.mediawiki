@@ -1,7 +1,7 @@
 __NOTOC__
 == The OVIS High Performance Computing Monitoring, Analysis, and Visualization Project ==
 
-For information on using and installing LDMS: https://ovis-hpcreadthedocs.readthedocs.io/en/latest/
+For information on using and installing LDMS: https://ovis-hpc.readthedocs.io/en/latest/
 
 To join the LDMS Users Group Mailing List: https://github.com/ovis-hpc/ovis-wiki/wiki/Mailing-Lists
 
