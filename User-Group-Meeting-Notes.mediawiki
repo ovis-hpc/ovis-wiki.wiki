@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2023 ===
+* [[2023.09.11]] -- Work Group Meeting Schedule Update, Updating/improving LDMS Documents, a New Work Group-Stream Security, and Upcoming Features
 * [[2023.08.28]] -- Best Practices, Multi-tenancy, and Working Groups
 * [[2023.08.14]] -- OVIS 4.4.1 release status, Documentation Improvement & Consolidation, and a Follow-up on Monitoring in Multi-tenant Environment Discussion
 * [[2023.07.31]] -- Status of OVIS 4.5.1 and bug fixes in OVIS 4.4.1
