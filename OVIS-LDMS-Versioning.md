@@ -1,3 +1,43 @@
+# Versions
+
+## Modified Semantic Version
+
+OVIS/LDMS roughly follows [Semantic Versioning](https://semver.org) guidelines. The most notable exception is that the meanings of MAJOR, MINOR, and PATCH are somewhat different. Some examples of our release versions:
+
+    4.3.8
+    4.3.8-rc.2
+
+Note also that _build metadata_ is currently appended with a _-_ rather than a _+_.
+
+Version strings necessarily differ from the Modified Semantic Versioning format in various contexts, but wherever possible the differences will follow well-defined rules making them easy for humans to match together, and easy to programmatically automate.
+
+## Versions in Git Release Tags
+
+Git release tags must always be _annotated_ tags (and optionally may be signed).
+
+Git release tags have the format:
+
+    OVIS-<Modified Semantic Version>
+
+For instance:
+
+    OVIS-4.3.8
+
+NOTE: In the future we should convert from using the prefix "OVIS-" to using the prefix "v" to be more consistent with common practice.
+
+## Versions in the Build System (i.e. autoconf/make)
+
+
+
+## Versions in RPM packages
+
+RPM packages are one area where the version string must be changed from the the Modified Semantic Version.
+
+RPM packages have two version-like fields, one named "Version", and the other named "Release". For the most part (at least as of RHEL8), the OVIS/LDMS version should only appear in _Version_ field. The _Release_ field should be left to eh use of the end packager, denoting only changes to the spec file (and resulting build) rather than changes to the OVIS/LDMS source code.
+
+
+
+
 # Branches
 
 ## The Main Branch
