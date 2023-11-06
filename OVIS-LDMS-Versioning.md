@@ -44,7 +44,9 @@ RPM packages have two version-like fields, one named "Version", and the other na
 
 The main development branch of the [OVIS/LDMS git repository](https://github.com/ovis-hpc/ovis) is named [OVIS-4](https://github.com/ovis-hpc/ovis/tree/OVIS-4).
 
-For the most part, _OVIS-4_ is the also the only branch in use. However, from time to time release branches will be necessary to update older releases of OVIS/LDMS. (In the future, the OVIS-4 branch should be renamed to _main_ to be more consistent with common practice.)
+For the most part, _OVIS-4_ is the also the only branch in use. However, from time to time release branches will be necessary to update older releases of OVIS/LDMS.
+
+NOTE: In the future, the _OVIS-4_ branch should be renamed to _main_ to be more consistent with common practice.
 
 ## Release Branches
 
