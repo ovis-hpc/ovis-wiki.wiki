@@ -15,7 +15,7 @@ Version strings necessarily differ from the Modified Semantic Versioning format 
 
 Git release tags must always be _annotated_ tags (and optionally may be signed).
 
-Git release tags have the format:
+Git release tags are just the Modified Semantic Version with a common prefix:
 
     OVIS-<Modified Semantic Version>
 
@@ -23,10 +23,9 @@ For instance:
 
     OVIS-4.3.8
 
-NOTE: In the future we should convert from using the prefix _OVIS-_ to using the prefix _v_ to be more consistent with common practice.
+NOTE: In the future we should convert from using the prefix "OVIS-" to using the prefix "v" to be more consistent with common practice.
 
 ## Versions in the Build System (i.e. autoconf/make)
-
 
 
 ## Versions in RPM packages
@@ -34,8 +33,6 @@ NOTE: In the future we should convert from using the prefix _OVIS-_ to using the
 RPM packages are one area where the version string must be changed from the the Modified Semantic Version.
 
 RPM packages have two version-like fields, one named "Version", and the other named "Release". For the most part (at least as of RHEL8), the OVIS/LDMS version should only appear in _Version_ field. The _Release_ field should be left to eh use of the end packager, denoting only changes to the spec file (and resulting build) rather than changes to the OVIS/LDMS source code.
-
-
 
 
 # Branches
@@ -46,7 +43,7 @@ The main development branch of the [OVIS/LDMS git repository](https://github.com
 
 For the most part, _OVIS-4_ is the also the only branch in use. However, from time to time release branches will be necessary to update older releases of OVIS/LDMS.
 
-NOTE: In the future, the _OVIS-4_ branch should be renamed to _main_ to be more consistent with common practice.
+NOTE: In the future, the "OVIS-4" branch should be renamed to "main" to be more consistent with common practice.
 
 ## Release Branches
 
