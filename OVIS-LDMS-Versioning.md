@@ -7,7 +7,7 @@ OVIS/LDMS roughly follows [Semantic Versioning](https://semver.org) guidelines. 
     4.3.8
     4.3.8-rc.2
 
-Note also that _build metadata_ is currently appended with a _-_ rather than a _+_.
+Note also that _build metadata_ is currently appended with a _._ rather than a _+_.
 
 Version strings necessarily differ from the Modified Semantic Versioning format in various contexts, but wherever possible the differences will follow well-defined rules making them easy for humans to match together, and easy to programmatically automate.
 
@@ -41,7 +41,7 @@ RPM packages are one area where the version string must be changed from the the 
 
 RPM packages have two version-like fields, one named "Version", and the other named "Release". For the most part (at least as of RHEL8), the OVIS/LDMS version should only appear in _Version_ field. The _Release_ field should be left to the use of the end packager, denoting only changes to the spec file (and resulting build) rather than changes to the OVIS/LDMS source code.
 
-Dashes, '-' are not permitted in the RPM Version field. This necessitates some conversion of the OVIS/LDMS Modified Semantic Version string to allow it to be used with RPM packages. Fedora's [Versioning Guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines/Versioning/) give us some guidance on how to do this correctly. In particular, see the section [Handling non-sorting versions with tilde, dot, and caret](https://docs.fedoraproject.org/en-US/packaging-guidelines/Versioning/#_handling_non_sorting_versions_with_tilde_dot_and_caret).
+Hyphens, '-' are not permitted in the RPM Version field. This necessitates some conversion of the OVIS/LDMS Modified Semantic Version string to allow it to be used with RPM packages. Fedora's [Versioning Guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines/Versioning/) give us some guidance on how to do this correctly. In particular, see the section [Handling non-sorting versions with tilde, dot, and caret](https://docs.fedoraproject.org/en-US/packaging-guidelines/Versioning/#_handling_non_sorting_versions_with_tilde_dot_and_caret).
 
 
 ## Third Party Versions
