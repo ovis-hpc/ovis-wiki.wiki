@@ -23,7 +23,7 @@ For instance:
 
     OVIS-4.3.8
 
-NOTE: In the future we should convert from using the prefix "OVIS-" to using the prefix "v" to be more consistent with common practice.
+NOTE: In the future we should convert from using the prefix _OVIS-_ to using the prefix _v_ to be more consistent with common practice.
 
 ## Versions in the Build System (i.e. autoconf/make)
 
