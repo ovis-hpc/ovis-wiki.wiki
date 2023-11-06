@@ -43,8 +43,27 @@ RPM packages have two version-like fields, one named "Version", and the other na
 
 Hyphens, '-' are not permitted in the RPM Version field. This necessitates some conversion of the OVIS/LDMS Modified Semantic Version string to allow it to be used with RPM packages. Fedora's [Versioning Guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines/Versioning/) give us some guidance on how to do this correctly. In particular, see the section [Handling non-sorting versions with tilde, dot, and caret](https://docs.fedoraproject.org/en-US/packaging-guidelines/Versioning/#_handling_non_sorting_versions_with_tilde_dot_and_caret).
 
+Some guidelines for converting the OVIS/LDMS version into an RPM Version string are:
+
+1. If a pre-release substring is present, e.g. "-rc.1", convert the leading hyphen('-') into a tilde('~').
+2. If a build metadata substring is is present, e.g. ".180-32d52", convert the leading dot('.') into a caret('^').
+3. Convert any remaining, prohibited hyphens('-') into underscores('_').
+
+For instance, the following OVIS/LDMS versions:
+
+    4.3.11.180-32d52
+    4.3.12-rc.1
+    4.3.12.rc.1.11-4fec2
+
+would respectively become the following RPM Version strings:
+
+    4.3.11^180_32d52
+    4.3.12~rc.1
+    4.3.12~rc.1^11_4fec2
 
 ## Third Party Versions
+
+
 
 # Branches
 
