@@ -65,7 +65,21 @@ would respectively become the following RPM Version strings:
 
 ## Third Party Versions
 
+Sometimes a third party (some organization rather than the upstream [ovs-hpc](https://github.com/ovis-hpc) project) needs to release a modified version of OVIS/LDMS, it is best to create a distinctive tag that makes the difference obvious. For instance, the TOSS distribution (a RHEL-derived HPC distribution) has [its own](https://github.com/llnl/ovis) releases of OVIS/LDMS. Their changes are usually minor, and include adding RPM spec files, backported fixes or minor improvements.
 
+The [llnl/ovis](https://github.com/llnl/ovis) looks for the most recent release tag, and then creates its annotated tag that cannot conflict with upsteam tags by appending a particular pattern to the upstream tag.
+
+For instance, if the most recent tag from upstream is:
+
+    OVIS-4.3.11
+
+The TOSS tags might look like:
+
+    OVIS-4.3.11_1toss
+    OVIS-4.3.11_2toss
+    etc.
+
+By making these annotated tags in git, the normal OVIS/LDMS build system using git-version-gen will incorporate the third party TOSS-specific tags automatically.
 
 # Branches
 
