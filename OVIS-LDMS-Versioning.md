@@ -35,7 +35,7 @@ _git-version-gen_ is called using m4_esyscmd under AC_INIT of [configure.ac](htt
 
 **NOTE**: git-version-gen ignores branches and light-weight tags, it _only_ looks for _annotated_ tags.
 
-**NOTE**:  autoconf _must_ be re-run (and code recompiled) to pick up any versioning changes. This is the one unfortunate consequence of autoconf's design as related to version strings. We might in the future look at [autoconf's GNUmakefile](https://git.savannah.gnu.org/cgit/autoconf.git/tree/GNUmakefile), which has a complicated rule to force autoreconf for dist-related targets when the version is not up to date. 
+**NOTE**:  autoconf _must_ be re-run (and code recompiled) to pick up update the version after any changes in the git working directory. This is the one unfortunate consequence of autoconf's design as related to version strings. We might in the future look at [autoconf's GNUmakefile](https://git.savannah.gnu.org/cgit/autoconf.git/tree/GNUmakefile), which has a complicated rule to force autoreconf for dist-related targets when the version is not up to date. 
 
 ## Versions in RPM packages
 
@@ -65,9 +65,9 @@ would respectively become the following RPM Version strings:
 
 ## Third Party Versions
 
-Sometimes a third party (some organization rather than the upstream [ovs-hpc](https://github.com/ovis-hpc) project) needs to release a modified version of OVIS/LDMS, it is best to create a distinctive tag that makes the difference obvious. For instance, the TOSS distribution (a RHEL-derived HPC distribution) has [its own](https://github.com/llnl/ovis) releases of OVIS/LDMS. Their changes are usually minor, and include adding RPM spec files, backported fixes or minor improvements.
+Sometimes a third party (some organization rather than the upstream [ovis-hpc](https://github.com/ovis-hpc) project) needs to release a modified version of OVIS/LDMS, and it is best to create a distinctive tag that makes the difference obvious. For instance, the TOSS distribution (a RHEL-derived HPC distribution) has [its own](https://github.com/llnl/ovis) releases of OVIS/LDMS. Their changes are usually minor, and include adding RPM spec files, backported fixes, or minor improvements.
 
-The [llnl/ovis](https://github.com/llnl/ovis) looks for the most recent release tag, and then creates its annotated tag that cannot conflict with upsteam tags by appending a particular pattern to the upstream tag.
+The [llnl/ovis](https://github.com/llnl/ovis) looks for the most recent release tag, and then creates its annotated tag that cannot conflict with upstream tags by appending a particular pattern to the upstream tag.
 
 For instance, if the most recent tag from upstream is:
 
