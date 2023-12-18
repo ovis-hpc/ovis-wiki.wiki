@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2023 ===
+* [[2023.12.18]] -- Version 4.4.1 release and plan for 4.5.1 testing, Path forward for LDMSD's samplers
 * [[2023.12.04]] -- Version 4.4.1 release testing update and Multi-tenant plan
 * [[2023.11.20]] -- DCGM Sampler's Possible Update, One-on-one Use-case Discussion Schedule, and Software Usage Tracker
 * [[2023.11.06]] -- SC'23, the statuses of Best Practices, Multi-tenancy, and Stream Security work groups
