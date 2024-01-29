@@ -6,7 +6,7 @@ Sign up for announcements at [[Mailing-Lists]]
 == Meeting Notes ==
 === 2024 ===
 * [[2024.01.29]] -- OVIS 4.4.1 released, Proposal for OVIS 4.4.2 release, Proposal for OVIS 4.5.1 release, and uGNI support retirement
-* [[2024.01.15]] -- Cancelled
+* 2024.01.15 -- Cancelled
 === 2023 ===
 * [[2023.12.18]] -- Version 4.4.1 release and plan for 4.5.1 testing, Path forward for LDMSD's samplers
 * [[2023.12.04]] -- Version 4.4.1 release testing update and Multi-tenant plan
