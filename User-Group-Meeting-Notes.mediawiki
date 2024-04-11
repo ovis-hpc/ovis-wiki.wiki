@@ -5,7 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2024 ===
-* [[2024.04.08]] -- Cancelled
+* 2024.04.08 -- Cancelled
 * [[2024.03.25]] -- YAML Configuration Support for LDMSD, LDMSCON2024 News, v4.4.3 Release Plan
 * [[2024.03.11]] -- LDMSCON2024 News
 * [[2024.02.26]] -- LDMS v4.4.2 release update, LDMS readthedocs overview, stream_status formatting improvements, rename ovis-hpc/ovis to ovis-hpc/ldms
