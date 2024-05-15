@@ -17,13 +17,13 @@ Git release tags must always be _annotated_ tags (and optionally may be signed).
 
 Git release tags are just the Modified Semantic Version with a common prefix:
 
-    OVIS-<Modified Semantic Version>
+    v<Modified Semantic Version>
 
 For instance:
 
-    OVIS-4.3.8
+    v4.4.3
 
-NOTE: In the future we should convert from using the prefix "OVIS-" to using the prefix "v" to be more consistent with common practice.
+NOTE: In the past the prefix was "OVIS-".
 
 _Build metadata_ is automatically generated, and thus should never appear in the git tag.
 
@@ -71,12 +71,12 @@ The [llnl/ovis](https://github.com/llnl/ovis) looks for the most recent release 
 
 For instance, if the most recent tag from upstream is:
 
-    OVIS-4.3.11
+    v4.4.3
 
 The TOSS tags might look like:
 
-    OVIS-4.3.11_1toss
-    OVIS-4.3.11_2toss
+    v4.4.3_1toss
+    v4.4.3_2toss
     etc.
 
 By making these annotated tags in git, the normal OVIS/LDMS build system using git-version-gen will incorporate the third party TOSS-specific tags automatically.
@@ -87,7 +87,7 @@ By making these annotated tags in git, the normal OVIS/LDMS build system using g
 
 The main development branch of the [OVIS/LDMS git repository](https://github.com/ovis-hpc/ovis) is named [OVIS-4](https://github.com/ovis-hpc/ovis/tree/OVIS-4).
 
-For the most part, _OVIS-4_ is the also the only branch in use. However, from time to time release branches will be necessary to update older releases of OVIS/LDMS.
+From time to time release branches will be necessary to update older releases of OVIS/LDMS.
 
 NOTE: In the future, the "OVIS-4" branch should be renamed to "main" to be more consistent with common practice.
 
