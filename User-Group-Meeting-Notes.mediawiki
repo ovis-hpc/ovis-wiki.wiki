@@ -5,6 +5,8 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2024 ===
+* [[2024.06.17]] -- v4.4.4 release plan update
+* [[2024.06.03]] -- v4.4.4 release plan and LDMSCON2024 Information
 * [[2024.05.20]] -- v4.4.3 has been released, Tentative timeline for v4.4.4 release, shifting focus on v4.5.1 release, YAML Syntax Workgroup Update, and LDMSCON2024 Deadline Reminders
 * [[2024.05.06]] -- v4.4.3 Release Update and LDMSCON2024 Panel & Focus Groups
 * [[2024.04.22]] -- v4.4.3 Release Update, LDMSCON2024 Information, Deadlines, and Tentative Tutorials and Demonstrations
