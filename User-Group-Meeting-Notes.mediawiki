@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2024 ===
+* [[2024.09.23]] -- Change Github repo name, currently under development items, and HOW YAML configuration support works
 * [[2024.09.09]] -- v4.4.4 has been released, tentative timeline of the v4.4.5 release
 * 2024-08-26 -- Cancelled
 * [[2024.08.12]] -- v4.4.4 release status and a Q&A session
