@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2024 ===
+* [[2024-11-04]] -- GitHub Quick updates, Release v4.4.5 Updates, and LDMS Documentation Proposal
 * [[2024.10.21]] -- Rename the 'OVIS-4' branch to 'main', LDMS documentation frameword, and -y documentation
 * [[2024.10.07]] -- V4.4.5 Release Planning Updates, Proposal to rename the OVIS-4 branch to 'main'
 * [[2024.09.23]] -- Change Github repo name, currently under development items, and HOW YAML configuration support works
