@@ -5,7 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2024 ===
-* [[2024-12-30]] -- Cancelled
+* 2024-12-30 -- Cancelled
 * [[2024-12-16]] -- V4.4.5 Release Updates, Stream Default Behavior Resolution for v4.4.5, Stream in v4.5, and Lunching LDMS Stream Workgroup
 * [[2024-12-02]] -- V4.4.5 Release Updates and Discussion on Disabling/enabling Stream
 * 2024-11-16 -- Cancelled
