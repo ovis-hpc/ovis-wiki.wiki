@@ -9,7 +9,7 @@ Sign up for announcements at [[Mailing-Lists]]
 * [[2025-01-13]] -- V4.4.5 Release Updates, Rescheduling the first meeting of Stream Authentication Workgroup, and Curated Metrics
 === 2024 ===
 * 2024-12-30 -- Cancelled
-* [[2024.12.16]] -- V4.4.5 Release Updates, Stream Default Behavior Resolution for v4.4.5, Stream in v4.5, and Lunching LDMS Stream Workgroup
+* [[2024-12-16]] -- V4.4.5 Release Updates, Stream Default Behavior Resolution for v4.4.5, Stream in v4.5, and Lunching LDMS Stream Workgroup
 * [[2024.12.02]] -- V4.4.5 Release Updates and Discussion on Disabling/enabling Stream
 * 2024.11.16 -- Cancelled
 * [[2024.11.04]] -- GitHub Quick updates, Release v4.4.5 Updates, and LDMS Documentation Proposal
