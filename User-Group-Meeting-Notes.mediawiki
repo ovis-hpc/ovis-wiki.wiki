@@ -10,9 +10,9 @@ Sign up for announcements at [[Mailing-Lists]]
 === 2024 ===
 * 2024-12-30 -- Cancelled
 * [[2024.12.16]] -- V4.4.5 Release Updates, Stream Default Behavior Resolution for v4.4.5, Stream in v4.5, and Lunching LDMS Stream Workgroup
-* [[2024-12-02]] -- V4.4.5 Release Updates and Discussion on Disabling/enabling Stream
+* [[2024.12.02]] -- V4.4.5 Release Updates and Discussion on Disabling/enabling Stream
 * 2024.11.16 -- Cancelled
-* [[2024-11-04]] -- GitHub Quick updates, Release v4.4.5 Updates, and LDMS Documentation Proposal
+* [[2024.11.04]] -- GitHub Quick updates, Release v4.4.5 Updates, and LDMS Documentation Proposal
 * [[2024.10.21]] -- Rename the 'OVIS-4' branch to 'main', LDMS documentation framework, and -y documentation
 * [[2024.10.07]] -- V4.4.5 Release Planning Updates, Proposal to rename the OVIS-4 branch to 'main'
 * [[2024.09.23]] -- Change Github repo name, currently under development items, and HOW YAML configuration support works
