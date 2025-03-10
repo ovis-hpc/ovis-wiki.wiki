@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2025 ===
+* [[2025.03.10]] -- LDMSCON2025 News: Submission page is OPEN, V4.5.1 Status Updates, Q&A
 * [[2025.02.24]] -- V4.4.5 has been released, Target feature freeze and release timeline of v4.5.1, Q&A
 * [[2025.02.10]] -- V4.4.5 Release Updates, V4.4.5 Changes, Q&A
 * [[2025.01.27]] -- V4.4.5 Release Updates, Stream Workgroup Meeting Updates, Curated Metric Updates, Q&A
