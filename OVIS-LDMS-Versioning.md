@@ -85,11 +85,9 @@ By making these annotated tags in git, the normal OVIS/LDMS build system using g
 
 ## The Main Branch
 
-The main development branch of the [OVIS/LDMS git repository](https://github.com/ovis-hpc/ovis) is named [OVIS-4](https://github.com/ovis-hpc/ovis/tree/OVIS-4).
+The main development branch of the [OVIS/LDMS git repository](https://github.com/ovis-hpc/ovis) is named [main](https://github.com/ovis-hpc/ovis/tree/main).
 
 From time to time release branches will be necessary to update older releases of OVIS/LDMS.
-
-NOTE: In the future, the "OVIS-4" branch should be renamed to "main" to be more consistent with common practice.
 
 ## Release Branches
 
