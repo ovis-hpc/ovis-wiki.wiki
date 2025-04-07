@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2025 ===
+* [[2025.04.07]] -- LDMSCON2025: 8 days left before Early-bird rate ends & Key Important Dates, V4.5.1 Status Updates, and Summary from the Job ID meeting
 * [[2025.03.24]] -- LDMSCON2025 News: Registration, V4.5.1's selected new features/improvements, Slurm JOB ID tracking Discrepancy, Q&A
 * [[2025.03.10]] -- LDMSCON2025 News: Submission page is OPEN, V4.5.1 Status Updates, Q&A
 * [[2025.02.24]] -- V4.4.5 has been released, Target feature freeze and release timeline of v4.5.1, Q&A
