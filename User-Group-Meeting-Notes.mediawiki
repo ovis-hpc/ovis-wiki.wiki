@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2025 ===
+* [[2025-05-05]] -- LDMSCON2025: Register now! and Call for Contributions. V4.5.1 Status Updates
 * [[2025.04.21]] -- LDMSCON2025: Register now! Confirmed Tutorials, V4.5.1 Status Updates, contributing.MD Initiative
 * [[2025.04.07]] -- LDMSCON2025: 8 days left before Early-bird rate ends & Key Important Dates, V4.5.1 Status Updates, and Summary from the Job ID meeting
 * [[2025.03.24]] -- LDMSCON2025 News: Registration, V4.5.1's selected new features/improvements, Slurm JOB ID tracking Discrepancy, Q&A
