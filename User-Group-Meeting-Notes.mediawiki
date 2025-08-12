@@ -7,7 +7,7 @@ Sign up for announcements at [[Mailing-Lists]]
 === 2025 ===
 * [[2025.08.11]] -- V4.5.1 Status and Planning
 * 2025.06.30 -- Cancelled
-* [[2025.06.12]] -- V4.5.1 RC1 Plan, Changes of default logging behavior, LDMSCON2025, and LDMS-UG Board Open Position Announcement
+* [[2025.06.16]] -- V4.5.1 RC1 Plan, Changes of default logging behavior, LDMSCON2025, and LDMS-UG Board Open Position Announcement
 * [[2025.05.05]] -- LDMSCON2025: Register now! and Call for Contributions. V4.5.1 Status Updates
 * [[2025.04.21]] -- LDMSCON2025: Register now! Confirmed Tutorials, V4.5.1 Status Updates, contributing.MD Initiative
 * [[2025.04.07]] -- LDMSCON2025: 8 days left before Early-bird rate ends & Key Important Dates, V4.5.1 Status Updates, and Summary from the Job ID meeting
