@@ -5,6 +5,8 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2025 ===
+* [[2025.09.22]] -- V4.5.1 Status, Testing Feedback, and V4.5.1-rc.2 Tag
+* [[2025.09.08]] -- V4.5.1 Status
 * [[2025.08.11]] -- V4.5.1 Status and Planning
 * 2025.06.30 -- Cancelled
 * [[2025.06.16]] -- V4.5.1 RC1 Plan, Changes of default logging behavior, LDMSCON2025, and LDMS-UG Board Open Position Announcement
