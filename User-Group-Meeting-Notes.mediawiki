@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2025 ===
+* [[2025.10.06]] -- V4.5.1-rc.2 Tagged, V4.5.1 planned to be released Oct 13
 * [[2025.09.22]] -- V4.5.1 Status, Testing Feedback, and V4.5.1-rc.2 Tag
 * [[2025.09.08]] -- V4.5.1 Status
 * [[2025.08.11]] -- V4.5.1 Status and Planning
