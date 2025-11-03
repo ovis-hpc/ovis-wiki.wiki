@@ -5,6 +5,8 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2025 ===
+* [[2025.11.03]] -- V4.5.1 has been released, significant new features in v4.5.1, v4.5.2 release target, ldmscon2026 update
+* [[2025.10.20]] -- V4.5.1 testing plan
 * [[2025.10.06]] -- V4.5.1-rc.2 Tagged, V4.5.1 planned to be released Oct 13
 * [[2025.09.22]] -- V4.5.1 Status, Testing Feedback, and V4.5.1-rc.2 Tag
 * [[2025.09.08]] -- V4.5.1 Status
