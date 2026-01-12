@@ -4,6 +4,8 @@ LDMS User's group will meet every other Monday at Noon (Mountain time).
 Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
+=== 2026 ===
+* [[2026.01.12]] -- V4.5.2 changes and LDMSCON2026 tentative program updates
 === 2025 ===
 * [[2025.12.15]] -- Meeting on Dec 29,2025 is canceled, V4.5.2 plan, V4.6.1 plan, LDMSCON2026 Announcement
 * [[2025.12.01]] -- LDMSCON2026 dates and location announcement & proposal for v4.5.2 and v4.6.1 releases
