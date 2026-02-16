@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2026 ===
+* [[2026.02.09]] -- Per-job Metric Collection with LDMS
 * [[2026.01.26]] -- V4.5.2 Status and Monitoring in Multi-Tenant Environments with LDMS
 * [[2026.01.12]] -- V4.5.2 changes and LDMSCON2026 tentative program updates
 === 2025 ===
