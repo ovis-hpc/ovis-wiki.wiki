@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2026 ===
+* [[2026.03.09]] -- LDMSCON2026 Registration and Submission have opened!! Open discussion on monitoring in multi-tenant environments
 * [[2026.02.23]] -- LDMSCON2026 Registration is open! Per-Job GPU Monitoring in Multi-Tenant Environments
 * [[2026.02.09]] -- Per-job Metric Collection with LDMS
 * [[2026.01.26]] -- V4.5.2 Status and Monitoring in Multi-Tenant Environments with LDMS
