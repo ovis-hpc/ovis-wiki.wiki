@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2026 ===
+* [[2026.04.20]] -- LDMSCON2026 Deadlines approaching, New schedule of the Multi-tenant Security Work Group's 2nd meeting, and v4.5.2 release plan
 * [[2026.04.06]] -- LDMSCON2026 Deadlines and LDMS Multi-Tenant Security Working Group First Meeting Recap
 * [[2026.03.23]] -- LDMSCON2026 and LDMS Multi-Tenant Security Working Group First Meeting Schedule
 * [[2026.03.09]] -- LDMSCON2026 Registration and Submission have opened!! Open discussion on monitoring in multi-tenant environments
