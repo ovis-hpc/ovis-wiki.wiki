@@ -7,8 +7,8 @@ Sign up for announcements at [[Mailing-Lists]]
 === 2026 ===
 * [[2026.07.13]] -- Changes in V4.5.3 and ldmsd’s IP Family Control Proposal
 * [[2026.06.29]] -- LDMS Regression Test
-* [[2026.06.15]] -- Cancelled
-* [[2026.06.01]] -- Cancelled
+* 2026.06.15 -- Cancelled
+* 2026.06.01 -- Cancelled
 * [[2026.05.18]] -- LDMSCON2026: What to expect and What's on the program, V4.5.2 Release
 * [[2026.05.04]] -- LDMSCON2026: Submission deadline May 11, Registration deadline May 15, Multi-tenant Security WG's 2nd meeting recap, and v4.5.2 changes
 * [[2026.04.20]] -- LDMSCON2026 Deadlines approaching, New schedule of the Multi-tenant Security Work Group's 2nd meeting, and v4.5.2 release plan
