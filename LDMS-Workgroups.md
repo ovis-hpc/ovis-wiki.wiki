@@ -1,4 +1,3 @@
-# LDMS Sub-Workgroups
 
 The LDMS Users Group runs seasonal sub-workgroups focused on specific technical topics. This page tracks all workgroups and links to their discussion documents.
 
@@ -7,6 +6,8 @@ The LDMS Users Group runs seasonal sub-workgroups focused on specific technical 
 This page is updated as workgroups start, pause, resume, or wrap up.
 
 ---
+
+# List of all LDMS Workgroups
 
 ## Active
 
@@ -32,9 +33,9 @@ This page is updated as workgroups start, pause, resume, or wrap up.
 
 ---
 
-## Workgroup summaries
+# Workgroup summaries
 
-### Multi-Tenant Security
+## Multi-Tenant Security
 
 This workgroup addresses security and authentication challenges for LDMS in containerized, multi-tenant environments — specifically certificate-based authentication and Unix domain sockets for identity verification and access control. Participants are researching these approaches ahead of the next meeting.
 
@@ -46,7 +47,7 @@ Materials: https://drive.google.com/drive/folders/12vfVQdaavmI10Bji27EUp6Kla_z7X
 ---
 
 
-### Curated Metrics
+## Curated Metrics
 
 This workgroup produced a curated list of LDMS metrics for monitoring system performance — CPU, I/O, network, memory, and file system activity.
 
@@ -56,7 +57,7 @@ Materials: https://drive.google.com/drive/folders/1VIDVqRnqCufCw5ZLL6XyWwJIoLzI5
 
 ---
 
-### YAML Configuration Support
+## YAML Configuration Support
 
 This workgroup developed YAML-based configuration support for LDMSD within Maestro — consolidating configuration mechanisms, building a dedicated YAML parsing module, and enabling LDMSD to read generated configurations via a new -y command-line option. Work included refining syntax, addressing unsupported commands, and improving sampler error handling, with the parser eventually integrated directly into the LDMS tree.
 
@@ -66,7 +67,7 @@ Materials: https://drive.google.com/drive/folders/1bzQ-1TEUXBwEKgezWRqBA0qY6CIsJ
 
 ---
 
-### Multi-Tenancy
+## Multi-Tenancy
 
 This workgroup looked at strategies for implementing multi-tenancy in LDMS, focused on identifying per-job/user resource utilization. Key themes: tenant-specific plugins, tagging metric data for analysis, and monitoring limitations for resources like GPUs and networks. The group also evaluated scheduling integrations, security, and data partitioning requirements for monitoring concurrent workloads on shared compute nodes.
 
@@ -76,7 +77,7 @@ Materials: https://drive.google.com/drive/folders/1h9cWycYCZVLc2TXPfVTEQ2Hz2fgZX
 
 ---
 
-### Stream Security
+## Stream Security
 
 This workgroup covered LDMS Stream v4.5 development — security requirements, API updates, and resource efficiency. Key efforts: implementing ACLs, refining naming conventions, and routing improvements to replace broadcasting. The group met regularly to work through authorization mechanisms and potential security gaps in data-access restrictions within the stream architecture.
 
@@ -86,7 +87,7 @@ Materials: https://drive.google.com/drive/folders/1DMw2LUkkl2zdEryjg7CyN_MPc7ZSI
 
 ---
 
-### Best Practices
+## Best Practices
 
 This workgroup covered LDMS best practices for configuration, deployment, and packaging: normalizing LDMSD configuration formats, transitioning toward declarative YAML-based management, and improving containerized and RPM distribution. It also looked at operational standards for monitoring, configuration tooling (Maestro, Ansible), and sampler plugin integration to improve cluster health diagnostics and management efficiency.
 
