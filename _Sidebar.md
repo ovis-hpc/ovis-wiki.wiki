@@ -5,6 +5,7 @@
 * [[LDMS Data Facilitates Analysis|LDMS-Data-Facilitates-Analysis]]
 * [[Contributing patches]]
 * [[User Group Meeting Notes]] - _BiWeekly!_
+* [[Workgroups]]
 * [Publications](https://github.com/ovis-hpc/ovis-publications/wiki) 
 * [[News|News]] - _now in [Discussions](https://github.com/ovis-hpc/ovis/discussions)_
 * [[Mailing Lists|Mailing-Lists]]
