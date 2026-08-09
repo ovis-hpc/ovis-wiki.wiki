@@ -6,7 +6,7 @@ Sign up for announcements at [[Mailing-Lists]]
 == Meeting Notes ==
 === 2026 ===
 * 2026.08.09 -- Cancelled
-* [[2026.07.27]] -- Testing update
+* 2026.07.27 -- Testing updates
 * [[2026.07.13]] -- Changes in V4.5.3 and ldmsd’s IP Family Control Proposal
 * [[2026.06.29]] -- LDMS Regression Test
 * 2026.06.15 -- Cancelled
