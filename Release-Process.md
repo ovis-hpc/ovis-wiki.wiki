@@ -1,4 +1,3 @@
-The LDMS Monitoring Stack is built, tested and deployed daily to test changes to the _main_ and the latest release (currently b4.5) branch.
 
 # Main Branch
 
