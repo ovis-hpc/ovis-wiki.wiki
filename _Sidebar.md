@@ -4,6 +4,7 @@
 * [[Feature Overview|Feature-Overview]]
 * [[LDMS Data Facilitates Analysis|LDMS-Data-Facilitates-Analysis]]
 * [[Contributing patches]]
+* [[Release Process|Release-Process]]
 * [[User Group Meeting Notes]] - _BiWeekly!_
 * [[LDMS Workgroups|LDMS Workgroups]]
 * [Publications](https://github.com/ovis-hpc/ovis-publications/wiki) 
