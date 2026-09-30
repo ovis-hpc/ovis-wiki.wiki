@@ -1,6 +1,7 @@
 The LDMS Monitoring Stack is built, tested and deployed daily to test changes to the _main_ and the latest release (currently b4.5) branch.
 
 # Main Branch
+
 The _main_ branch is also referred to as the "Top of Tree." This branch is the target of new features and bug fixes. The tip of this branch has only received the github PR tests. Other more substantive functional, scalability and performance testing is performed by individual teams.
 
 Periodically, a large scale functional, scalability and performance test is performed and when the _LDMS User Group_ deems appropriate a release tag is created. This tag triggers the creation of a "Release." A Release consists of:
@@ -12,37 +13,44 @@ Periodically, a large scale functional, scalability and performance test is perf
 
 ## Pull Requests
 
-Contributors cannot make changes to the _main_ branch themselves. They must make the change in their local branch of _main_, push these changes to their local branch in _my-user_/ldms and then create a pull request. Typically the contributor will add reviewers who they believe should review the changes. The creation of the pull request triggers the running of a set of github workflows that checks the submission for:
-* build correctness
+Contributors cannot make changes to the _main_ branch or any _release branch_ themselves. They must make the change in their local branch, push these changes to their local branch in _my-user_/ldms and then create a pull request. Typically the contributor will add reviewers who they believe should review the changes. The creation of the pull request triggers the running of a set of github workflows that checks the submission for:
+* build correctness across distributions
 * compatibility with Release 4.3.3
 * source formatting errors such as trailing spaces
-* etc
+* ...
 
 The complete list of these workflow based tests can be seen in the .github/workflows directory
 
-After all these tests pass and the reviewers deem the change correct, the request is accepted and the code becomes part of the main branch.
+After the workflow tests pass and the reviewers deem the change correct, the request is accepted and the code becomes part of the target ovis-hpc/ldms branch.
 
 ## General Guidelines
 
 ### Main Branch
 
-In general, the _main_ branch is the "Wild West." Any changes will be considered whether they be new features, bug fixes, performance improvements, log message updates, or code refactoring. When LDMS User Group community decides that it is time to create a new release, this fact is announced in the user group meeting and a release branch is created. This branch is named for 'bMAJOR.MINOR' where MAJOR is the release major number (currently 4), and the release minor number (currently projected to be 6). The next number in the release name `vMAJOR.MINOR.FIX` is for the release tag as described above and is based on the release branch.
+In general, the _main_ branch is the "Wild West." Any changes will be considered whether they are new features, bug fixes, performance improvements, log message updates, or code refactoring. When the LDMS User Group community decides that it is time to create a new release, this fact is announced in the user group meeting and a release branch is created. This branch is named 'bMAJOR.MINOR' where MAJOR is the release major number (currently 4), and the release minor number (currently projected to be 6). The next number in the release name `vMAJOR.MINOR.FIX` is for the release tag as described above and is based on the release branch.
 
 The _main_ branch is not considered the appropriate vehicle for production deployment.
 
 ### Release Branches
 
-A _release branch_ includes the features from _main_ at the time it was created, and bug fixes discovered during testing. Release branches are typically supported collectively by the community based on problems found during release testing and production deployment. The duration of this support is determined by the LDMS User Group and the needs of the community at-large. If users are willing to make changes to, support and test older release branches, they may do so.
+A _release branch_ includes the features from _main_ at the time it was created, and bug fixes discovered during testing. Release branches are typically supported collectively by the community based on problems found during release testing and production deployment. The duration of this support is determined by the LDMS User Group and the needs of the community at-large. If users are willing to make support and test older release branches, they may do so at their discretion.
 
 In some cases new features will be considered in a _release branch_, however, it should be noted that this doubles the maintenance cost as the feature must be supported in the _release branch_ as well as the _main_ branch.
 
 # Release Process
 
-An initial release candidate is created when the branch is created. As mentioned above, this branch is called `bMAJOR.MINOR`. Actual releases are generated by creating a tag named `vMAJOR.MINOR.FIX` and pushing this tag to the branch. As mentioned when this tag is pushed it triggers the github workflow that creates the release assets and publishes this release to the github main page for the ovis-hpc/ldms project. 
+An initial release candidate is created when the branch is created. As mentioned above, this branch is called `bMAJOR.MINOR`. Actual releases are generated by creating a tag named `vMAJOR.MINOR.FIX` and pushing this tag to the branch. As mentioned when this tag is pushed it triggers the github workflow that creates the release assets and publishes this release to the github home page for the ovis-hpc/ldms project. 
 
-This first release has the fix number 1, then 2, and so on. Changes to this branch may or may not be mirrored in _main_ depending on whether or not the problem exists in _main_.
+This first release has the fix number 1, then 2, and so on. Changes to a _release branch_ may or may not be mirrored in _main_ depending on whether or not the problem exists in _main_.
 
 After the release is created, changes targeted for this branch are specified in the pull request.
 
 Examples of release branches include `b4.3`, `b4.4` and `b4.5`. 
 
+A Releases is the vehicle that the community expects to be deployed in production. Individual builds on _main_ or a _release branch_ are not considered suitable for production deployment.
+
+In no case will a _release branch_ name begin with the letter 'v' to avoid confusion with a _release tag_, and tags should never begin with the letter 'b' to avoid confusion with a _release branch_ name.
+
+# Packaging
+
+It is expected that the site that is deploying a release is responsible for packaging. The ovis-hpc/ldms project does not have supported tools for the creation of packages for installation on a particular platform. This is "by design" and driven by the fact that there are dozens of Linux distributions in use by users; and the fact that each site may have its own set of additional resources that they wish to provide in the installation.
