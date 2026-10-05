@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2026 ===
+* [[2026.10.05]] -- LDMS Test and V4.5.4 Release
 * [[2026.08.24]] -- V4.5.3 Release
 * 2026.08.10 -- Cancelled
 * 2026.07.27 -- Testing updates
