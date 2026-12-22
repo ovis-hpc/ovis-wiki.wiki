@@ -5,6 +5,7 @@ Sign up for announcements at [[Mailing-Lists]]
 
 == Meeting Notes ==
 === 2026 ===
+* [[2026.12.28]] -- Cancelled
 * [[2026.11.02]] -- LDMS on old distributions & Issue 2402
 * [[2026.10.19]] -- LDMSCON2027
 * [[2026.10.05]] -- LDMS Test and V4.5.4 Release
